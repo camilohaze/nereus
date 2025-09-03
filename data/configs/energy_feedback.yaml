@@ -1,0 +1,6 @@
+
+enabled: true
+window_samples: 300            # tamaño ventana media móvil
+persist_path: "data/energy/feedback_state.json"
+adjustment_bounds: {min: 0.7, max: 1.3}  # factor multiplicador permitido
+apply_to: "energy_weight"      # energy_weight | speed_cap

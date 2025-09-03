@@ -1,0 +1,3 @@
+- [ ] Servicio arriba (`/health`=200)
+- [ ] `/routes/pareto` retorna frente no vacío
+- [ ] Métricas exportan

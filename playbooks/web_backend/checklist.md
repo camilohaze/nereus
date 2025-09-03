@@ -1,0 +1,3 @@
+- [ ] Config válida
+- [ ] /dashboard/* 200
+- [ ] /metrics OK

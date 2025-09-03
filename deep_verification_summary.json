@@ -1,0 +1,29 @@
+{
+  "exists": {
+    "apps_dir": true,
+    "services_dir": true,
+    "libs_dir": true,
+    "deploy_dir": true,
+    "models_dir": true
+  },
+  "syntax_compilation_ok": true,
+  "forbidden_dirs_present": {
+    "services/service_ia": false,
+    "libs/obs": false,
+    "libs/planner": true
+  },
+  "forbidden_endpoints_healthz": [],
+  "forbidden_prefixes_v": [
+    "apps/controller/alert_action_api.py",
+    "libs/reports/engine.py",
+    "services/api_gateway/routes/auth.py",
+    "tools/validators/openapi_contract.py",
+    "tools/validators/openapi_dump.py"
+  ],
+  "ws_handler_references": [],
+  "compose_dev_ports": {},
+  "compose_prod_ports": {},
+  "models_present": [
+    "nav_policy_costa.pkl"
+  ]
+}

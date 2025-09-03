@@ -1,0 +1,2 @@
+- [ ] Horizonte/hora configurado
+- [ ] Plan converge y respeta batería mínima

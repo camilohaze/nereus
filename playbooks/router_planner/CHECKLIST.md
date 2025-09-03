@@ -1,0 +1,2 @@
+- [ ] Rutas con NoGo descartadas
+- [ ] Penalización SoftGo aplicada

@@ -1,0 +1,29 @@
+
+camera:
+  device: "v4l2"
+  source: 0        # /dev/video0
+  width: 1280
+  height: 720
+  fps: 15
+  intrinsics: "data/calibrations/camera_front.yaml"
+  extrinsics: "data/calibrations/extrinsics_front.yaml"
+
+aruco:
+  enabled: true
+  dictionary: "DICT_6X6_250"
+  size_default_m: 0.20
+  size_by_id: {}
+
+apriltag:
+  enabled: true
+  family: "tag36h11"
+  nthreads: 2
+  decimate: 1.5
+  blur: 0.0
+  size_default_m: 0.20
+  size_by_id: {}
+
+output:
+  pose_topic: "vision/pose_fiducials"
+  detections_topic: "vision/detections"
+  record_images: false

@@ -1,0 +1,14 @@
+
+enabled: true
+priorities:
+  critical: ["selfcheck", "alert", "router/rationale", "secops", "energy", "position"]
+  normal:   ["metrics", "debug"]
+  bulk:     ["trace"]
+limits:
+  # mensajes por segundo por clase (cuando hay congestión)
+  critical_mps: 20
+  normal_mps: 8
+  bulk_mps: 2
+downsampling:
+  normal: 2   # 1 de cada N
+  bulk: 5

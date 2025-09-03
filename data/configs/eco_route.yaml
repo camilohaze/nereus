@@ -1,0 +1,9 @@
+enabled: true
+precision: 2
+weights:
+  eta: 1.0
+  energy: 1.0
+  risk: 0.1
+  weather: 0.2
+  nogo: 0.5
+battery_min_pct: 15.0

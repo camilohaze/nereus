@@ -1,0 +1,787 @@
+meta:
+  version: v1.3.3
+  generated_utc: '2025-08-27T06:08:57.881288Z'
+  authoritative: true
+  notes:
+  - Merged from v1.0 (detallado) + v1.1 (roles/solar unificado).
+  - C4=battery_bms, C5=payload.
+  - Added display_name, manufacturer (mfg), mpn and project sku per component.
+  - 'Added missing redundancy: C7 proximity_ultra + C5 pressure_depth secondary.'
+  - Added dual UPS (C2 & C3) and ideal OR-ing modules to HOTEL domain.
+  - "C6 configurado como hidro-generador remolcado + electr\xF3nica asociada (rectificador,\
+    \ Hydro MPPT, dump load, fairlead, l\xEDnea)."
+  detection_policy:
+    enabled: true
+    auto_replace_on_match: true
+    require_capsule_match: true
+    require_type_match: true
+    unknown_components_handling: inactive
+    reconciliation_mode: IA or manual declaration
+    last_update: '2025-08-31'
+constraints:
+  total_length_mm: 2950
+  diameter_mm: 325
+  wall_mm: 4
+  max_payload_kg: 50
+  max_depth_m: 15
+solar:
+  panel_type: "IBC curved 40\u201350W"
+  total_panels: 6
+  distribution:
+    C2:
+      panels: 1
+      window_len_mm: 600
+    C3:
+      panels: 1
+      window_len_mm: 600
+    C4:
+      panels: 1
+      window_len_mm: 800
+    C5:
+      panels: 1
+      window_len_mm: 1000
+    C6:
+      panels: 1
+      window_len_mm: 600
+    C7:
+      panels: 1
+      window_len_mm: 800
+  mppt:
+    capsule: C3
+    count: 6
+    bus: I2C
+    addresses_hint:
+    - '0x40'
+    - '0x41'
+    - '0x42'
+    - '0x43'
+    - '0x45'
+    - '0x46'
+capsules:
+  C1:
+    length_mm: 300
+    diameter_mm: 325
+    role: sensor_front
+    components:
+    - name: sonar_front
+      qty: 1
+      mount: bow external port
+      bus: UART
+      connector: IP68 M12 4p
+      notes: range short/med
+      display_name: Blue Robotics Ping1D Altimeter
+      mfg: Blue Robotics
+      mpn: Ping1D
+      sku: NR-C1-sonar_front-01
+    - name: camera_front
+      qty: 1
+      mount: bow window
+      bus: USB/CSI
+      connector: IP68 feedthrough
+      notes: UVC or CSI
+      display_name: ELP 1080p USB Camera IP67
+      mfg: ELP
+      mpn: ''
+      sku: NR-C1-camera_front-02
+    - name: proximity_ultra
+      qty: 2
+      mount: bow/high+low
+      bus: GPIO/ADC
+      connector: IP68
+      notes: short range
+      display_name: "MaxBotix HRXL\u2011WR Ultrasonic"
+      mfg: MaxBotix
+      mpn: MB738x
+      sku: NR-C1-proximity_ultra-03
+    - name: gnss_primary
+      qty: 1
+      mount: top shell
+      bus: UART
+      connector: RF coax IP68
+      notes: active antenna
+      display_name: "u-blox ZED\u2011F9P GNSS"
+      mfg: u-blox
+      mpn: "ZED\u2011F9P"
+      sku: NR-C1-gnss_primary-04
+    - name: temp_humidity_internal
+      qty: 1
+      mount: inner wall
+      bus: I2C
+      connector: M8 4p
+      notes: T/H interna
+      display_name: "Adafruit SHT31\u2011D Temp/Humidity"
+      mfg: Adafruit/Sensirion
+      mpn: "SHT31\u2011D"
+      sku: NR-C1-temp_humidity_internal-05
+    - name: leak_detector
+      qty: 1
+      mount: bilge lowest point
+      bus: GPIO
+      connector: M8 3p
+      notes: Detector de ingreso de agua
+      display_name: Blue Robotics Leak Sensor Kit
+      mfg: Blue Robotics
+      mpn: Leak Sensor
+      sku: NR-C1-leak_detector-06
+    - name: pressure_depth_primary
+      qty: 1
+      mount: bow underside
+      bus: I2C/Analog
+      connector: IP68
+      notes: 15m rating
+      display_name: Blue Robotics Bar02 Pressure/Depth
+      mfg: Blue Robotics
+      mpn: MS5837-02BA
+      sku: NR-C1-pressure_depth_primary-07
+    connectors_estimate: 6
+  C2:
+    length_mm: 470
+    diameter_mm: 325
+    role: comms_sbc_ml
+    components:
+    - name: lte_modem
+      qty: 1
+      mount: rack side
+      bus: USB
+      connector: RF coax x2 + USB
+      notes: MIMO 2x
+      display_name: "Quectel EC25 LTE Modem (mini\u2011PCIe)"
+      mfg: Quectel
+      mpn: EC25
+      sku: NR-C2-lte_modem-01
+    - name: wifi_module
+      qty: 1
+      mount: rack
+      bus: USB/PCIe
+      connector: RF coax
+      notes: "802.11ac/ax seg\xFAn m\xF3dulo"
+      display_name: "Wi\u2011Fi Dual\u2011Band Module"
+      mfg: Generic
+      mpn: ''
+      sku: NR-C2-wifi_module-02
+    - name: lora_radio
+      qty: 1
+      mount: rack
+      bus: SPI/UART
+      connector: RF coax
+      notes: "Sub\u2011GHz LoRa"
+      display_name: LoRa SX1276/78 Radio
+      mfg: Semtech-based
+      mpn: SX127x
+      sku: NR-C2-lora_radio-03
+    - name: vhf_radio
+      qty: 1
+      mount: rack
+      bus: UART/Audio
+      connector: RF coax
+      notes: optional
+      display_name: dAISy 2+ AIS/VHF Receiver
+      mfg: dAISy
+      mpn: DAISY-2+
+      sku: NR-C2-vhf-01
+    - name: iridium_sbd
+      qty: 1
+      mount: rack
+      bus: UART
+      connector: RF coax
+      notes: optional
+      display_name: RockBLOCK 9603 Iridium SBD
+      mfg: Rock Seven / Ground Control
+      mpn: RB-9603
+      sku: NR-C2-iridium-01
+    - name: proximity_ultra
+      qty: 2
+      mount: sides (port/starboard)
+      bus: GPIO/ADC
+      connector: IP68
+      notes: Proximidad IP67
+      display_name: "MaxBotix HRXL\u2011WR Ultrasonic"
+      mfg: MaxBotix
+      mpn: MB738x
+      sku: NR-C2-proximity_ultra-06
+    - name: camera_top
+      qty: 1
+      mount: top window
+      bus: USB
+      connector: IP68
+      notes: supervision
+      display_name: ELP 1080p USB Camera IP67
+      mfg: ELP
+      mpn: ''
+      sku: NR-C2-camera_top-07
+    - name: mic_array
+      qty: 1
+      mount: internal baffle
+      bus: Audio
+      connector: IP68
+      notes: RIS + diag
+      display_name: "Seeed ReSpeaker 2\u2011Mic HAT"
+      mfg: Seeed
+      mpn: '102990641'
+      sku: NR-C2-mic_array-08
+    - name: temp_humidity_internal
+      qty: 1
+      mount: inner wall
+      bus: I2C
+      connector: M8 4p
+      notes: T/H interna
+      display_name: "Adafruit SHT31\u2011D Temp/Humidity"
+      mfg: Adafruit/Sensirion
+      mpn: "SHT31\u2011D"
+      sku: NR-C2-temp_humidity_internal-09
+    - name: leak_detector
+      qty: 1
+      mount: bilge
+      bus: GPIO
+      connector: M8 3p
+      notes: Detector de ingreso de agua
+      display_name: Blue Robotics Leak Sensor Kit
+      mfg: Blue Robotics
+      mpn: Leak Sensor
+      sku: NR-C2-leak_detector-10
+    - name: gnss_redundant
+      qty: 1
+      mount: top shell
+      bus: UART
+      connector: RF coax
+      notes: redundant GNSS
+      display_name: "u-blox ZED\u2011F9P GNSS"
+      mfg: u-blox
+      mpn: "ZED\u2011F9P"
+      sku: NR-C2-gnss_redundant-11
+    - name: sbc_main
+      qty: 1
+      mount: electronics tray
+      bus: ETH/USB/I2C/UART
+      connector: '-'
+      notes: Raspberry Pi CM/5 or similar
+      display_name: Raspberry Pi 5 8GB
+      mfg: Raspberry Pi
+      mpn: RPi 5 8GB
+      sku: NR-C2-sbc_main-12
+    - name: mcu_realtime
+      qty: 1
+      mount: electronics tray
+      bus: UART/CAN/PWM/I2C
+      connector: '-'
+      notes: STM32H7/Teensy 4.1
+      display_name: Teensy 4.1 MCU
+      mfg: PJRC
+      mpn: Teensy 4.1
+      sku: NR-C2-mcu_realtime-13
+    - name: nvme_storage
+      qty: 1
+      mount: electronics tray
+      bus: PCIe
+      connector: '-'
+      notes: '>=256GB'
+      display_name: WD Blue SN570 250GB NVMe
+      mfg: Western Digital
+      mpn: SN570-250
+      sku: NR-C2-nvme_storage-14
+    - name: coral_edge_tpu
+      qty: 1
+      mount: electronics tray
+      bus: USB3
+      connector: '-'
+      notes: PyCoral/TFLite
+      display_name: Coral USB Accelerator
+      mfg: Google Coral
+      mpn: ''
+      sku: NR-C2-coral_edge_tpu-15
+    - name: magnetometer_ext
+      qty: 1
+      mount: standoff non-ferrous
+      bus: I2C
+      connector: M8 4p
+      notes: away from EMI
+      display_name: ST LIS3MDL Magnetometer (Adafruit)
+      mfg: ST/Adafruit
+      mpn: LIS3MDL
+      sku: NR-C2-magnetometer_ext-16
+    - name: barometer_internal
+      qty: 1
+      mount: rack
+      bus: I2C
+      connector: M8 4p
+      notes: optional
+      display_name: Adafruit BMP388 Barometric Sensor
+      mfg: Adafruit
+      mpn: BMP388
+      sku: NR-C2-barometer-01
+    - name: ups_hotel_12v_10ah
+      qty: 1
+      mount: rack lateral junto a SBC
+      bus: 12V DC
+      connector: IP68
+      display_name: LiFePO4 12V 10Ah UPS pack
+      mfg: Generic
+      mpn: ''
+      sku: NR-C2-UPS-12V10AH-01
+      notes: UPS dominio HOTEL (computo/sensores/comms)
+    - name: ideal_diode_or_20a
+      qty: 1
+      mount: bus HOTEL 12V
+      bus: 12V DC
+      connector: IP68
+      display_name: "M\xF3dulo diodo ideal OR 20A"
+      mfg: Generic
+      mpn: ''
+      sku: NR-C2-ORING-20A-01
+      notes: "OR-ing entre DC-DC 48\u219212 y UPS C2"
+    connectors_estimate: 8
+  C3:
+    length_mm: 280
+    diameter_mm: 325
+    role: energy_mppt
+    components:
+    - name: mppt_controller
+      qty: 6
+      mount: mppt tray
+      bus: I2C
+      connector: M12/M8
+      notes: 1 per panel
+      display_name: Victron SmartSolar MPPT 75/10
+      mfg: Victron
+      mpn: SCC075010060R
+      sku: NR-C3-mppt_controller-01
+    - name: fuse_solar_branch
+      qty: 6
+      mount: fuse block
+      bus: '-'
+      connector: '-'
+      notes: "Protecci\xF3n strings"
+      display_name: Fusible rama panel
+      mfg: Generic
+      mpn: ''
+      sku: NR-C3-fuse_solar_branch-02
+    - name: busbar_pos_neg
+      qty: 1
+      mount: power bay
+      bus: '-'
+      connector: '-'
+      notes: "Barra de distribuci\xF3n"
+      display_name: Blue Sea Systems 2104 Busbar
+      mfg: Blue Sea Systems
+      mpn: '2104'
+      sku: NR-C3-busbar_pos_neg-03
+    - name: dcc_dc_48_to_12
+      qty: 1
+      mount: power bay
+      bus: '-'
+      connector: '-'
+      notes: services
+      display_name: "Victron Orion\u2011Tr Smart 48/12\u201120A"
+      mfg: Victron
+      mpn: ''
+      sku: NR-C3-dcc_dc_48_to_12-04
+    - name: dcc_dc_12_to_5
+      qty: 1
+      mount: power bay
+      bus: '-'
+      connector: '-'
+      notes: logic
+      display_name: "Buck 12\u21925V 10A IP67"
+      mfg: Generic
+      mpn: ''
+      sku: NR-C3-dcc_dc_12_to_5-05
+    - name: current_shunt
+      qty: 1
+      mount: power bay
+      bus: '-'
+      connector: '-'
+      notes: pack sensing
+      display_name: "Shunt de corriente 50\u2013100A"
+      mfg: Generic
+      mpn: ''
+      sku: NR-C3-current_shunt-06
+    - name: temp_humidity_internal
+      qty: 1
+      mount: inner wall
+      bus: I2C
+      connector: M8 4p
+      notes: T/H interna
+      display_name: "Adafruit SHT31\u2011D Temp/Humidity"
+      mfg: Adafruit/Sensirion
+      mpn: "SHT31\u2011D"
+      sku: NR-C3-temp_humidity_internal-07
+    - name: leak_detector
+      qty: 1
+      mount: bilge
+      bus: GPIO
+      connector: M8 3p
+      notes: Detector de ingreso de agua
+      display_name: Blue Robotics Leak Sensor Kit
+      mfg: Blue Robotics
+      mpn: Leak Sensor
+      sku: NR-C3-leak_detector-08
+    - name: ups_comms_12v_10ah
+      qty: 1
+      mount: bandeja MPPT/DC
+      bus: 12V DC
+      connector: IP68
+      display_name: LiFePO4 12V 10Ah UPS pack
+      mfg: Generic
+      mpn: ''
+      sku: NR-C3-UPS-12V10AH-01
+      notes: UPS dominio HOTEL (redundancia separada)
+    - name: ideal_diode_or_20a
+      qty: 1
+      mount: bus HOTEL 12V
+      bus: 12V DC
+      connector: IP68
+      display_name: "M\xF3dulo diodo ideal OR 20A"
+      mfg: Generic
+      mpn: ''
+      sku: NR-C3-ORING-20A-01
+      notes: "OR-ing entre DC-DC 48\u219212 y UPS C3"
+    connectors_estimate: 8
+  C4:
+    length_mm: 510
+    diameter_mm: 325
+    role: battery_bms
+    components:
+    - name: battery_pack
+      qty: 1
+      mount: battery bay
+      bus: Power
+      connector: IP68 high-current
+      notes: 48V 40-50Ah
+      display_name: LiFePO4 48V 50Ah Pack
+      mfg: Generic
+      mpn: ''
+      sku: NR-C4-battery_pack-01
+    - name: bms_main
+      qty: 1
+      mount: battery bay
+      bus: UART/CAN
+      connector: M12
+      notes: telemetry
+      display_name: Daly Smart BMS 16S 48V
+      mfg: Daly
+      mpn: "DALY\u201116S\u201148V"
+      sku: NR-C4-bms_main-02
+    - name: contactor_main
+      qty: 1
+      mount: power rail
+      bus: '-'
+      connector: '-'
+      notes: Seccionamiento
+      display_name: Contactor DC principal
+      mfg: Generic
+      mpn: ''
+      sku: NR-C4-contactor_main-03
+    - name: contactor_emergency
+      qty: 1
+      mount: power rail
+      bus: '-'
+      connector: '-'
+      notes: kill
+      display_name: Contactor DC emergencia
+      mfg: Generic
+      mpn: ''
+      sku: NR-C4-contactor_emergency-04
+    - name: fuse_high_power
+      qty: 2
+      mount: power rail
+      bus: '-'
+      connector: '-'
+      notes: propulsion & services
+      display_name: Fusible alta potencia
+      mfg: Generic
+      mpn: ''
+      sku: NR-C4-fuse_high_power-05
+    - name: temp_humidity_internal
+      qty: 1
+      mount: inner wall
+      bus: I2C
+      connector: M8 4p
+      notes: T/H interna
+      display_name: "Adafruit SHT31\u2011D Temp/Humidity"
+      mfg: Adafruit/Sensirion
+      mpn: "SHT31\u2011D"
+      sku: NR-C4-temp_humidity_internal-06
+    - name: leak_detector
+      qty: 1
+      mount: bilge
+      bus: GPIO
+      connector: M8 3p
+      notes: Detector de ingreso de agua
+      display_name: Blue Robotics Leak Sensor Kit
+      mfg: Blue Robotics
+      mpn: Leak Sensor
+      sku: NR-C4-leak_detector-07
+    connectors_estimate: 3
+  C5:
+    length_mm: 830
+    diameter_mm: 325
+    role: payload
+    components:
+    - name: payload_volume
+      qty: 1
+      mount: free bay
+      bus: '-'
+      connector: '-'
+      notes: "\u226450 kg; reinforced ring present"
+      display_name: payload_volume
+      mfg: ''
+      mpn: ''
+      sku: NR-C5-payload_volume-01
+    - name: mount_points_M5
+      qty: 4
+      mount: floor
+      bus: '-'
+      connector: '-'
+      notes: inserts for payload
+      display_name: mount_points_M5
+      mfg: ''
+      mpn: ''
+      sku: NR-C5-mount_points_M5-02
+    - name: temp_humidity_internal
+      qty: 1
+      mount: inner wall
+      bus: I2C
+      connector: M8 4p
+      notes: T/H interna
+      display_name: "Adafruit SHT31\u2011D Temp/Humidity"
+      mfg: Adafruit/Sensirion
+      mpn: "SHT31\u2011D"
+      sku: NR-C5-temp_humidity_internal-03
+    - name: leak_detector
+      qty: 1
+      mount: bilge
+      bus: GPIO
+      connector: M8 3p
+      notes: Detector de ingreso de agua
+      display_name: Blue Robotics Leak Sensor Kit
+      mfg: Blue Robotics
+      mpn: Leak Sensor
+      sku: NR-C5-leak_detector-04
+    - name: pressure_depth
+      qty: 1
+      mount: "underside mid\u2011body (zona calma)"
+      bus: I2C/Analog
+      connector: IP68
+      notes: Sensor redundante de profundidad
+      display_name: Blue Robotics Bar02 Pressure/Depth
+      mfg: Blue Robotics
+      mpn: MS5837-02BA
+      sku: NR-C5-pressure_depth-01
+    connectors_estimate: 2
+  C6:
+    length_mm: 260
+    diameter_mm: 325
+    role: hydro-gen (tow) & stern sensors
+    components:
+    - name: thruster_ducted
+      qty: 2
+      mount: stern external ducts
+      bus: Power/PWM
+      connector: IP68 high-current
+      notes: mechanical mount in C6
+      display_name: Blue Robotics T200 Thruster
+      mfg: Blue Robotics
+      mpn: T200
+      sku: NR-C6-thruster_ducted-01
+    - name: proximity_stern
+      qty: 1
+      mount: stern
+      bus: GPIO/ADC
+      connector: IP68
+      notes: rear obstacle
+      display_name: "MaxBotix HRXL\u2011WR Ultrasonic"
+      mfg: MaxBotix
+      mpn: MB738x
+      sku: NR-C6-proximity_stern-02
+    - name: temp_humidity_internal
+      qty: 1
+      mount: inner wall
+      bus: I2C
+      connector: M8 4p
+      notes: T/H interna
+      display_name: "Adafruit SHT31\u2011D Temp/Humidity"
+      mfg: Adafruit/Sensirion
+      mpn: "SHT31\u2011D"
+      sku: NR-C6-temp_humidity_internal-03
+    - name: leak_detector
+      qty: 1
+      mount: bilge
+      bus: GPIO
+      connector: M8 3p
+      notes: Detector de ingreso de agua
+      display_name: Blue Robotics Leak Sensor Kit
+      mfg: Blue Robotics
+      mpn: Leak Sensor
+      sku: NR-C6-leak_detector-04
+    - name: hydro_tow_generator_0p25m
+      qty: 1
+      display_name: Tow Hydrogenerator 0.25m rotor
+      mfg: Generic
+      mpn: HYDRO-TOW-250
+      sku: NR-C6-HYDRO-01
+      mount: "externo, popa (l\xEDnea de arrastre)"
+      bus: ''
+      connector: ''
+      notes: "Generaci\xF3n en movimiento"
+    - name: hydro_rectifier_3phase
+      qty: 1
+      display_name: "Rectificador 3\u2011fase IP68"
+      mfg: Generic
+      mpn: RECT-3PH-IP68
+      sku: NR-C6-RECT-01
+      mount: interior C6
+      bus: DC
+      connector: IP68
+      notes: Rectifica salida del generador
+    - name: hydro_mppt_48v_20a
+      qty: 1
+      display_name: Hydro MPPT 48V 20A
+      mfg: Generic
+      mpn: H-MPPT-48-20
+      sku: NR-C6-HMPPT-01
+      mount: "bandeja energ\xEDa C6"
+      bus: 48V
+      connector: IP68
+      notes: Carga al bus 48 V
+    - name: dump_load_resistor
+      qty: 1
+      display_name: Resistencia de descarga 200W
+      mfg: Generic
+      mpn: DUMP-LOAD-200W
+      sku: NR-C6-DUMP-01
+      mount: "pared C6 con disipaci\xF3n"
+      bus: 48V
+      connector: IP68
+      notes: "Freno/seguridad en sobre\u2011tensi\xF3n"
+    - name: fairlead_block
+      qty: 1
+      display_name: "Gu\xEDa/roldana de arrastre (fairlead)"
+      mfg: Generic
+      mpn: FAIRLEAD-BLOCK
+      sku: NR-C6-FAIR-01
+      mount: popa, pasamuros
+      bus: "mec\xE1nico"
+      connector: IP68
+      notes: "Minimiza desgaste en l\xEDnea"
+    - name: quick_release_shackle
+      qty: 1
+      display_name: "Grillete de liberaci\xF3n r\xE1pida"
+      mfg: Generic
+      mpn: QRS-SS316
+      sku: NR-C6-QRS-01
+      mount: exterior popa
+      bus: "mec\xE1nico"
+      connector: "\u2014"
+      notes: Seguridad/desenganche
+    - name: swivel
+      qty: 1
+      display_name: Giratorio inoxidable (swivel)
+      mfg: Generic
+      mpn: SWIVEL-SS316
+      sku: NR-C6-SWIVEL-01
+      mount: "en l\xEDnea de arrastre"
+      bus: "mec\xE1nico"
+      connector: "\u2014"
+      notes: "Evita torsi\xF3n de l\xEDnea"
+    - name: towline_dyneema_10m
+      qty: 1
+      display_name: "L\xEDnea Dyneema 10 m"
+      mfg: Generic
+      mpn: DYNEEMA-10M
+      sku: NR-C6-LINE-10
+      mount: en carrete interno
+      bus: "mec\xE1nico"
+      connector: "\u2014"
+      notes: "Alta resistencia, baja elongaci\xF3n"
+    connectors_estimate: 4
+  C7:
+    length_mm: 300
+    diameter_mm: 325
+    role: motors_esc
+    components:
+    - name: esc_bidirectional
+      qty: 2
+      mount: motor bay
+      bus: PWM/UART
+      connector: IP68
+      notes: one per thruster
+      display_name: Blue Robotics Basic ESC
+      mfg: Blue Robotics
+      mpn: BESC
+      sku: NR-C7-esc_bidirectional-01
+    - name: pwm_breakout_or_mcu_pwm
+      qty: 1
+      mount: bay
+      bus: PWM/I2C
+      connector: '-'
+      notes: from MCU/SBC
+      display_name: Adafruit PCA9685 16-Channel PWM Driver
+      mfg: Adafruit
+      mpn: PCA9685
+      sku: NR-C7-pwm-01
+    - name: temp_humidity_internal
+      qty: 1
+      mount: inner wall
+      bus: I2C
+      connector: M8 4p
+      notes: T/H interna
+      display_name: "Adafruit SHT31\u2011D Temp/Humidity"
+      mfg: Adafruit/Sensirion
+      mpn: "SHT31\u2011D"
+      sku: NR-C7-temp_humidity_internal-03
+    - name: leak_detector
+      qty: 1
+      mount: bilge
+      bus: GPIO
+      connector: M8 3p
+      notes: Detector de ingreso de agua
+      display_name: Blue Robotics Leak Sensor Kit
+      mfg: Blue Robotics
+      mpn: Leak Sensor
+      sku: NR-C7-leak_detector-04
+    - name: proximity_ultra
+      qty: 1
+      mount: stern starboard (alto)
+      bus: GPIO/ADC
+      connector: IP68
+      notes: "Cobertura 360\xB0 popa"
+      display_name: "MaxBotix HRXL\u2011WR Ultrasonic"
+      mfg: MaxBotix
+      mpn: MB738x
+      sku: NR-C7-proximity_ultra-01
+    connectors_estimate: 4
+counts_check:
+  proximity_total: 6
+  th_internal_total: 7
+  th_external: 1
+  leak_total: 7
+  gnss_total: 2
+  imu_9dof_total: 2
+  magnetometer_ext_total: 1
+  pressure_depth_total: 2
+  cameras_total: 2
+  microphones_total: 1
+  thrusters_total: 2
+  esc_total: 2
+  mppt_total: 6
+  panels_total: 6
+  battery_packs_total: 1
+  bms_total: 1
+  coral_total: 1
+  sbc_total: 1
+  mcu_total: 1
+wiring_guidance:
+  power_gauge:
+    battery_propulsion: "AWG8\u2013AWG10 red/black"
+    mppt_to_battery: "AWG12\u2013AWG14"
+    panel_to_mppt: AWG16
+  signal_gauge: "AWG24\u2013AWG26"
+  env_vars_hint:
+    IMU_PORT: tty or alias /dev/imu0
+    GNSS_PORT: /dev/gnss0
+    SONAR_PORT: /dev/sonar0
+    BMS_PORT: /dev/bms0
+    I2C_BUS: '1'
+    MPPT_ADDRS: 0x40,0x41,0x42,0x43,0x45,0x46
+    CAMERA_DEVICE: /dev/video0
+    AUDIO_DEVICE: default

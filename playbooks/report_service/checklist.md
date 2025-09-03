@@ -1,0 +1,3 @@
+- [ ] Config válida
+- [ ] Fuentes presentes
+- [ ] /export OK

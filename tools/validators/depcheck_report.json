@@ -1,0 +1,564 @@
+{
+  "apps/__pycache__": {
+    "missing": [],
+    "will_add": [],
+    "skipped_unresolved": [],
+    "extra": [],
+    "requires": []
+  },
+  "apps/commsd": {
+    "missing": [],
+    "will_add": [],
+    "skipped_unresolved": [],
+    "extra": [
+      "aiohttp",
+      "uvicorn[standard]"
+    ],
+    "requires": [
+      "aiohttp",
+      "fastapi",
+      "pydantic",
+      "pyyaml",
+      "requests",
+      "uvicorn[standard]"
+    ]
+  },
+  "apps/controller": {
+    "missing": [
+      "dateutil",
+      "fastapi",
+      "pydantic",
+      "pytz",
+      "pyyaml",
+      "requests"
+    ],
+    "will_add": [
+      "PyYAML",
+      "fastapi",
+      "pydantic",
+      "requests"
+    ],
+    "skipped_unresolved": [
+      "dateutil",
+      "pytz"
+    ],
+    "extra": [
+      "shapely"
+    ],
+    "requires": [
+      "shapely"
+    ]
+  },
+  "apps/energyd": {
+    "missing": [],
+    "will_add": [],
+    "skipped_unresolved": [],
+    "extra": [
+      "aiohttp",
+      "uvicorn[standard]"
+    ],
+    "requires": [
+      "aiohttp",
+      "dateutil",
+      "fastapi",
+      "pydantic",
+      "pyyaml",
+      "uvicorn[standard]"
+    ]
+  },
+  "apps/healthd": {
+    "missing": [
+      "prometheusclient",
+      "uvicorn"
+    ],
+    "will_add": [
+      "prometheus-client",
+      "uvicorn"
+    ],
+    "skipped_unresolved": [],
+    "extra": [
+      "aiohttp",
+      "numpy",
+      "pyyaml",
+      "uvicorn[standard]"
+    ],
+    "requires": [
+      "aiohttp",
+      "fastapi",
+      "numpy",
+      "pydantic",
+      "pyyaml",
+      "requests",
+      "uvicorn[standard]"
+    ]
+  },
+  "apps/navigation": {
+    "missing": [],
+    "will_add": [],
+    "skipped_unresolved": [],
+    "extra": [],
+    "requires": []
+  },
+  "apps/navstack": {
+    "missing": [
+      "docking"
+    ],
+    "will_add": [],
+    "skipped_unresolved": [
+      "docking"
+    ],
+    "extra": [
+      "aiohttp",
+      "shapely",
+      "uvicorn[standard]"
+    ],
+    "requires": [
+      "aiohttp",
+      "argparse",
+      "fastapi",
+      "pydantic",
+      "pyyaml",
+      "requests",
+      "shapely",
+      "threading",
+      "uvicorn[standard]"
+    ]
+  },
+  "apps/payloadd": {
+    "missing": [],
+    "will_add": [],
+    "skipped_unresolved": [],
+    "extra": [],
+    "requires": []
+  },
+  "apps/security": {
+    "missing": [
+      "pyyaml",
+      "requests"
+    ],
+    "will_add": [
+      "PyYAML",
+      "requests"
+    ],
+    "skipped_unresolved": [],
+    "extra": [],
+    "requires": []
+  },
+  "apps/sensorsd": {
+    "missing": [
+      "pahomqtt",
+      "prometheusclient",
+      "pyyaml",
+      "requests",
+      "threading"
+    ],
+    "will_add": [
+      "PyYAML",
+      "paho-mqtt",
+      "prometheus-client",
+      "requests"
+    ],
+    "skipped_unresolved": [
+      "threading"
+    ],
+    "extra": [],
+    "requires": []
+  },
+  "apps/vision_markersd": {
+    "missing": [
+      "pyyaml",
+      "requests"
+    ],
+    "will_add": [
+      "PyYAML",
+      "requests"
+    ],
+    "skipped_unresolved": [],
+    "extra": [
+      "fastapi",
+      "uvicorn[standard]"
+    ],
+    "requires": [
+      "fastapi",
+      "numpy",
+      "opencvpython",
+      "uvicorn[standard]"
+    ]
+  },
+  "services/ais": {
+    "missing": [],
+    "will_add": [],
+    "skipped_unresolved": [],
+    "extra": [],
+    "requires": []
+  },
+  "services/ais_nmea": {
+    "missing": [
+      "fastapi",
+      "prometheusclient"
+    ],
+    "will_add": [
+      "fastapi",
+      "prometheus-client"
+    ],
+    "skipped_unresolved": [],
+    "extra": [],
+    "requires": []
+  },
+  "services/alerts": {
+    "missing": [
+      "fastapi",
+      "prometheusclient",
+      "pyyaml",
+      "requests"
+    ],
+    "will_add": [
+      "PyYAML",
+      "fastapi",
+      "prometheus-client",
+      "requests"
+    ],
+    "skipped_unresolved": [],
+    "extra": [],
+    "requires": []
+  },
+  "services/api_gateway": {
+    "missing": [],
+    "will_add": [],
+    "skipped_unresolved": [],
+    "extra": [
+      "aiohttp",
+      "pythonmultipart",
+      "rasterio",
+      "shapely",
+      "tools",
+      "uvicorn[standard]",
+      "websockets"
+    ],
+    "requires": [
+      "aiohttp",
+      "aiopika",
+      "asyncpg",
+      "auditutils",
+      "csv",
+      "fastapi",
+      "glob",
+      "httpx",
+      "numpy",
+      "opencvpython",
+      "opentelemetry",
+      "prometheusclient",
+      "prometheusfastapiinstrumentator",
+      "pydantic",
+      "pyjwt",
+      "pythonmultipart",
+      "pyyaml",
+      "rasterio",
+      "redis",
+      "requests",
+      "security",
+      "shapely",
+      "sqlite3",
+      "threading",
+      "tools",
+      "uuid",
+      "uvicorn[standard]",
+      "websockets"
+    ]
+  },
+  "services/autopilot": {
+    "missing": [
+      "fastapi",
+      "prometheusclient"
+    ],
+    "will_add": [
+      "fastapi",
+      "prometheus-client"
+    ],
+    "skipped_unresolved": [],
+    "extra": [],
+    "requires": []
+  },
+  "services/comms": {
+    "missing": [
+      "fastapi"
+    ],
+    "will_add": [
+      "fastapi"
+    ],
+    "skipped_unresolved": [],
+    "extra": [],
+    "requires": []
+  },
+  "services/commsd": {
+    "missing": [],
+    "will_add": [],
+    "skipped_unresolved": [],
+    "extra": [],
+    "requires": []
+  },
+  "services/derived_metrics_exporter": {
+    "missing": [
+      "prometheusclient",
+      "requests",
+      "threading"
+    ],
+    "will_add": [
+      "prometheus-client",
+      "requests"
+    ],
+    "skipped_unresolved": [
+      "threading"
+    ],
+    "extra": [],
+    "requires": []
+  },
+  "services/dtn": {
+    "missing": [
+      "coder",
+      "lzma"
+    ],
+    "will_add": [],
+    "skipped_unresolved": [
+      "coder",
+      "lzma"
+    ],
+    "extra": [],
+    "requires": []
+  },
+  "services/forecast": {
+    "missing": [
+      "fastapi",
+      "prometheusclient"
+    ],
+    "will_add": [
+      "fastapi",
+      "prometheus-client"
+    ],
+    "skipped_unresolved": [],
+    "extra": [],
+    "requires": []
+  },
+  "services/geofence": {
+    "missing": [
+      "fastapi",
+      "pydantic"
+    ],
+    "will_add": [
+      "fastapi",
+      "pydantic"
+    ],
+    "skipped_unresolved": [],
+    "extra": [],
+    "requires": []
+  },
+  "services/geofence_edit": {
+    "missing": [],
+    "will_add": [],
+    "skipped_unresolved": [],
+    "extra": [],
+    "requires": []
+  },
+  "services/grib_ingest": {
+    "missing": [],
+    "will_add": [],
+    "skipped_unresolved": [],
+    "extra": [
+      "rasterio",
+      "shapely"
+    ],
+    "requires": [
+      "rasterio",
+      "shapely"
+    ]
+  },
+  "services/hil": {
+    "missing": [
+      "fastapi",
+      "prometheusclient"
+    ],
+    "will_add": [
+      "fastapi",
+      "prometheus-client"
+    ],
+    "skipped_unresolved": [],
+    "extra": [],
+    "requires": []
+  },
+  "services/ml_inference": {
+    "missing": [],
+    "will_add": [],
+    "skipped_unresolved": [],
+    "extra": [
+      "aiohttp",
+      "pyyaml",
+      "uvicorn[standard]"
+    ],
+    "requires": [
+      "aiohttp",
+      "fastapi",
+      "prometheusclient",
+      "pydantic",
+      "pyyaml",
+      "requests",
+      "uvicorn[standard]"
+    ]
+  },
+  "services/observability": {
+    "missing": [
+      "opentelemetry"
+    ],
+    "will_add": [],
+    "skipped_unresolved": [
+      "opentelemetry"
+    ],
+    "extra": [],
+    "requires": []
+  },
+  "services/ota": {
+    "missing": [
+      "fastapi"
+    ],
+    "will_add": [
+      "fastapi"
+    ],
+    "skipped_unresolved": [],
+    "extra": [],
+    "requires": []
+  },
+  "services/ota_update": {
+    "missing": [
+      "fastapi",
+      "prometheusclient"
+    ],
+    "will_add": [
+      "fastapi",
+      "prometheus-client"
+    ],
+    "skipped_unresolved": [],
+    "extra": [],
+    "requires": []
+  },
+  "services/replay": {
+    "missing": [
+      "fastapi",
+      "prometheusclient"
+    ],
+    "will_add": [
+      "fastapi",
+      "prometheus-client"
+    ],
+    "skipped_unresolved": [],
+    "extra": [],
+    "requires": []
+  },
+  "services/report_service": {
+    "missing": [],
+    "will_add": [],
+    "skipped_unresolved": [],
+    "extra": [
+      "aiohttp",
+      "pydantic",
+      "pyyaml",
+      "uvicorn[standard]"
+    ],
+    "requires": [
+      "aiohttp",
+      "csv",
+      "fastapi",
+      "httpx",
+      "kpiservice",
+      "prometheusclient",
+      "pydantic",
+      "pyyaml",
+      "uvicorn[standard]"
+    ]
+  },
+  "services/route_planner_multi": {
+    "missing": [],
+    "will_add": [],
+    "skipped_unresolved": [],
+    "extra": [
+      "shapely"
+    ],
+    "requires": [
+      "shapely"
+    ]
+  },
+  "services/route_planner_qgis": {
+    "missing": [
+      "prometheusclient"
+    ],
+    "will_add": [
+      "prometheus-client"
+    ],
+    "skipped_unresolved": [],
+    "extra": [
+      "aiohttp",
+      "pyyaml",
+      "rasterio",
+      "shapely",
+      "uvicorn[standard]"
+    ],
+    "requires": [
+      "aiohttp",
+      "energywaveplanner",
+      "fastapi",
+      "glob",
+      "numpy",
+      "pydantic",
+      "pyyaml",
+      "qgis",
+      "qgisadapter",
+      "rasterio",
+      "shapely",
+      "uvicorn[standard]",
+      "xarray"
+    ]
+  },
+  "services/sim_orchestrator_bridge": {
+    "missing": [],
+    "will_add": [],
+    "skipped_unresolved": [],
+    "extra": [],
+    "requires": []
+  },
+  "services/sim_orchestrator_ros2": {
+    "missing": [],
+    "will_add": [],
+    "skipped_unresolved": [],
+    "extra": [],
+    "requires": []
+  },
+  "services/telem_ingest": {
+    "missing": [
+      "fastapi",
+      "hmacmiddleware",
+      "prometheusclient",
+      "sqlite3"
+    ],
+    "will_add": [
+      "fastapi",
+      "prometheus-client"
+    ],
+    "skipped_unresolved": [
+      "hmacmiddleware",
+      "sqlite3"
+    ],
+    "extra": [],
+    "requires": []
+  },
+  "services/timeseriesd": {
+    "missing": [
+      "fastapi",
+      "prometheusclient"
+    ],
+    "will_add": [
+      "fastapi",
+      "prometheus-client"
+    ],
+    "skipped_unresolved": [],
+    "extra": [],
+    "requires": []
+  }
+}

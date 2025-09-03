@@ -1,0 +1,5 @@
+
+env: production
+log_level: INFO
+telemetry:
+  enabled: true

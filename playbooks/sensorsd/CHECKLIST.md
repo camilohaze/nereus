@@ -1,0 +1,1 @@
+- [ ] `sample_hz` y `precision_bits` ajustados según capacidades

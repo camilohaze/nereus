@@ -1,0 +1,7 @@
+profiles:
+  default:
+    max_payload_kg: 50
+    allowed_modules: ["camera","hydrophone","temp_humidity","sonar"]
+  camera_heavy:
+    max_payload_kg: 45
+    allowed_modules: ["camera","temp_humidity"]

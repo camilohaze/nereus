@@ -1,0 +1,14 @@
+
+weights:
+  base: 1.0
+  current: 0.5
+  no_go: 1000.0
+  swh: 0.6    # peso del coste de ola (ajústalo según validación)
+swh_thresholds:
+  mild: 1.2
+  moderate: 1.8
+  rough: 2.5
+penalties:
+  mild: 0.05     # +5% coste por segmento
+  moderate: 0.12 # +12%
+  rough: 0.25    # +25%

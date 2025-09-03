@@ -1,0 +1,1 @@
+- Añadido /infer_validated con validación de esquema IO.

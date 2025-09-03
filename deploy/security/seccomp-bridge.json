@@ -1,0 +1,50 @@
+{
+  "defaultAction": "SCMP_ACT_ERRNO",
+  "syscalls": [
+    {
+      "names": [
+        "read",
+        "write",
+        "exit",
+        "exit_group",
+        "rt_sigreturn",
+        "sigaltstack",
+        "futex",
+        "nanosleep",
+        "clock_gettime",
+        "getrandom",
+        "brk",
+        "mmap",
+        "mprotect",
+        "munmap",
+        "close",
+        "stat",
+        "fstat",
+        "lstat",
+        "poll",
+        "getpid",
+        "socket",
+        "connect",
+        "recvfrom",
+        "sendto",
+        "recvmsg",
+        "sendmsg",
+        "getsockopt",
+        "setsockopt",
+        "bind",
+        "listen",
+        "accept",
+        "accept4",
+        "epoll_create1",
+        "epoll_ctl",
+        "epoll_pwait",
+        "eventfd2",
+        "timerfd_create",
+        "timerfd_settime",
+        "gettid",
+        "prlimit64"
+      ],
+      "action": "SCMP_ACT_ALLOW"
+    }
+  ]
+}

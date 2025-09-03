@@ -1,0 +1,51 @@
+{
+  "first": {
+    "total": 80,
+    "passed": 20,
+    "failed": 56,
+    "skipped": 4
+  },
+  "second": {
+    "total": 80,
+    "passed": 20,
+    "failed": 56,
+    "skipped": 4
+  },
+  "top_errors": [
+    [
+      "[Errno 2] No such file or directory: 'data/configs/telemetry_sign.yaml'",
+      4
+    ],
+    [
+      "[Errno 2] No such file or directory: 'data/configs/eco_route.yaml'",
+      4
+    ],
+    [
+      "[Errno 2] No such file or directory: 'data/configs/routing_costs.yaml'",
+      3
+    ],
+    [
+      "[Errno 2] No such file or directory: 'data/configs/api_security.yaml'",
+      3
+    ],
+    [
+      "[Errno 2] No such file or directory: 'data/configs/integrity_hmac.yaml'",
+      3
+    ],
+    [
+      "[Errno 2] No such file or directory: 'data/configs/timestamper.yaml'",
+      3
+    ],
+    [
+      "Traceback (most recent call last):",
+      2
+    ],
+    [
+      "[Errno 2] No such file or directory: 'data/configs/slam_loop.yaml'",
+      2
+    ]
+  ],
+  "changes": {
+    "config_seeds": true
+  }
+}

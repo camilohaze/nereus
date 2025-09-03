@@ -1,0 +1,12 @@
+http:
+  host: "0.0.0.0"
+  port: 8080
+security:
+  # Puedes cablear auth más adelante sin romper API
+  require_auth: false
+routes:
+  enable_commands: true
+  enable_status: true
+  enable_routes: true
+paths:
+  controller_cmd_file: "data/runtime/controller_cmd.json"

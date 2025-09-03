@@ -1,0 +1,2 @@
+- [ ] Rotación activa
+- [ ] Compactación respeta keep_ratio

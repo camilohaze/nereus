@@ -1,0 +1,111 @@
+groups:
+- name: nereus-extended
+  rules:
+  # 1) SoC forecast below threshold at H hours
+  - alert: LowBatteryForecast
+    expr: avg(energyd_soc_forecast_hours_percent{h="${SOC_FORECAST_HOURS:-12}"}) < ${SOC_FORECAST_THRESH:-25}
+    for: 10m
+    labels: { severity: warning, service: "energyd" }
+    annotations:
+      summary: "SoC previsto bajo (<${SOC_FORECAST_THRESH:-25}% a ${SOC_FORECAST_HOURS:-12}h)"
+      description: "La proyección de SoC a ${SOC_FORECAST_HOURS:-12}h cae por debajo de ${SOC_FORECAST_THRESH:-25}%."
+
+  # 2) PV por debajo de lo esperado (requiere serie energyd_pv_expected_watts)
+  - alert: PVUnderExpected
+    expr: (sum(energyd_pv_watts) / sum(energyd_pv_expected_watts)) < ${PV_MIN_RATIO:-0.5}
+    for: 30m
+    labels: { severity: warning, service: "energyd" }
+    annotations:
+      summary: "PV bajo vs esperado (<${PV_MIN_RATIO:-0.5}x)"
+      description: "La potencia PV real está por debajo del ${PV_MIN_RATIO:-0.5} de la esperada por 30m. Posible fouling o sombreado."
+
+  # 3) Deriva excesiva (desvío/errores de posición)
+  - alert: ExcessiveDrift
+    expr: max_over_time(nav_drift_m[10m]) > ${DRIFT_MAX_METERS:-100}
+    for: 10m
+    labels: { severity: warning, service: "navstack" }
+    annotations:
+      summary: "Deriva excesiva (> ${DRIFT_MAX_METERS:-100} m en 10m)"
+      description: "La deriva/posición fuera de ruta supera ${DRIFT_MAX_METERS:-100} m."
+
+  # 4) Colisiones potenciales (CPA/TCPA) — requiere métricas del planner
+  - alert: CollisionRiskHigh
+    expr: min(policy_cpa_m) < ${CPA_MIN_M:-200} and min(policy_tcpa_min) < ${TCPA_MIN_MIN:-10}
+    for: 2m
+    labels: { severity: critical, service: "navstack" }
+    annotations:
+      summary: "Riesgo de colisión (CPA<${CPA_MIN_M:-200}m, TCPA<${TCPA_MIN_MIN:-10}min)"
+      description: "CPA/TCPA indican conflicto cercano según reglas COLREGs."
+
+  # 5) Cobertura deficiente sostenida en ruta (si usas cobertura 0..1)
+  - alert: CoverageLowOnRoute
+    expr: avg_over_time(route_coverage_score[30m]) < ${COVERAGE_MIN_SCORE:-0.3}
+    for: 30m
+    labels: { severity: info, service: "route_planner" }
+    annotations:
+      summary: "Cobertura baja en la ruta"
+      description: "El score de cobertura promedio cae por debajo de ${COVERAGE_MIN_SCORE:-0.3} durante 30m."
+
+# --- KPI-based alerts (rendered with env defaults) — v16.26 (build 2025-08-22T15:16:21.026770Z)
+- name: nereus-kpi
+  rules:
+  # Energy net window (kWh) below threshold
+  - alert: EnergyNetDeficitWarning
+    expr: energy_net_kwh_window < ${ENERGY_NET_WARN_KWH:-0.0}
+    for: ${ENERGY_NET_WARN_FOR:-6h}
+    labels: { severity: warning, service: "energyd" }
+    annotations:
+      summary: "Déficit de energía neta (ventana)"
+      description: "energy_net_kwh_window < ${ENERGY_NET_WARN_KWH:-0.0} durante ${ENERGY_NET_WARN_FOR:-6h} (PV+Hidro - Carga)."
+
+  - alert: EnergyNetDeficitCritical
+    expr: energy_net_kwh_window < ${ENERGY_NET_CRIT_KWH:--0.5}
+    for: ${ENERGY_NET_CRIT_FOR:-12h}
+    labels: { severity: critical, service: "energyd" }
+    annotations:
+      summary: "Déficit crítico de energía neta (ventana)"
+      description: "energy_net_kwh_window < ${ENERGY_NET_CRIT_KWH:--0.5} durante ${ENERGY_NET_CRIT_FOR:-12h}."
+
+  # Comms SLA (% window) below threshold
+  - alert: CommsSLAWarning
+    expr: comms_sla_percent_window < ${SLA_WARN_PERCENT:-90}
+    for: ${SLA_WARN_FOR:-2h}
+    labels: { severity: warning, service: "commsd" }
+    annotations:
+      summary: "SLA comunicaciones bajo (ventana)"
+      description: "SLA global < ${SLA_WARN_PERCENT:-90}% por ${SLA_WARN_FOR:-2h}."
+
+  - alert: CommsSLACritical
+    expr: comms_sla_percent_window < ${SLA_CRIT_PERCENT:-75}
+    for: ${SLA_CRIT_FOR:-4h}
+    labels: { severity: critical, service: "commsd" }
+    annotations:
+      summary: "SLA comunicaciones crítico (ventana)"
+      description: "SLA global < ${SLA_CRIT_PERCENT:-75}% por ${SLA_CRIT_FOR:-4h}."
+
+# --- Forecast-driven alerts — v16.27
+- name: nereus-forecast
+  rules:
+  - alert: SoCForecastWarn
+    expr: avg(energyd_soc_forecast_hours_percent{h="${SOC_FC_H1:-24}"}) < ${SOC_FC_T1:-30}
+    for: ${SOC_FC_FOR1:-30m}
+    labels: { severity: warning, service: "energyd" }
+    annotations:
+      summary: "SoC previsto < ${SOC_FC_T1:-30}% a ${SOC_FC_H1:-24}h"
+      description: "Proyección de SoC a ${SOC_FC_H1:-24}h por debajo de ${SOC_FC_T1:-30}%."
+
+  - alert: SoCForecastCritical
+    expr: avg(energyd_soc_forecast_hours_percent{h="${SOC_FC_H2:-36}"}) < ${SOC_FC_T2:-20}
+    for: ${SOC_FC_FOR2:-30m}
+    labels: { severity: critical, service: "energyd" }
+    annotations:
+      summary: "SoC previsto CRÍTICO < ${SOC_FC_T2:-20}% a ${SOC_FC_H2:-36}h"
+      description: "Proyección de SoC a ${SOC_FC_H2:-36}h por debajo de ${SOC_FC_T2:-20}%."
+
+  - alert: ForecastEnergyAndCoverageRisk
+    expr: (avg(energyd_soc_forecast_hours_percent{h="${SOC_FC_H1:-24}"}) < ${SOC_FC_T1:-30}) and (avg_over_time(route_coverage_score[30m]) < ${COVERAGE_MIN_SCORE:-0.3})
+    for: 30m
+    labels: { severity: critical, service: "controller" }
+    annotations:
+      summary: "Riesgo combinado: energía y cobertura"
+      description: "SoC previsto bajo a ${SOC_FC_H1:-24}h y cobertura promedio en ruta < ${COVERAGE_MIN_SCORE:-0.3}."

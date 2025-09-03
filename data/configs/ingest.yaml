@@ -1,0 +1,15 @@
+
+listen:
+  host: 0.0.0.0
+  port: 8081
+storage:
+  ndjson_path: logs/telemetry.ndjson
+  sqlite_path: data/telemetry.db
+  sqlite_enable: true
+auth:
+  tokens:
+    sensorsd_token_example: ingestor
+    operator_token_example: operator
+  roles:
+    ingestor: ["ingest.write"]
+    operator: ["ingest.write","ingest.read","ingest.query"]

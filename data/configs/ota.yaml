@@ -1,0 +1,12 @@
+
+enabled: true
+banks:
+  active: "A"   # A|B
+  last_ok: "A"
+paths:
+  bankA: "data/ota/bankA"
+  bankB: "data/ota/bankB"
+  meta:  "data/ota/ota_state.json"
+policy:
+  require_selfcheck_ok: true
+  rollback_on_fail: true

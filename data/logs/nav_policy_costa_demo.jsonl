@@ -1,0 +1,4 @@
+{"input": {"wave_height": 0.5, "depth": 30, "speed": 4.0}, "label": "eco"}
+{"input": {"wave_height": 0.7, "depth": 25, "speed": 5.0}, "label": "nocturno"}
+{"input": {"wave_height": 0.3, "depth": 40, "speed": 3.0}, "label": "sigilo"}
+{"input": {"wave_height": 0.6, "depth": 35, "speed": 6.0}, "label": "crucero"}

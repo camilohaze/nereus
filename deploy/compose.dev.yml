@@ -1,0 +1,891 @@
+name: nereus-dev
+services:
+  app_controller:
+    build:
+      context: ..
+      dockerfile: apps/controller/Dockerfile
+    working_dir: /app
+    env_file:
+    - .env
+    profiles:
+    - core
+    volumes:
+    - ../:/app:rw
+    command: bash -lc "python -m uvicorn apps.controller.main:app --host 0.0.0.0 --port
+      17001 --reload"
+    healthcheck:
+      test:
+      - CMD-SHELL
+      - curl -fsS http://localhost:17001/health || exit 1
+      interval: 30s
+      timeout: 5s
+      retries: 5
+    networks:
+    - nereus
+    labels:
+      prometheus.enable: 'true'
+      prometheus.port: '17001'
+  app_energyd:
+    build:
+      context: ..
+      dockerfile: apps/energyd/Dockerfile
+    working_dir: /app
+    env_file:
+    - .env
+    profiles:
+    - core
+    volumes:
+    - ../:/app:rw
+    command: bash -lc "python -m uvicorn apps.energyd.main:app --host 0.0.0.0 --port
+      17002 --reload"
+    healthcheck:
+      test:
+      - CMD-SHELL
+      - curl -fsS http://localhost:17002/health || exit 1
+      interval: 30s
+      timeout: 5s
+      retries: 5
+    networks:
+    - nereus
+    labels:
+      prometheus.enable: 'true'
+      prometheus.port: '17002'
+  app_healthd:
+    build:
+      context: ..
+      dockerfile: apps/healthd/Dockerfile
+    working_dir: /app
+    env_file:
+    - .env
+    profiles:
+    - core
+    volumes:
+    - ../:/app:rw
+    command: bash -lc "python -m uvicorn apps.healthd.main:app --host 0.0.0.0 --port
+      17003 --reload"
+    healthcheck:
+      test:
+      - CMD-SHELL
+      - curl -fsS http://localhost:17003/health || exit 1
+      interval: 30s
+      timeout: 5s
+      retries: 5
+    networks:
+    - nereus
+    labels:
+      prometheus.enable: 'true'
+      prometheus.port: '17003'
+  app_navstack:
+    build:
+      context: ..
+      dockerfile: apps/navstack/Dockerfile
+    working_dir: /app
+    env_file:
+    - .env
+    profiles:
+    - core
+    volumes:
+    - ../:/app:rw
+    command: bash -lc "python -m uvicorn apps.navstack.main:app --host 0.0.0.0 --port
+      17004 --reload"
+    healthcheck:
+      test:
+      - CMD-SHELL
+      - curl -fsS http://localhost:17004/health || exit 1
+      interval: 30s
+      timeout: 5s
+      retries: 5
+    networks:
+    - nereus
+    labels:
+      prometheus.enable: 'true'
+      prometheus.port: '17004'
+  app_payloadd:
+    build:
+      context: ..
+      dockerfile: apps/payloadd/Dockerfile
+    working_dir: /app
+    env_file:
+    - .env
+    profiles:
+    - core
+    volumes:
+    - ../:/app:rw
+    command: bash -lc "python -m apps.payloadd.main"
+    healthcheck:
+      test:
+      - CMD-SHELL
+      - pgrep -f 'python -m' >/dev/null || exit 1
+      interval: 30s
+      timeout: 5s
+      retries: 5
+      start_period: 10s
+    networks:
+    - nereus
+  app_sensorsd:
+    build:
+      context: ..
+      dockerfile: apps/sensorsd/Dockerfile
+    working_dir: /app
+    env_file:
+    - .env
+    profiles:
+    - core
+    volumes:
+    - ../:/app:rw
+    command: bash -lc "python -m uvicorn apps.sensorsd.main:app --host 0.0.0.0 --port
+      17006 --reload"
+    healthcheck:
+      test:
+      - CMD-SHELL
+      - curl -fsS http://localhost:17006/health || exit 1
+      interval: 30s
+      timeout: 5s
+      retries: 5
+    networks:
+    - nereus
+    labels:
+      prometheus.enable: 'true'
+      prometheus.port: '17006'
+  app_vision_markersd:
+    build:
+      context: ..
+      dockerfile: apps/vision_markersd/Dockerfile
+    working_dir: /app
+    env_file:
+    - .env
+    profiles:
+    - core
+    - sim
+    volumes:
+    - ../:/app:rw
+    command: bash -lc "python -m apps.vision_markersd.main"
+    healthcheck:
+      test:
+      - CMD-SHELL
+      - pgrep -f 'python -m' >/dev/null || exit 1
+      interval: 30s
+      timeout: 5s
+      retries: 5
+      start_period: 10s
+    networks:
+    - nereus
+  service_api_gateway:
+    build:
+      context: ..
+      dockerfile: services/api_gateway/Dockerfile
+    working_dir: /app
+    env_file:
+    - .env
+    profiles:
+    - core
+    - web
+    volumes:
+    - ../:/app:rw
+    command: bash -lc "python -m uvicorn services.api_gateway.main:app --host 0.0.0.0
+      --port 18000 --reload"
+    ports:
+    - 18000:18000
+    healthcheck:
+      test:
+      - CMD-SHELL
+      - curl -fsS http://localhost:18000/health || exit 1
+      interval: 30s
+      timeout: 5s
+      retries: 5
+    networks:
+    - nereus
+    labels:
+      prometheus.enable: 'true'
+      prometheus.port: '18000'
+  service_ais:
+    build:
+      context: ..
+      dockerfile: services/ais/Dockerfile
+    working_dir: /app
+    env_file:
+    - .env
+    profiles:
+    - core
+    volumes:
+    - ../:/app:rw
+    command: bash -lc "python -m services.ais.main"
+    healthcheck:
+      test:
+      - CMD-SHELL
+      - pgrep -f 'python -m' >/dev/null || exit 1
+      interval: 30s
+      timeout: 5s
+      retries: 5
+    networks:
+    - nereus
+  service_alerts:
+    build:
+      context: ..
+      dockerfile: services/alerts/Dockerfile
+    working_dir: /app
+    env_file:
+    - .env
+    profiles:
+    - core
+    volumes:
+    - ../:/app:rw
+    command: bash -lc "python -m uvicorn services.alerts.main:app --host 0.0.0.0 --port
+      18004 --reload"
+    healthcheck:
+      test:
+      - CMD-SHELL
+      - curl -fsS http://localhost:18004/health || exit 1
+      interval: 30s
+      timeout: 5s
+      retries: 5
+    networks:
+    - nereus
+    labels:
+      prometheus.enable: 'true'
+      prometheus.port: '18004'
+  service_autopilot:
+    build:
+      context: ..
+      dockerfile: services/autopilot/Dockerfile
+    working_dir: /app
+    env_file:
+    - .env
+    profiles:
+    - core
+    volumes:
+    - ../:/app:rw
+    command: bash -lc "python -m services.autopilot.main"
+    healthcheck:
+      test:
+      - CMD-SHELL
+      - pgrep -f 'python -m' >/dev/null || exit 1
+      interval: 30s
+      timeout: 5s
+      retries: 5
+    networks:
+    - nereus
+  service_commsd:
+    build:
+      context: ..
+      dockerfile: services/commsd/Dockerfile
+    working_dir: /app
+    env_file:
+    - .env
+    profiles:
+    - core
+    volumes:
+    - ../:/app:rw
+    command: bash -lc "python -m services.commsd.main"
+    healthcheck:
+      test:
+      - CMD-SHELL
+      - pgrep -f 'python -m' >/dev/null || exit 1
+      interval: 30s
+      timeout: 5s
+      retries: 5
+    networks:
+    - nereus
+  service_dtn:
+    build:
+      context: ..
+      dockerfile: services/dtn/Dockerfile
+    working_dir: /app
+    env_file:
+    - .env
+    profiles:
+    - core
+    volumes:
+    - ../:/app:rw
+    command: bash -lc "python -m services.dtn.main"
+    healthcheck:
+      test:
+      - CMD-SHELL
+      - pgrep -f 'python -m' >/dev/null || exit 1
+      interval: 30s
+      timeout: 5s
+      retries: 5
+    networks:
+    - nereus
+  service_forecast:
+    build:
+      context: ..
+      dockerfile: services/forecast/Dockerfile
+    working_dir: /app
+    env_file:
+    - .env
+    profiles:
+    - core
+    volumes:
+    - ../:/app:rw
+    command: bash -lc "python -m uvicorn services.forecast.main:app --host 0.0.0.0
+      --port 18003 --reload"
+    healthcheck:
+      test:
+      - CMD-SHELL
+      - curl -fsS http://localhost:18003/health || exit 1
+      interval: 30s
+      timeout: 5s
+      retries: 5
+    networks:
+    - nereus
+    labels:
+      prometheus.enable: 'true'
+      prometheus.port: '18003'
+  service_geofence:
+    build:
+      context: ..
+      dockerfile: services/geofence/Dockerfile
+    working_dir: /app
+    env_file:
+    - .env
+    profiles:
+    - core
+    volumes:
+    - ../:/app:rw
+    command: bash -lc "python -m uvicorn services.geofence.main:app --host 0.0.0.0
+      --port 18001 --reload"
+    healthcheck:
+      test:
+      - CMD-SHELL
+      - curl -fsS http://localhost:18001/health || exit 1
+      interval: 30s
+      timeout: 5s
+      retries: 5
+    networks:
+    - nereus
+    labels:
+      prometheus.enable: 'true'
+      prometheus.port: '18001'
+  service_hil:
+    build:
+      context: ..
+      dockerfile: services/hil/Dockerfile
+    working_dir: /app
+    env_file:
+    - .env
+    profiles:
+    - core
+    volumes:
+    - ../:/app:rw
+    command: bash -lc "python -m uvicorn services.hil.main:app --host 0.0.0.0 --port
+      18009 --reload"
+    healthcheck:
+      test:
+      - CMD-SHELL
+      - curl -fsS http://localhost:18009/health || exit 1
+      interval: 30s
+      timeout: 5s
+      retries: 5
+    networks:
+    - nereus
+    labels:
+      prometheus.enable: 'true'
+      prometheus.port: '18009'
+  service_ia:
+    build:
+      context: ..
+      dockerfile: services/ia/Dockerfile
+    working_dir: /app
+    env_file:
+    - .env
+    profiles:
+    - core
+    volumes:
+    - ../:/app:rw
+    command: bash -lc "python -m services.ia.main"
+    healthcheck:
+      test:
+      - CMD-SHELL
+      - pgrep -f 'python -m services.ia.main' >/dev/null || exit 1
+      interval: 30s
+      timeout: 5s
+      retries: 5
+    networks:
+    - nereus
+  service_observability:
+    build:
+      context: ..
+      dockerfile: services/observability/Dockerfile
+    working_dir: /app
+    env_file:
+    - .env
+    profiles:
+    - core
+    - observability
+    volumes:
+    - ../:/app:rw
+    command: bash -lc "python -m services.observability.main"
+    healthcheck:
+      test:
+      - CMD-SHELL
+      - pgrep -f 'python -m' >/dev/null || exit 1
+      interval: 30s
+      timeout: 5s
+      retries: 5
+    networks:
+    - nereus
+  service_ota_update:
+    build:
+      context: ..
+      dockerfile: services/ota_update/Dockerfile
+    working_dir: /app
+    env_file:
+    - .env
+    profiles:
+    - core
+    volumes:
+    - ../:/app:rw
+    command: bash -lc "python -m uvicorn services.ota_update.main:app --host 0.0.0.0
+      --port 18005 --reload"
+    healthcheck:
+      test:
+      - CMD-SHELL
+      - curl -fsS http://localhost:18005/health || exit 1
+      interval: 30s
+      timeout: 5s
+      retries: 5
+    networks:
+    - nereus
+    labels:
+      prometheus.enable: 'true'
+      prometheus.port: '18005'
+  service_replay:
+    build:
+      context: ..
+      dockerfile: services/replay/Dockerfile
+    working_dir: /app
+    env_file:
+    - .env
+    profiles:
+    - core
+    - sim
+    volumes:
+    - ../:/app:rw
+    command: bash -lc "python -m uvicorn services.replay.main:app --host 0.0.0.0 --port
+      18007 --reload"
+    healthcheck:
+      test:
+      - CMD-SHELL
+      - curl -fsS http://localhost:18007/health || exit 1
+      interval: 30s
+      timeout: 5s
+      retries: 5
+    networks:
+    - nereus
+    labels:
+      prometheus.enable: 'true'
+      prometheus.port: '18007'
+  service_report_service:
+    build:
+      context: ..
+      dockerfile: services/report_service/Dockerfile
+    working_dir: /app
+    env_file:
+    - .env
+    profiles:
+    - core
+    volumes:
+    - ../:/app:rw
+    command: bash -lc "python -m uvicorn services.report_service.main:app --host 0.0.0.0
+      --port 18008 --reload"
+    healthcheck:
+      test:
+      - CMD-SHELL
+      - curl -fsS http://localhost:18008/health || exit 1
+      interval: 30s
+      timeout: 5s
+      retries: 5
+    networks:
+    - nereus
+    labels:
+      prometheus.enable: 'true'
+      prometheus.port: '18008'
+  service_route_planner:
+    build:
+      context: ..
+      dockerfile: services/router_planner/Dockerfile
+    working_dir: /app
+    env_file:
+    - .env
+    profiles:
+    - core
+    - qgis
+    volumes:
+    - ../:/app:rw
+    command: bash -lc "python -m uvicorn services.router_planner.main:app --host 0.0.0.0
+      --port 18002 --reload"
+    healthcheck:
+      test:
+      - CMD-SHELL
+      - curl -fsS http://localhost:18002/health || exit 1
+      interval: 30s
+      timeout: 5s
+      retries: 5
+    networks:
+    - nereus
+    labels:
+      prometheus.enable: 'true'
+      prometheus.port: '18002'
+  service_sim_orchestrator:
+    build:
+      context: ..
+      dockerfile: services/sim_orchestrator/Dockerfile
+    working_dir: /app
+    env_file:
+    - .env
+    profiles:
+    - sim
+    security_opt:
+    - seccomp=./security/seccomp-bridge.json
+    - apparmor=nereus-bridge
+    read_only: true
+    tmpfs:
+    - /tmp
+    user: 1000:1000
+    volumes:
+    - ./services/sim_orchestrator:/app:rw
+    - ./data:/app/data:rw
+    - ./runs:/app/runs:rw
+    - state_data:/app/state
+    - artifacts_data:/app/data/artifacts
+    command: bash -lc "python -m services.sim_orchestrator.main"
+    healthcheck:
+      test:
+      - CMD-SHELL
+      - pgrep -f 'python -m services.sim_orchestrator.main' >/dev/null || exit 1
+      interval: 30s
+      timeout: 5s
+      retries: 5
+    networks:
+    - nereus
+    - sim
+    - monitoring
+  service_telem_ingest:
+    build:
+      context: ..
+      dockerfile: services/telem_ingest/Dockerfile
+    working_dir: /app
+    env_file:
+    - .env
+    profiles:
+    - core
+    - storage
+    volumes:
+    - ../:/app:rw
+    command: bash -lc "python -m services.telem_ingest.main"
+    healthcheck:
+      test:
+      - CMD-SHELL
+      - pgrep -f 'python -m' >/dev/null || exit 1
+      interval: 30s
+      timeout: 5s
+      retries: 5
+    networks:
+    - nereus
+  service_timeseriesd:
+    build:
+      context: ..
+      dockerfile: services/timeseriesd/Dockerfile
+    working_dir: /app
+    env_file:
+    - .env
+    profiles:
+    - core
+    - storage
+    volumes:
+    - ../:/app:rw
+    command: bash -lc "python -m uvicorn services.timeseriesd.main:app --host 0.0.0.0
+      --port 18006 --reload"
+    healthcheck:
+      test:
+      - CMD-SHELL
+      - curl -fsS http://localhost:18006/health || exit 1
+      interval: 30s
+      timeout: 5s
+      retries: 5
+    networks:
+    - nereus
+    labels:
+      prometheus.enable: 'true'
+      prometheus.port: '18006'
+  web_frontend:
+    image: node:20
+    env_file:
+    - .env
+    profiles:
+    - web
+    working_dir: /app
+    volumes:
+    - ../web/frontend:/app:rw
+    command: bash -lc "npm install && npm run dev -- --host 0.0.0.0 --port 5173"
+    ports:
+    - 5173:5173
+    restart: unless-stopped
+    networks:
+    - nereus
+  qgis:
+    image: kartoza/qgis-server:latest
+    env_file:
+    - .env
+    profiles:
+    - qgis
+    expose:
+    - '80'
+    restart: unless-stopped
+    networks:
+    - nereus
+  loki:
+    image: grafana/loki:2.9.3
+    env_file:
+    - .env
+    profiles:
+    - observability
+    command: -config.file=/etc/loki/config.yml
+    volumes:
+    - ./monitoring/loki/config.yml:/etc/loki/config.yml:ro
+    - loki_data:/loki
+    ports:
+    - 3100:3100
+    restart: unless-stopped
+    networks:
+    - nereus
+  minio:
+    image: minio/minio:RELEASE.2024-06-13T22-53-53Z
+    env_file:
+    - .env
+    profiles:
+    - core
+    command: server /data --console-address ":9001"
+    volumes:
+    - minio_data:/data
+    ports:
+    - 9000:9000
+    - 9001:9001
+    healthcheck:
+      test:
+      - CMD-SHELL
+      - wget -q -O - http://localhost:9000/minio/health/live >/dev/null 2>&1 || exit
+        1
+      interval: 30s
+      timeout: 5s
+      retries: 5
+    networks:
+    - nereus
+  nats:
+    image: nats:2.10-alpine
+    env_file:
+    - .env
+    profiles:
+    - hw
+    command:
+    - -js
+    - -sd
+    - /var/lib/nats
+    - -m
+    - '8222'
+    ports:
+    - 4222:4222
+    - 8222:8222
+    volumes:
+    - nats_data:/var/lib/nats
+    networks:
+      nereus:
+        aliases:
+        - nats
+  mqtt:
+    image: eclipse-mosquitto:2
+    env_file:
+    - .env
+    profiles:
+    - hw
+    ports:
+    - 1883:1883
+    volumes:
+    - ./config/mosquitto:/mosquitto/config
+    - mosquitto_data:/mosquitto/data
+    networks:
+      nereus:
+        aliases:
+        - mqtt
+  redis:
+    image: redis:7-alpine
+    env_file:
+    - .env
+    profiles:
+    - hw
+    ports:
+    - 6379:6379
+    command:
+    - redis-server
+    - --save
+    - ''
+    - --appendonly
+    - 'no'
+    volumes:
+    - redis_data:/data
+    networks:
+      nereus:
+        aliases:
+        - redis
+  timeseriesdb:
+    image: timescale/timescaledb-ha:pg16
+    environment:
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-postgres}
+      POSTGRES_USER: ${POSTGRES_USER:-postgres}
+      POSTGRES_DB: ${POSTGRES_DB:-nereus}
+    ports:
+    - 5432:5432
+    volumes:
+    - timeseriesdb_data:/var/lib/postgresql/data
+    healthcheck:
+      test:
+      - CMD
+      - pg_isready
+      - -U
+      - postgres
+      interval: 30s
+      timeout: 5s
+      retries: 5
+    networks:
+    - nereus
+  prometheus:
+    image: prom/prometheus:latest
+    profiles:
+    - observability
+    volumes:
+    - ./monitoring/prometheus/rules:/etc/prometheus/rules:ro
+    - /var/run/docker.sock:/var/run/docker.sock:ro
+    - ./config/prometheus/prometheus.yml:/etc/prometheus/prometheus.yml:ro
+    ports:
+    - 9090:9090
+    networks:
+    - nereus
+    - monitoring
+  alertmanager:
+    image: prom/alertmanager:latest
+    env_file:
+    - .env
+    profiles:
+    - observability
+    volumes:
+    - ./monitoring/alertmanager/alertmanager.yml:/etc/alertmanager/alertmanager.yml
+    ports:
+    - 9093:9093
+    healthcheck:
+      test:
+      - CMD
+      - wget
+      - -q
+      - -O
+      - '-'
+      - http://localhost:9093/api/v2/status
+      interval: 30s
+      timeout: 5s
+      retries: 5
+    networks:
+    - nereus
+  grafana:
+    image: grafana/grafana:10.2.3
+    env_file:
+    - .env
+    profiles:
+    - observability
+    volumes:
+    - ./config/grafana:/etc/grafana/provisioning
+    - grafana_data:/var/lib/grafana
+    ports:
+    - 3000:3000
+    restart: unless-stopped
+    networks:
+    - nereus
+  promtail:
+    image: grafana/promtail:2.9.8
+    env_file:
+    - .env
+    profiles:
+    - observability
+    volumes:
+    - ./monitoring/promtail/config.yml:/etc/promtail/config.yml
+    - /var/log:/var/log:ro
+    command: -config.file=/etc/promtail/config.yml
+    healthcheck:
+      test:
+      - CMD
+      - wget
+      - -q
+      - -O
+      - '-'
+      - http://localhost:9080/metrics
+      interval: 30s
+      timeout: 5s
+      retries: 5
+    restart: unless-stopped
+    networks:
+    - nereus
+  caddy:
+    image: caddy:2.7.6-alpine
+    env_file:
+    - .env
+    profiles:
+    - web
+    ports:
+    - 80:80
+    - 443:443
+    volumes:
+    - ./caddy/Caddyfile:/etc/caddy/Caddyfile
+    - caddy_data:/data
+    - caddy_config:/config
+    depends_on:
+    - service_api_gateway
+    restart: unless-stopped
+    networks:
+    - nereus
+  cadvisor:
+    image: gcr.io/cadvisor/cadvisor:latest
+    container_name: cadvisor
+    profiles:
+    - observability
+    restart: unless-stopped
+    volumes:
+    - /:/rootfs:ro
+    - /var/run:/var/run:ro
+    - /sys:/sys:ro
+    - /var/lib/docker/:/var/lib/docker:ro
+    ports: []
+    networks:
+    - nereus
+  node_exporter:
+    image: prom/node-exporter:latest
+    container_name: node_exporter
+    profiles:
+    - observability
+    restart: unless-stopped
+    pid: host
+    volumes:
+    - /:/host:ro,rslave
+    command:
+    - --path.rootfs=/host
+    networks:
+    - nereus
+
+networks:
+  nereus:
+    name: nereus
+  sim:
+    name: sim
+  monitoring:
+    name: monitoring
+    driver: bridge
+volumes:
+  grafana_data: {}
+  loki_data: {}
+  caddy_data: {}
+  caddy_config: {}
+  minio_data: {}
+  nats_data: {}
+  mosquitto_data: {}
+  redis_data: {}
+  timeseriesdb_data: {}
+  state_data: {}
+  artifacts_data: {}

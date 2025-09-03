@@ -1,0 +1,8 @@
+
+enabled: true
+snr_db_thresholds:
+  high: {min: 20, fec: {k: 4, r: 0}, retry: 1}
+  mid:  {min: 10, fec: {k: 4, r: 1}, retry: 2}
+  low:  {min:  0, fec: {k: 4, r: 2}, retry: 3}
+  very_low: {min: -10, fec: {k: 4, r: 3}, retry: 4}
+defaults: {fec: {k: 4, r: 1}, retry: 2}

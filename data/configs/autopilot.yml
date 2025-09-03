@@ -1,0 +1,8 @@
+http:
+  host: "0.0.0.0"
+  port: 8085
+report:
+  interval_sec: 1
+control:
+  max_rudder_deg: 35
+  max_throttle: 1.0

@@ -1,0 +1,3 @@
+- [ ] Servicio arriba (`/health`=200)
+- [ ] `/routes/plan` retorna ≥3 alternativas
+- [ ] Métricas exportan

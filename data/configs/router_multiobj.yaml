@@ -1,0 +1,7 @@
+
+enabled: true
+weights:
+  meteo_cost: 0.6
+  slam_quality: 0.4
+slam:
+  min_quality: 0.5

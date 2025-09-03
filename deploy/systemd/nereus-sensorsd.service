@@ -1,0 +1,14 @@
+
+[Unit]
+Description=Nereus Sensors Daemon
+After=network.target
+
+[Service]
+WorkingDirectory=/opt/nereus
+ExecStart=/usr/bin/python3 apps/sensorsd/main.py
+Restart=always
+Environment=TH_BACKEND=bme280
+Environment=PROX_BACKEND=vl53l1x
+
+[Install]
+WantedBy=multi-user.target

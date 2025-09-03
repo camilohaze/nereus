@@ -1,0 +1,9 @@
+http:
+  enabled: true
+  host: "0.0.0.0"
+  port: 8084
+report:
+  interval_sec: 1
+nav:
+  loiter_radius_nm: 0.1
+  rtb_speed_kn: 3.0

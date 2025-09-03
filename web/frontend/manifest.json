@@ -1,0 +1,10 @@
+
+{
+  "name": "Nereus Dashboard",
+  "short_name": "Nereus",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#111",
+  "theme_color": "#111",
+  "icons": []
+}

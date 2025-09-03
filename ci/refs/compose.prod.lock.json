@@ -1,0 +1,279 @@
+{
+  "services": {
+    "app_controller": {
+      "ports": [],
+      "image": null,
+      "build": {
+        "context": "..",
+        "dockerfile": "apps/controller/Dockerfile"
+      }
+    },
+    "app_energyd": {
+      "ports": [],
+      "image": null,
+      "build": {
+        "context": "..",
+        "dockerfile": "apps/energyd/Dockerfile"
+      }
+    },
+    "app_healthd": {
+      "ports": [],
+      "image": null,
+      "build": {
+        "context": "..",
+        "dockerfile": "apps/healthd/Dockerfile"
+      }
+    },
+    "app_navstack": {
+      "ports": [],
+      "image": null,
+      "build": {
+        "context": "..",
+        "dockerfile": "apps/navstack/Dockerfile"
+      }
+    },
+    "app_payloadd": {
+      "ports": [],
+      "image": null,
+      "build": {
+        "context": "..",
+        "dockerfile": "apps/payloadd/Dockerfile"
+      }
+    },
+    "app_sensorsd": {
+      "ports": [],
+      "image": null,
+      "build": {
+        "context": "..",
+        "dockerfile": "apps/sensorsd/Dockerfile"
+      }
+    },
+    "app_vision_markersd": {
+      "ports": [],
+      "image": null,
+      "build": {
+        "context": "..",
+        "dockerfile": "apps/vision_markersd/Dockerfile"
+      }
+    },
+    "service_api_gateway": {
+      "ports": [],
+      "image": null,
+      "build": {
+        "context": "..",
+        "dockerfile": "services/api_gateway/Dockerfile"
+      }
+    },
+    "service_ais": {
+      "ports": [],
+      "image": null,
+      "build": {
+        "context": "..",
+        "dockerfile": "services/ais/Dockerfile"
+      }
+    },
+    "service_alerts": {
+      "ports": [],
+      "image": null,
+      "build": {
+        "context": "..",
+        "dockerfile": "services/alerts/Dockerfile"
+      }
+    },
+    "service_autopilot": {
+      "ports": [],
+      "image": null,
+      "build": {
+        "context": "..",
+        "dockerfile": "services/autopilot/Dockerfile"
+      }
+    },
+    "service_commsd": {
+      "ports": [],
+      "image": null,
+      "build": {
+        "context": "..",
+        "dockerfile": "services/commsd/Dockerfile"
+      }
+    },
+    "service_dtn": {
+      "ports": [],
+      "image": null,
+      "build": {
+        "context": "..",
+        "dockerfile": "services/dtn/Dockerfile"
+      }
+    },
+    "service_forecast": {
+      "ports": [],
+      "image": null,
+      "build": {
+        "context": "..",
+        "dockerfile": "services/forecast/Dockerfile"
+      }
+    },
+    "service_geofence": {
+      "ports": [],
+      "image": null,
+      "build": {
+        "context": "..",
+        "dockerfile": "services/geofence/Dockerfile"
+      }
+    },
+    "service_hil": {
+      "ports": [],
+      "image": null,
+      "build": {
+        "context": "..",
+        "dockerfile": "services/hil/Dockerfile"
+      }
+    },
+    "service_observability": {
+      "ports": [],
+      "image": null,
+      "build": {
+        "context": "..",
+        "dockerfile": "services/observability/Dockerfile"
+      }
+    },
+    "service_ota_update": {
+      "ports": [],
+      "image": null,
+      "build": {
+        "context": "..",
+        "dockerfile": "services/ota_update/Dockerfile"
+      }
+    },
+    "service_replay": {
+      "ports": [],
+      "image": null,
+      "build": {
+        "context": "..",
+        "dockerfile": "services/replay/Dockerfile"
+      }
+    },
+    "service_report_service": {
+      "ports": [],
+      "image": null,
+      "build": {
+        "context": "..",
+        "dockerfile": "services/report_service/Dockerfile"
+      }
+    },
+    "service_route_planner": {
+      "ports": [],
+      "image": null,
+      "build": {
+        "context": "..",
+        "dockerfile": "services/router_planner/Dockerfile"
+      }
+    },
+    "service_sim_orchestrator": {
+      "ports": [],
+      "image": null,
+      "build": {
+        "context": "..",
+        "dockerfile": "services/sim_orchestrator/Dockerfile"
+      }
+    },
+    "service_telem_ingest": {
+      "ports": [],
+      "image": null,
+      "build": {
+        "context": "..",
+        "dockerfile": "services/telem_ingest/Dockerfile"
+      }
+    },
+    "service_timeseriesd": {
+      "ports": [],
+      "image": null,
+      "build": {
+        "context": "..",
+        "dockerfile": "services/timeseriesd/Dockerfile"
+      }
+    },
+    "web_frontend": {
+      "ports": [],
+      "image": "node:20",
+      "build": null
+    },
+    "qgis": {
+      "ports": [],
+      "image": "kartoza/qgis-server:latest",
+      "build": null
+    },
+    "loki": {
+      "ports": [],
+      "image": "grafana/loki:2.9.3",
+      "build": null
+    },
+    "minio": {
+      "ports": [],
+      "image": "minio/minio:RELEASE.2024-06-13T22-53-53Z",
+      "build": null
+    },
+    "nats": {
+      "ports": [],
+      "image": "nats:2.10-alpine",
+      "build": null
+    },
+    "mqtt": {
+      "ports": [],
+      "image": "eclipse-mosquitto:2",
+      "build": null
+    },
+    "redis": {
+      "ports": [],
+      "image": "redis:7-alpine",
+      "build": null
+    },
+    "timeseriesdb": {
+      "ports": [],
+      "image": "timescale/timescaledb-ha:pg16",
+      "build": null
+    },
+    "prometheus": {
+      "ports": [],
+      "image": "prom/prometheus:latest",
+      "build": null
+    },
+    "alertmanager": {
+      "ports": [],
+      "image": "prom/alertmanager:latest",
+      "build": null
+    },
+    "grafana": {
+      "ports": [],
+      "image": "grafana/grafana:10.2.3",
+      "build": null
+    },
+    "promtail": {
+      "ports": [],
+      "image": "grafana/promtail:2.9.8",
+      "build": null
+    },
+    "caddy": {
+      "ports": [],
+      "image": "caddy:2.7.6-alpine",
+      "build": null
+    },
+    "cadvisor": {
+      "ports": [],
+      "image": "gcr.io/cadvisor/cadvisor:latest",
+      "build": null
+    },
+    "node_exporter": {
+      "ports": [],
+      "image": "prom/node-exporter:latest",
+      "build": null
+    },
+    "service_ia": {
+      "ports": [],
+      "image": null,
+      "build": {
+        "context": "..",
+        "dockerfile": "services/ia/Dockerfile"
+      }
+    }
+  }
+}

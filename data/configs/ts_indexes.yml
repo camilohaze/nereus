@@ -1,0 +1,7 @@
+# Additional ts indexes per frequent metric/tag
+metrics:
+  - soc
+  - temp
+tags:
+  - veh
+  - site

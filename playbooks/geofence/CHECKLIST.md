@@ -1,0 +1,1 @@
+- [ ] Limites de velocidad y avoid según zona/horario

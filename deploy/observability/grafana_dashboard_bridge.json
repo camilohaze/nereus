@@ -1,0 +1,59 @@
+{
+  "title": "Nereus \u2014 Sim Orchestrator (Bridge)",
+  "panels": [
+    {
+      "type": "stat",
+      "title": "Queue Slots Free",
+      "targets": [
+        {
+          "expr": "bridge_queue_slots_available"
+        }
+      ]
+    },
+    {
+      "type": "graph",
+      "title": "Jobs Started/Canceled",
+      "targets": [
+        {
+          "expr": "rate(jobs_started_total[5m])"
+        },
+        {
+          "expr": "rate(jobs_canceled_total[5m])"
+        }
+      ]
+    },
+    {
+      "type": "graph",
+      "title": "Artifacts Bytes Written",
+      "targets": [
+        {
+          "expr": "rate(artifacts_bytes_written_total[5m])"
+        }
+      ]
+    },
+    {
+      "type": "stat",
+      "title": "Queue Tokens (Redis)",
+      "targets": [
+        {
+          "expr": "bridge_queue_tokens_available"
+        }
+      ]
+    },
+    {
+      "type": "stat",
+      "title": "Redis Up",
+      "targets": [
+        {
+          "expr": "redis_up{service=\"bridge\"}"
+        }
+      ]
+    }
+  ],
+  "time": {
+    "from": "now-24h",
+    "to": "now"
+  },
+  "schemaVersion": 36,
+  "version": 2
+}

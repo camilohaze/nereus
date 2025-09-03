@@ -1,0 +1,36 @@
+
+#!/usr/bin/env bash
+set -euo pipefail
+
+# Hook idempotente: valida que no se toquen deploy/compose.dev.yml ni deploy/compose.prod.yml sin actualizar ambos.
+changes=$(git diff --cached --name-only || true)
+
+if echo "$changes" | grep -q "^deploy/compose.dev.yml$"; then
+  if ! echo "$changes" | grep -q "^deploy/compose.prod.yml$"; then
+    echo "[GUARDRAIL] Modificaste compose.dev.yml pero no compose.prod.yml. Agrega el cambio equivalente o aborta."
+    exit 1
+  fi
+fi
+if echo "$changes" | grep -q "^deploy/compose.prod.yml$"; then
+  if ! echo "$changes" | grep -q "^deploy/compose.dev.yml$"; then
+    echo "[GUARDRAIL] Modificaste compose.prod.yml pero no compose.dev.yml. Agrega el cambio equivalente o aborta."
+    exit 1
+  fi
+fi
+
+# Validación rápida de .env.sample (modo unit: warn)
+export NEREUS_TEST_PROFILE=${NEREUS_TEST_PROFILE:-unit}
+python3 tools/validators/check_env_sample.py || true
+
+# Bloquea adición de placeholders/mocks en productivo (simple heuristic)
+if echo "$changes" | grep -E '\.py$' >/dev/null; then
+  files=$(echo "$changes" | grep -E '\.py$' || true)
+  if [ -n "$files" ]; then
+    if git diff --cached -- $files | grep -E 'TODO|PLACEHOLDER|pass\s*$' >/dev/null; then
+      echo "[GUARDRAIL] Detectados TODO/PLACEHOLDER/pass en código productivo. Limpia antes de commitear."
+      exit 1
+    fi
+  fi
+fi
+
+exit 0

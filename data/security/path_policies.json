@@ -1,0 +1,9 @@
+{
+  "POST:/mission/plan": "mission:write",
+  "POST:/dtn/dispatch": "dtn:dispatch",
+  "POST:/grib/upload": "grib:write",
+  "POST:/maps/geofence/update": "mission:write",
+  "POST:/hil/play/load": "hil:write",
+  "POST:/mission/validate": "mission:read",
+  "POST:/nav/colregs/check": "mission:read"
+}

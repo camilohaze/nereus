@@ -1,0 +1,3 @@
+- [ ] Batería en WARN/CRIT según SOH
+- [ ] Motor WARN por T°
+- [ ] Turbinas WARN/CRIT por rpm_drop

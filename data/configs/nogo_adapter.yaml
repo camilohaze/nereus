@@ -1,0 +1,5 @@
+
+enabled: true
+# Módulo y función del motor No-Go existente. Si no existe, el adaptador actúa como pass-through.
+provider_module: "services.router_planner.nogo_engine"
+provider_fn: "score_route"

@@ -1,0 +1,9 @@
+http:
+  host: "0.0.0.0"
+  port: 8090
+sources:
+  runtime_dir: "data/runtime"
+  reports_dir: "data/reports"
+features:
+  expose_dashboard: true
+  expose_alerts: true

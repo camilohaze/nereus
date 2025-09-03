@@ -1,0 +1,51 @@
+{
+  "annotations": {
+    "list": [
+      {
+        "builtIn": 1,
+        "type": "dashboard"
+      }
+    ]
+  },
+  "panels": [
+    {
+      "type": "timeseries",
+      "title": "Vibraci\u00f3n - bandas (norm)",
+      "targets": [
+        {
+          "expr": "nereus_custom_gauge{metric=\"vib_band\"}",
+          "refId": "A"
+        }
+      ],
+      "gridPos": {
+        "h": 8,
+        "w": 24,
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "type": "timeseries",
+      "title": "Ac\u00fastica - cav/leak score",
+      "targets": [
+        {
+          "expr": "nereus_custom_gauge{metric=\"acoustic_score\"}",
+          "refId": "A"
+        }
+      ],
+      "gridPos": {
+        "h": 8,
+        "w": 24,
+        "x": 0,
+        "y": 8
+      }
+    }
+  ],
+  "schemaVersion": 36,
+  "version": 1,
+  "title": "Nereus \u2014 Salud predictiva",
+  "time": {
+    "from": "now-6h",
+    "to": "now"
+  }
+}

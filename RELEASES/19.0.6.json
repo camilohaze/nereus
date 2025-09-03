@@ -1,0 +1,5523 @@
+{
+  "version": "19.0.6",
+  "timestamp_utc": 1756430259,
+  "files": [
+    {
+      "path": ".env",
+      "sha256": "cbb580dc2a7a04fbb2a6bf32fc12870b9566b0e59f3852371c8d0dd0424deca6",
+      "size": 368
+    },
+    {
+      "path": ".env.sample",
+      "sha256": "1fc1530323f4b7b031b1b5c3a13f70d0b9aae41c5349dcb9c93a8e140961f81c",
+      "size": 6715
+    },
+    {
+      "path": ".github/workflows/release-check.yml",
+      "sha256": "a697259fee8581a4824313602d457a5bb578878b15922b0f75816b73239054c1",
+      "size": 819
+    },
+    {
+      "path": "CHANGELOG.md",
+      "sha256": "a8cf8849755bde4d0675367c02fcc595bb72cb4da88e7839ce250b2ba33d61fe",
+      "size": 11107
+    },
+    {
+      "path": "Makefile",
+      "sha256": "ac46f00508de56c983c5d18815c4b21de0cf5bb6a1b43a6935416093142692b7",
+      "size": 4238
+    },
+    {
+      "path": "PENDING.md",
+      "sha256": "6f1bdfe4ba7e4623e44113f5640a673503dbd5baff9606b20c02bcaa77ef2cda",
+      "size": 1497
+    },
+    {
+      "path": "RELEASES/19.0.2.json",
+      "sha256": "1ec45b201dcbdf4cbef2efba6ac208a9352798f257fd74da49c4e3f70e0abacd",
+      "size": 172237
+    },
+    {
+      "path": "RELEASES/19.0.3.json",
+      "sha256": "2babab527a4eb4b90190eff8d99fc79aae7d7c0cfae881a1eb888700078d7df3",
+      "size": 172558
+    },
+    {
+      "path": "RELEASES/19.0.4.json",
+      "sha256": "62389a3eb4b1a71f16ba844124a0fef78dd2b3edb97cd52177ba53c0f8faec4a",
+      "size": 173538
+    },
+    {
+      "path": "RELEASES/19.0.5.json",
+      "sha256": "a5aafbfd90f24bdfc810f8efca3e319db072b5921bc89ea2cf0bf2c442aa346f",
+      "size": 173840
+    },
+    {
+      "path": "VERSION",
+      "sha256": "e35fb23ccc753cc277841736fa3662c8d447ad9c8eb829de721788fe002c31b9",
+      "size": 7
+    },
+    {
+      "path": "VERSIONS.md",
+      "sha256": "44e2350efe5035da1666fa6382817a6491baf1dbfc5b7377dc6f7bfc0c59f837",
+      "size": 871
+    },
+    {
+      "path": "VERSIONS_INDEX.json",
+      "sha256": "54fd6f7a06b9eb23fd14af63d2386c59a06030727447f46603b34cf8c44ab429",
+      "size": 1452
+    },
+    {
+      "path": "apps/__init__.py",
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "size": 1
+    },
+    {
+      "path": "apps/controller/.dockerignore",
+      "sha256": "cecab0097971abe1c4056172b0989098f425f9d8c8c29cf53670484f3eb87cec",
+      "size": 83
+    },
+    {
+      "path": "apps/controller/Dockerfile",
+      "sha256": "602efc8b3d0d3094da35b68a3be5b840d98515ff3cea4d083bfaf43549947c6c",
+      "size": 1073
+    },
+    {
+      "path": "apps/controller/__init__.py",
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "size": 1
+    },
+    {
+      "path": "apps/controller/alert_action_api.py",
+      "sha256": "de6f1b1bd22f2af139902a983fd8f0771895ec6d666b028ee3c415b41cecebd7",
+      "size": 3798
+    },
+    {
+      "path": "apps/controller/cmd_channel.py",
+      "sha256": "32cf50e63539f072312d2162256cbf2f46a3fcae3706ec2950e8e0c0e0520032",
+      "size": 1048
+    },
+    {
+      "path": "apps/controller/deps.py",
+      "sha256": "b8b8aad77f0a399a79e555ce95aa49e29649bdd759420ebab464191aab691f73",
+      "size": 1933
+    },
+    {
+      "path": "apps/controller/fsm.py",
+      "sha256": "c5fa3a08612193d7cedbb267ac3ddfb03acb1b583beb92a234d8feffb51f950b",
+      "size": 1901
+    },
+    {
+      "path": "apps/controller/http_clients.py",
+      "sha256": "3cb131d83f02c131d46a98ec97bf348ff20f3e6952633965c8c34a38746fc144",
+      "size": 1235
+    },
+    {
+      "path": "apps/controller/loiter_middayd.py",
+      "sha256": "05219164297aff7d11b2b9f61fc713aafbaebade4bee13da156a51810a4c2203",
+      "size": 2174
+    },
+    {
+      "path": "apps/controller/main.py",
+      "sha256": "2eabd1eecb79bcda091f9228388000b568f2856354a6dcd1abf7b8d12e0fffe9",
+      "size": 2013
+    },
+    {
+      "path": "apps/controller/maintenance_dock.py",
+      "sha256": "9392f9b9e50c7200bf8cfd0fbeec72df11dd675450c47be9ac3c13fb2d3eca60",
+      "size": 998
+    },
+    {
+      "path": "apps/controller/mission_control.py",
+      "sha256": "443cf17baa438902ba1014aa92f550d32bf88772c2021c705d92abf6057ab6b7",
+      "size": 2023
+    },
+    {
+      "path": "apps/controller/policy.py",
+      "sha256": "27efcdff91e0d9dbc248cf8ede1466dcbd0b31609492bdf4ff7b5ee3ba57e586",
+      "size": 2371
+    },
+    {
+      "path": "apps/controller/profile_debounce.py",
+      "sha256": "b55d55783ad1ab82a566a912f1946f08f0b6add04dd6f82e60d4e0e48040c0f5",
+      "size": 4722
+    },
+    {
+      "path": "apps/controller/requirements.txt",
+      "sha256": "0faff5a6b205c5e2113a0f8343ad0a89011938593b7278685318a1f35a628314",
+      "size": 164
+    },
+    {
+      "path": "apps/controller/state_store.py",
+      "sha256": "746c84e9b4983bc8ece51784b4a05cf7dfac6ba4c4da242cee738b1bb112eacc",
+      "size": 1913
+    },
+    {
+      "path": "apps/energyd/.dockerignore",
+      "sha256": "cecab0097971abe1c4056172b0989098f425f9d8c8c29cf53670484f3eb87cec",
+      "size": 83
+    },
+    {
+      "path": "apps/energyd/Dockerfile",
+      "sha256": "602efc8b3d0d3094da35b68a3be5b840d98515ff3cea4d083bfaf43549947c6c",
+      "size": 1073
+    },
+    {
+      "path": "apps/energyd/adaptive_cruise.py",
+      "sha256": "54b6a9b2d2e1e18e6708f40e67370dd9d2bae20fbc291bde5e5176d35be35965",
+      "size": 1978
+    },
+    {
+      "path": "apps/energyd/anomaly_service.py",
+      "sha256": "1b597c89e7fb34aa7264fb2e9723c4f5b1989f2ab5069233c3e20c348238cf9f",
+      "size": 445
+    },
+    {
+      "path": "apps/energyd/antifoulingd.py",
+      "sha256": "0b037ce4b0308982c9dbc245f9f242a69b9633b437c2f0b520020b214aa3aefe",
+      "size": 571
+    },
+    {
+      "path": "apps/energyd/api.py",
+      "sha256": "5ab3214d35a5fa2723b88050e5f4ee2aa0e5077bb66b25f86b3d7d10ef4f82fa",
+      "size": 1138
+    },
+    {
+      "path": "apps/energyd/energy_statusd.py",
+      "sha256": "d68c08808d346ca31ba647f31ff2c614537da248a62b201936e55a00efc46f1c",
+      "size": 1909
+    },
+    {
+      "path": "apps/energyd/forecastd.py",
+      "sha256": "eebd4d5b528def8e9e6237770fa85f3e1ee60358874195757f81e3a6dd46335a",
+      "size": 1639
+    },
+    {
+      "path": "apps/energyd/iv_sweepd.py",
+      "sha256": "6cd6aed73f28fefeeef1ec6bb85fac2259d7e86157197158bee4a2904b82f623",
+      "size": 3524
+    },
+    {
+      "path": "apps/energyd/load_schedulerd.py",
+      "sha256": "4932189af7418e5760e26975f93fb572a5a15513cc1003e3e49970bcd7329dca",
+      "size": 741
+    },
+    {
+      "path": "apps/energyd/main.py",
+      "sha256": "187bb03a5adb17a4574e9cdbaab903f1572bd01ba28158d0423659af6fe76f88",
+      "size": 4408
+    },
+    {
+      "path": "apps/energyd/policy.py",
+      "sha256": "278d497e0a8ef4c1ec5d4f7a472375ec8b100e35eb2da0718507c3e010992e36",
+      "size": 2162
+    },
+    {
+      "path": "apps/energyd/requirements.txt",
+      "sha256": "ad349e079cd53e38be64a2ddffd5317ebfdfd39a404ab340250f706fb9cd9654",
+      "size": 216
+    },
+    {
+      "path": "apps/energyd/solar_windowd.py",
+      "sha256": "89cf57bf8bc7b940d2a6d2bc20d5f7722431d78bd5220e9cac60cc39935b7631",
+      "size": 1901
+    },
+    {
+      "path": "apps/energyd/speed_controller.py",
+      "sha256": "25267a049ff8fa4162d06693267128ac8efca90a0837b18d263f4c72678f17fe",
+      "size": 2743
+    },
+    {
+      "path": "apps/energyd/state_store.py",
+      "sha256": "db6283d3c4dc51b1dc6520210239ea0cfcbf0e9ab016740e4f8f20cc9e9e405b",
+      "size": 1006
+    },
+    {
+      "path": "apps/energyd/thermald.py",
+      "sha256": "829b0d21ccfee18c36287a37fabd334e4c7a4bee48486fef191c1969ea801c4e",
+      "size": 965
+    },
+    {
+      "path": "apps/healthd/.dockerignore",
+      "sha256": "cecab0097971abe1c4056172b0989098f425f9d8c8c29cf53670484f3eb87cec",
+      "size": 83
+    },
+    {
+      "path": "apps/healthd/Dockerfile",
+      "sha256": "602efc8b3d0d3094da35b68a3be5b840d98515ff3cea4d083bfaf43549947c6c",
+      "size": 1073
+    },
+    {
+      "path": "apps/healthd/diagnostics.py",
+      "sha256": "a9f8e9ec0c4506e07b62d582c1a366a0b6b0479550af7f4dd540c278fca9094e",
+      "size": 627
+    },
+    {
+      "path": "apps/healthd/mag_monitor.py",
+      "sha256": "8a3b0999c4a03b444d947a29d719ae73c22165c71b41d3bdbad7224d263b2807",
+      "size": 3113
+    },
+    {
+      "path": "apps/healthd/main.py",
+      "sha256": "08f408702fb2a15ece687b9efbe5b9aee8c42082c30a83cebdd6d349490b18b3",
+      "size": 3436
+    },
+    {
+      "path": "apps/healthd/outlierd.py",
+      "sha256": "15b493a1541fd238d31951eef5bc07750dc95355107cd99e450888bcc0ce023d",
+      "size": 1325
+    },
+    {
+      "path": "apps/healthd/policy.py",
+      "sha256": "d901e5bd783702329f37c118d537051767bbb937ad461977c3ca5ca04b2da4bf",
+      "size": 1507
+    },
+    {
+      "path": "apps/healthd/requirements.txt",
+      "sha256": "ad349e079cd53e38be64a2ddffd5317ebfdfd39a404ab340250f706fb9cd9654",
+      "size": 216
+    },
+    {
+      "path": "apps/healthd/rul_evald.py",
+      "sha256": "0fa4a02d78ad7b75f70545d338e240462765e7f6c3c6f423b45e90cad8ad7739",
+      "size": 953
+    },
+    {
+      "path": "apps/healthd/state_store.py",
+      "sha256": "ccf2992b61cb64797ca7812107e706a27254c64a8cf33676a4f02b0a24e75f74",
+      "size": 836
+    },
+    {
+      "path": "apps/navstack/.dockerignore",
+      "sha256": "cecab0097971abe1c4056172b0989098f425f9d8c8c29cf53670484f3eb87cec",
+      "size": 83
+    },
+    {
+      "path": "apps/navstack/Dockerfile",
+      "sha256": "602efc8b3d0d3094da35b68a3be5b840d98515ff3cea4d083bfaf43549947c6c",
+      "size": 1073
+    },
+    {
+      "path": "apps/navstack/__init__.py",
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "size": 1
+    },
+    {
+      "path": "apps/navstack/api.py",
+      "sha256": "5a1ba0896d1883c2a6af7c61feab81861d4c5f45f5b2f5684e77b4be3e2f6f37",
+      "size": 536
+    },
+    {
+      "path": "apps/navstack/docking.py",
+      "sha256": "f6dca5294def25c3a0c4b8449899ea28e7fe5ee377048de702c3796b054321d9",
+      "size": 2401
+    },
+    {
+      "path": "apps/navstack/docking_fsm.py",
+      "sha256": "6dabeb67d41d09fe831d75de7969530173b0e8251115657455cf560ada636ab0",
+      "size": 8200
+    },
+    {
+      "path": "apps/navstack/docking_v2.py",
+      "sha256": "9911e49a595cf498225edefb1674780e0bd0d30c86d5176c917ff4fbe8a439a2",
+      "size": 55
+    },
+    {
+      "path": "apps/navstack/energy_planner_hook.py",
+      "sha256": "afcf5824980622bcad1abbfbc2086f608ad349d4867e52bc5377cfb1432a8e83",
+      "size": 1496
+    },
+    {
+      "path": "apps/navstack/gain_manager.py",
+      "sha256": "852904dadee9d1c237d5656fb61d51b633714a9e21f6bde302cfa79795417ecb",
+      "size": 2383
+    },
+    {
+      "path": "apps/navstack/heading_trimd.py",
+      "sha256": "7dd1fc15535753b8974756955b4b793e668b4bd03a9eb0efe783f8377e6e8be4",
+      "size": 777
+    },
+    {
+      "path": "apps/navstack/main.py",
+      "sha256": "8d62e04b3bffe78d79f7358fbbafe8fb641e5551b69749ee03e2f1398fd9d43b",
+      "size": 7433
+    },
+    {
+      "path": "apps/navstack/planner.py",
+      "sha256": "fb5b1329cc8f63316bb4776a83f1b0eb37f2e59257f34c9ed6789313e6afac44",
+      "size": 474
+    },
+    {
+      "path": "apps/navstack/policy.py",
+      "sha256": "a5dac2f21a59bafd553fd2743856ad617c695aea3d037854e3bae40a5efd9a44",
+      "size": 1999
+    },
+    {
+      "path": "apps/navstack/position_stream.py",
+      "sha256": "0ca9ebd8b883d8427bd583c2d19a64f6d70b05409f6867f2e37fcf7600fd4857",
+      "size": 416
+    },
+    {
+      "path": "apps/navstack/requirements.txt",
+      "sha256": "ba7def6f9278ae892983e4cc120f40406ac21aa3a29f975111a569ce01cc4b31",
+      "size": 166
+    },
+    {
+      "path": "apps/navstack/state_store.py",
+      "sha256": "1630fd66558149eb60d59c7131769d5217674cec56246581d90b298a253e0339",
+      "size": 1505
+    },
+    {
+      "path": "apps/navstack/target_speed_consumer.py",
+      "sha256": "62eb4c29154ebf2b4f76830cc59bb9cb08abadefd21c8c8a393f2a9c463493c3",
+      "size": 982
+    },
+    {
+      "path": "apps/navstack/turn_limiter_daemon.py",
+      "sha256": "555fa923101408f1df66d31dd5663918679c9538603f07da44020591a53ddf78",
+      "size": 2017
+    },
+    {
+      "path": "apps/payloadd/.dockerignore",
+      "sha256": "cecab0097971abe1c4056172b0989098f425f9d8c8c29cf53670484f3eb87cec",
+      "size": 83
+    },
+    {
+      "path": "apps/payloadd/Dockerfile",
+      "sha256": "602efc8b3d0d3094da35b68a3be5b840d98515ff3cea4d083bfaf43549947c6c",
+      "size": 1073
+    },
+    {
+      "path": "apps/payloadd/main.py",
+      "sha256": "435d67e283b8f907de958ad0554061483432bcf447e65a64bb713d56e0abb788",
+      "size": 289
+    },
+    {
+      "path": "apps/payloadd/policy.py",
+      "sha256": "6d817920549120a8a25a6257fa14bb8a106799fcf071e6cd7699971285d90c5c",
+      "size": 1397
+    },
+    {
+      "path": "apps/payloadd/requirements.txt",
+      "sha256": "e3df55c7a13c06ac1121e69a6dc1556c20eeb95983797e8e4ad4a87c19173a68",
+      "size": 132
+    },
+    {
+      "path": "apps/sensorsd/.dockerignore",
+      "sha256": "cecab0097971abe1c4056172b0989098f425f9d8c8c29cf53670484f3eb87cec",
+      "size": 83
+    },
+    {
+      "path": "apps/sensorsd/Dockerfile",
+      "sha256": "602efc8b3d0d3094da35b68a3be5b840d98515ff3cea4d083bfaf43549947c6c",
+      "size": 1073
+    },
+    {
+      "path": "apps/sensorsd/main.py",
+      "sha256": "760cc7006f619b26205debdb6f454e3f7d1646e4806f329c751cc35b195570de",
+      "size": 7522
+    },
+    {
+      "path": "apps/sensorsd/main_ws_http.py",
+      "sha256": "41b73654a67991c50ffd57b88506d3c9324db9fb0b5a2b96efaa1127f5377e29",
+      "size": 5754
+    },
+    {
+      "path": "apps/sensorsd/policy.py",
+      "sha256": "e19be1a1bb53df056489c9d395b3d94f37b797d3abd513656fe338fe9ebce5a6",
+      "size": 1385
+    },
+    {
+      "path": "apps/sensorsd/requirements.txt",
+      "sha256": "9f18c942be18ff88ec005da4cf9bee51ca3d6eb00a3ca57356fa0eabeec2d5b4",
+      "size": 252
+    },
+    {
+      "path": "apps/vision_markersd/.dockerignore",
+      "sha256": "cecab0097971abe1c4056172b0989098f425f9d8c8c29cf53670484f3eb87cec",
+      "size": 83
+    },
+    {
+      "path": "apps/vision_markersd/Dockerfile",
+      "sha256": "1c5bf8b81eef23ea84c625171d43f6b10d9aa6636ce3046cf4f84530c73b802f",
+      "size": 1131
+    },
+    {
+      "path": "apps/vision_markersd/main.py",
+      "sha256": "3b8001406b79f1983bbdf864bcef62b08bd061eb2e97ea414dafb1ffa7cf78e9",
+      "size": 303
+    },
+    {
+      "path": "apps/vision_markersd/policy.py",
+      "sha256": "14720d5b94db616f275ff8a44340943a6c1811d48551c4cfa1d1ebd3106a7c7d",
+      "size": 576
+    },
+    {
+      "path": "apps/vision_markersd/requirements.txt",
+      "sha256": "1c8bd36a2a57a50917c22c04efd451fd0ea1790379f64e88943152baf286b3e4",
+      "size": 189
+    },
+    {
+      "path": "data/calibrations/mag_cal.yaml",
+      "sha256": "7d7b383fc2d9b59b691db5406486c319bf2f4ec608637d13fe04f63761bfebef",
+      "size": 43
+    },
+    {
+      "path": "data/configs/ais.yml",
+      "sha256": "011c8e129be1d7be9d3d0d2ceffc87649c1a1a9339f44eaddb06ba03f5d67c4c",
+      "size": 37
+    },
+    {
+      "path": "data/configs/alerts.yaml",
+      "sha256": "6ec6a2aeaf87cef86e2727dee729935252d982414c2ee4d66b2945ebc7dea307",
+      "size": 127
+    },
+    {
+      "path": "data/configs/alerts.yml",
+      "sha256": "9730fa80621e86e7777b835295300fb0f781c73284c154e0116c3b202586a09a",
+      "size": 37
+    },
+    {
+      "path": "data/configs/api_gateway.yaml",
+      "sha256": "c0c4428a281659bb85e9bf06b9ca6428b2c2127d01b5a7aa723900ea8d30a0ce",
+      "size": 223
+    },
+    {
+      "path": "data/configs/api_gateway.yml",
+      "sha256": "2795775133c57bbc29a13a2b9bf975165b96c006ec975e457717302f3be27eff",
+      "size": 263
+    },
+    {
+      "path": "data/configs/autopilot.yml",
+      "sha256": "b5b805aee04f314e11a45c60b2b961ecd50eb5829c1fedde9ed2ab45dbbd9246",
+      "size": 113
+    },
+    {
+      "path": "data/configs/capsule_map.yaml",
+      "sha256": "b8bb0e439176f5017c389992b9d377f2c975f9ef37846c5e5b09481f02327e30",
+      "size": 19867
+    },
+    {
+      "path": "data/configs/commsd.yml",
+      "sha256": "2242df313816f70c7922dca989bc48b0d100d47e87b5fa9265527a5dff2ff57a",
+      "size": 255
+    },
+    {
+      "path": "data/configs/controller.yml",
+      "sha256": "4641bee219cc7b6b3d0f1771ffee52c62ede3e581378db785ea7edc961397190",
+      "size": 384
+    },
+    {
+      "path": "data/configs/derived_metrics_exporter.yml",
+      "sha256": "acdd226866f0fd0c4b4aafdbbfcaeefbede44fa482cef11fc2f06691eb13a78b",
+      "size": 37
+    },
+    {
+      "path": "data/configs/detectability.yaml",
+      "sha256": "a17db2fa9cb6d16b82a44b72aa9c384698ad8a60399190347a83ec3b8c3df053",
+      "size": 826
+    },
+    {
+      "path": "data/configs/docking.yaml",
+      "sha256": "89de0947ef67b7d6f1cb302eb45a25c87bead1386ae4cd209e8c1146ddc32e31",
+      "size": 610
+    },
+    {
+      "path": "data/configs/dtn.yml",
+      "sha256": "ee4d0a5f0b6a73f2ee528605ffa2988da3f334254034fb533fa69f86efb583d2",
+      "size": 37
+    },
+    {
+      "path": "data/configs/energy_budget.yml",
+      "sha256": "11abb73c0bcc0e6bd1d7d90e0d1e3f1caf42996ab7d7c5cd2437f0fbcfe57906",
+      "size": 21
+    },
+    {
+      "path": "data/configs/energyd.yml",
+      "sha256": "d245a5b4b534031ae9b98e6cda232b29dbe373cac11686375c160d1ec455b00a",
+      "size": 316
+    },
+    {
+      "path": "data/configs/feature_flags.json",
+      "sha256": "c09de83f8d0ef92111fbc641372d4d8324df9e66aa359d3b7ed5e017412a0c9d",
+      "size": 63
+    },
+    {
+      "path": "data/configs/features.yml",
+      "sha256": "15127bf6067c61fefceb9450c0744b7c4794a1a75efdb1bdda01147f5ab5acf7",
+      "size": 62
+    },
+    {
+      "path": "data/configs/forecast.yml",
+      "sha256": "7e82c1e865024d850ad25b24ea4aaa55e5d3133298a6c4ee552ca453724fc64b",
+      "size": 37
+    },
+    {
+      "path": "data/configs/geofence.yml",
+      "sha256": "66ac2e601c129b73c962cae3517141a7e072b6511e2a534a96407497bfd684b0",
+      "size": 37
+    },
+    {
+      "path": "data/configs/geofence_edit.yml",
+      "sha256": "ccaa28dd4094bbc0cea41f1ba022ab7e87c956e2115ce24b085a34c6b1b48d9e",
+      "size": 37
+    },
+    {
+      "path": "data/configs/geofences.json",
+      "sha256": "6d18edfe75b3149104038dcbca4d0096bbcb923f0f9fa4b49f4815344e75bb90",
+      "size": 43
+    },
+    {
+      "path": "data/configs/health_policy.yaml",
+      "sha256": "d6d277cffb3c805d9988ded9a62f568ab0743d8eeaa4c9f84008d83d0a27cc2b",
+      "size": 292
+    },
+    {
+      "path": "data/configs/healthd.yml",
+      "sha256": "d732f3f71dd7803f6214783910f8e360367ea1facfb5a96c8c2f44bdcf939d6a",
+      "size": 150
+    },
+    {
+      "path": "data/configs/hil.yml",
+      "sha256": "a1889eceac32cc49f5d906247444c131c0f25f3545a869074300d392d9f0cbf3",
+      "size": 37
+    },
+    {
+      "path": "data/configs/hw_default.json",
+      "sha256": "7266975365a45096761ab74f0847b3e3518d8458f0a03c239c05a7d9cdec02ad",
+      "size": 1392
+    },
+    {
+      "path": "data/configs/ingest.yaml",
+      "sha256": "bece88a5ec99f8938d659ec52b48d763032e5ec032ae74ddfe573118eacfe5b4",
+      "size": 329
+    },
+    {
+      "path": "data/configs/ml_inference.yml",
+      "sha256": "19cc44d9d64d364c6bf72aa09f0d0cbdd5c2178a8ea85ae340818fba9f245531",
+      "size": 37
+    },
+    {
+      "path": "data/configs/models_canary.json",
+      "sha256": "70164590a2341a3fd0380aa56fcaac5d4fc1397224fcbcd2af4c6cedbd5a3d25",
+      "size": 232
+    },
+    {
+      "path": "data/configs/mppt.json",
+      "sha256": "48a7a7387f791c533ad23ab5c6ad4895be2126ea4b674caff474ba34e476e879",
+      "size": 290
+    },
+    {
+      "path": "data/configs/nav_profiles.yaml",
+      "sha256": "bde330282d2a7ff89198ce6cfe7f33d87c47c253ceef24223439427e555bf0da",
+      "size": 1193
+    },
+    {
+      "path": "data/configs/navstack.yml",
+      "sha256": "462237f7c31e371a18ca181d34a7bb9d2dfdc6c91939520c87d4382cd362bf55",
+      "size": 128
+    },
+    {
+      "path": "data/configs/observability.yml",
+      "sha256": "d80a9db9c99c839cad9bafea5cdf4e6ab03ee82e8dbc1b0f1a8ac6c52cd88eeb",
+      "size": 37
+    },
+    {
+      "path": "data/configs/ota_update.yml",
+      "sha256": "2c4cbd23be959321e30580f2f18a13899dbf461de28bb5ec1709952e29e16125",
+      "size": 291
+    },
+    {
+      "path": "data/configs/payload_profiles.yml",
+      "sha256": "b18d7578c3452efa75f3eda9c2e8c54150d055d1f5a8d662b7615bd14c366b61",
+      "size": 200
+    },
+    {
+      "path": "data/configs/payloadd.yml",
+      "sha256": "430595d36150a67c6d61d766179dab9438e7ca7df9fa876ed7f61f67bfafcd2f",
+      "size": 410
+    },
+    {
+      "path": "data/configs/planner_costs.yaml",
+      "sha256": "6bbcf6d42e2aa4677f812b75730690bdfaf82a7cce54fe1a861ffe65266bbc0b",
+      "size": 280
+    },
+    {
+      "path": "data/configs/ratelimit.json",
+      "sha256": "c11db2d57fad6921f8a80a4bc522877751eb0f1b5f506bf396062bdf2981c1ad",
+      "size": 246
+    },
+    {
+      "path": "data/configs/replay.yml",
+      "sha256": "9f232b3b1aca16f2c7ab5b8f1590fadf83324514acf66cfb8c08d86150b0e175",
+      "size": 37
+    },
+    {
+      "path": "data/configs/report_service.yml",
+      "sha256": "5e0d6fae9c1abb2ce94416b839ab7ca49f2ff39b7b5782fd019e83d4e11641d3",
+      "size": 289
+    },
+    {
+      "path": "data/configs/route_planner_multi.yml",
+      "sha256": "4440ccad49c85a8b86477621c58bfb5d6cca4ef1f995ac0afdf9b9657e6e69ee",
+      "size": 37
+    },
+    {
+      "path": "data/configs/route_planner_qgis.yml",
+      "sha256": "1f0d52db2bdfa74dab5693ecde2d6fb65826f9f9c5f26e33beecf783aa2421f7",
+      "size": 509
+    },
+    {
+      "path": "data/configs/safety.yaml",
+      "sha256": "287f2da098924f59136c4e201d2e5dde6d94bc1facf75a90826365a9a55cb8d7",
+      "size": 62
+    },
+    {
+      "path": "data/configs/security.yaml",
+      "sha256": "529a22c1d77c4c8647a3f734a860c81ba2af9d62a1e224c39de73870e2c96cba",
+      "size": 1004
+    },
+    {
+      "path": "data/configs/sensors.yaml",
+      "sha256": "b3a042c9ee4fbf789717a7035396c906eea3beb2fab80fa63ca4ad09f29c2133",
+      "size": 66
+    },
+    {
+      "path": "data/configs/sensors.yml",
+      "sha256": "c4738b33ba900e2f8bfbd7b3dc07d0fa2f33c1a6ba8079122b16d31d6ca0f3e5",
+      "size": 197
+    },
+    {
+      "path": "data/configs/sensorsd.yml",
+      "sha256": "362464e1b2a5171ade6323af13b0d863ede6809c6aa060cbe68bbffe8c0c4060",
+      "size": 37
+    },
+    {
+      "path": "data/configs/sim_orchestrator_bridge.yml",
+      "sha256": "067d44b3066d683ddb00fed569db23cb927558f47a96b299e683329abe944b5a",
+      "size": 37
+    },
+    {
+      "path": "data/configs/sim_orchestrator_ros2.yml",
+      "sha256": "067d44b3066d683ddb00fed569db23cb927558f47a96b299e683329abe944b5a",
+      "size": 37
+    },
+    {
+      "path": "data/configs/speed_policy.yaml",
+      "sha256": "6b4fb2533eb92766061174ec306d8fb5d2b17714b28d67614571eb1a8bbe8a91",
+      "size": 43
+    },
+    {
+      "path": "data/configs/telem_ingest.yml",
+      "sha256": "2adb08c2dc2d4e1a32a8d20aaf1ef32bdf906adf3ba908ab5ce7e43707990bef",
+      "size": 140
+    },
+    {
+      "path": "data/configs/timeseriesd.yml",
+      "sha256": "3246ea9b1cb60df99324c4020f5c9857e6fbf746b0dc0d20f2e44fb9b254e51a",
+      "size": 37
+    },
+    {
+      "path": "data/configs/ts_indexes.yml",
+      "sha256": "5a40005f5d08f86eab6e3ccc06e33ae1cacc44d69640f7d726e43b4362665978",
+      "size": 97
+    },
+    {
+      "path": "data/configs/vision_coral.yaml",
+      "sha256": "9239bde64daa34472fcba2ec8e3dd6b4e62dcaadb649f47c9ea13228d1c62340",
+      "size": 163
+    },
+    {
+      "path": "data/configs/vision_markers.yaml",
+      "sha256": "538436c634a85302c267ee759752f5eb9aa049e56cd392e73fba9ce734a59972",
+      "size": 538
+    },
+    {
+      "path": "data/configs/vision_markersd.yml",
+      "sha256": "9df0e77ead1d103b1c60b2b1143379691582db435c793c8790d6fe4ac789c0b4",
+      "size": 37
+    },
+    {
+      "path": "data/configs/web_backend.yml",
+      "sha256": "a16c356699198a6f5ec847197cfd7247f07c9dfbcfd3de5a30a8a2d268020c16",
+      "size": 163
+    },
+    {
+      "path": "data/dtn/links.json",
+      "sha256": "cd7749b07befe5aaa506216076d615ca915adff2fa8bf9e6983575086398847c",
+      "size": 1734
+    },
+    {
+      "path": "data/forecast/irradiance_today.csv",
+      "sha256": "fb509a344bc59d4678af49f3b8b206e35558e45708bb9d93aa562d707b67f950",
+      "size": 94
+    },
+    {
+      "path": "data/keys/ingestor_keys.json",
+      "sha256": "8af9f0fe9ae2a745d83c282e232cbef4b86b4e4d2d6540238cdb5365c1b28bc1",
+      "size": 68
+    },
+    {
+      "path": "data/models/.keep",
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "size": 1
+    },
+    {
+      "path": "data/models/risk_model.json",
+      "sha256": "f1fcbd88f69ea02df0bcde2bb218ee930279616f23c2c269d702715cee6baa02",
+      "size": 99
+    },
+    {
+      "path": "data/models/soc_forecast.json",
+      "sha256": "8cbb47e617656a1855664607628a9c424942c7ff2d86b0512ed300e1c1dcfc40",
+      "size": 19
+    },
+    {
+      "path": "data/models/vision/coral/README.txt",
+      "sha256": "18ac28be73c35a3ff540da89a788443a0be97e9868d68744311f6d546bb06e93",
+      "size": 267
+    },
+    {
+      "path": "data/ocean/bathymetry_xy.csv",
+      "sha256": "725f3529d98dc82da5457d1ff062f85c144195d02ed992bcfb92733279c38bb4",
+      "size": 38
+    },
+    {
+      "path": "data/ocean/chart.geojson",
+      "sha256": "dd23bceb31838cb4a50321853f1078beaee7e0ce6869444556ce0996ec7792b4",
+      "size": 594
+    },
+    {
+      "path": "data/ocean/colregs_zones.geojson",
+      "sha256": "e6edb3b0ba1fc63e7398d0932735ce697a0a0e9c85a66fe402fd62214dcc53a8",
+      "size": 573
+    },
+    {
+      "path": "data/ocean/currents_xy.csv",
+      "sha256": "7cf098e3697d460378fb59acc7102b06e2b642513b5e40ec3e1b88b2c189c025",
+      "size": 49
+    },
+    {
+      "path": "data/ocean/sst_xy.csv",
+      "sha256": "aa7954a12a0a741032b8e07707763e73bcbb1671babf62203ec522aca424cddd",
+      "size": 40
+    },
+    {
+      "path": "data/runtime/heading_override.json",
+      "sha256": "57b1091ebcd30fa6b555c595e26d1a310244a167ae53c790a7659574ed6323e7",
+      "size": 53
+    },
+    {
+      "path": "data/runtime/nav_profile_state.json",
+      "sha256": "a0af2e977ae2616a5d641309d0ad830b6e8ee5143f29cf65c1da7b9e2988c38b",
+      "size": 75
+    },
+    {
+      "path": "data/schemas/alerts_channels.schema.json",
+      "sha256": "05c442134873788a23a0c7000d7d52b13c719866493f7c5bbe77f47ff9baadea",
+      "size": 78
+    },
+    {
+      "path": "data/security/jwks.json",
+      "sha256": "c739dfa2aacb341464d023bf93a67d2a2d75875c73e61bd215917ec7ccda8be5",
+      "size": 16
+    },
+    {
+      "path": "data/security/oidc.json",
+      "sha256": "fa8ff54d5c5fd317e32a5829464507286e5f6745b918e3ab2a585baad8867f16",
+      "size": 167
+    },
+    {
+      "path": "data/security/path_policies.json",
+      "sha256": "cb0ae87298163d983c3d3f7e3248edb046fec8c742ca75a7fdfc5d04da3cb2ec",
+      "size": 296
+    },
+    {
+      "path": "deploy/caddy/Caddyfile.dev",
+      "sha256": "f612d565452a72d3ffa7c00b3455cd6d5c79f39535a20373b4d01e5985b75bea",
+      "size": 460
+    },
+    {
+      "path": "deploy/caddy/Caddyfile.prod",
+      "sha256": "c8bdf5b1d8417415727c6efcecb716963cf967cef76920ea8b919809162fbe2d",
+      "size": 403
+    },
+    {
+      "path": "deploy/caddy/Dockerfile",
+      "sha256": "8cc80a0d40c1ea2eb4f3c2adc7b55ec2e52c76f18076110ef93131b963205f47",
+      "size": 560
+    },
+    {
+      "path": "deploy/compose.CLEAN_NOTES.md",
+      "sha256": "22ac4e13ddeacf297e710d5cf91367eb9406f177b7c1708e3d7b852ae184ae62",
+      "size": 656
+    },
+    {
+      "path": "deploy/compose.DOCKERFILES_AUDIT.json",
+      "sha256": "222fcf9654f181f76c22e876cb77136211663d6a59999e3bdee78af2592686b1",
+      "size": 640
+    },
+    {
+      "path": "deploy/compose.DOCKERFILES_REBUILD.json",
+      "sha256": "a9f946cc81cb1736e62b6cdabefa9b5c7becf3b0beeb3257919fc852b2bce10e",
+      "size": 1783
+    },
+    {
+      "path": "deploy/compose.PROFILES.lock.json",
+      "sha256": "b4a52313d85efceeec375b9496b45b1e3bc48eca85bf2b232a12e3f1fa5a9e88",
+      "size": 76
+    },
+    {
+      "path": "deploy/compose.PROFILES.md",
+      "sha256": "ca534a3e34517d5c55ca159ba0dd7fd628b49a18bd09ea0cbdf15d34a7b3879f",
+      "size": 210
+    },
+    {
+      "path": "deploy/compose.dev.yml",
+      "sha256": "0ca19e021535da7c364cccc4f9f9a5823e0fade9df7271b86627a08d2cd9cbd7",
+      "size": 22380
+    },
+    {
+      "path": "deploy/compose.prod.yml",
+      "sha256": "2b882e7f0e7cf47a81aeac2b327e65981e2ab68c7baac31285c6bc49f0defb1a",
+      "size": 21611
+    },
+    {
+      "path": "deploy/config/grafana/provisioning/alerting/rules.yml",
+      "sha256": "10b595dad8b47ea69def4eb15da718a0bd1eb4efc563395910744ca927937c03",
+      "size": 3397
+    },
+    {
+      "path": "deploy/config/grafana/provisioning/dashboards/dashboards.yml",
+      "sha256": "95facaaccfc5f1b66ea34ebf793388405d72cfcead9931d54f93607145807cd3",
+      "size": 203
+    },
+    {
+      "path": "deploy/config/grafana/provisioning/dashboards/gateway_overview.json",
+      "sha256": "0d871809cce90ebd318af14e9608d6a420d889e4ce2270b3a25781392297739a",
+      "size": 1650
+    },
+    {
+      "path": "deploy/config/grafana/provisioning/dashboards/logs_to_traces_helper.json",
+      "sha256": "35438ff0a4bf3104e8683667aeea3741855d4031e205bf8e296ab1b1589c11ee",
+      "size": 1491
+    },
+    {
+      "path": "deploy/config/grafana/provisioning/dashboards/mqtt_overview.json",
+      "sha256": "1cfb0b9b696c378b412b40e975cd3cbed34099bf7e2ddcb970fdb5133e60a731",
+      "size": 1369
+    },
+    {
+      "path": "deploy/config/grafana/provisioning/dashboards/nats_overview.json",
+      "sha256": "a1bff3d5c9469aea517c231ef51eff340be457933241948d6b5bbc6c93edf04d",
+      "size": 1645
+    },
+    {
+      "path": "deploy/config/grafana/provisioning/dashboards/nereus.yaml",
+      "sha256": "857090fc8b8a970e019d85f4e4ff70a2646bc3f129460fecadda61ff76ba26e1",
+      "size": 325
+    },
+    {
+      "path": "deploy/config/grafana/provisioning/dashboards/nereus/orchestrator-mini.json",
+      "sha256": "10013f4f5786ae3230f07702b011a943ab75be87c77f9a2674744628f68ce086",
+      "size": 6289
+    },
+    {
+      "path": "deploy/config/grafana/provisioning/dashboards/nereus/timeseries-mini.json",
+      "sha256": "d5524b7b392ba5f2815b1410ae46f65616d68130f0ca7e7cc88813cb9d80ab4d",
+      "size": 2318
+    },
+    {
+      "path": "deploy/config/grafana/provisioning/dashboards/nereus_overview.json",
+      "sha256": "5db0353996f93f945989384191bc2b3c45f5a86c0eb7c14065fef31bcc70b2e3",
+      "size": 1386
+    },
+    {
+      "path": "deploy/config/grafana/provisioning/dashboards/timeseries_overview.json",
+      "sha256": "bedf82f247112490841b25c06bdb4450917f0da969a6e6439ff61649cf2e9cfa",
+      "size": 2618
+    },
+    {
+      "path": "deploy/config/grafana/provisioning/datasources/datasources.yml",
+      "sha256": "c3276d9f473a2b3247131bbabd604e5e05dbdb89aa23f4c68bfac80a0476841a",
+      "size": 681
+    },
+    {
+      "path": "deploy/config/mosquitto/mosquitto.conf",
+      "sha256": "7b4915c8feb1d66767971c15cfbd64b1b07a6eaacd482ebcf21cd761394255b5",
+      "size": 136
+    },
+    {
+      "path": "deploy/config/prometheus/prometheus.yml",
+      "sha256": "3b963a3b401e7a00d8128ec8eb8dfefd639b5dee0c5cb8793ab117f77489f47d",
+      "size": 649
+    },
+    {
+      "path": "deploy/monitoring/alertmanager/alertmanager.tmpl.yml",
+      "sha256": "c5d3b85eba589b8d6f43853c82a66674025b1d17591b594443608c49753b732b",
+      "size": 524
+    },
+    {
+      "path": "deploy/monitoring/alertmanager/alertmanager.yml",
+      "sha256": "0544e40ed553d743a6a1630d7737b47e55f8b23e57177fc66e5db98024d0d004",
+      "size": 234
+    },
+    {
+      "path": "deploy/monitoring/alerts/recording.tmpl.yml",
+      "sha256": "c527f0c721d4d34a2799b0488ecd79cd125c5ea9103186198cd96be727d5a7b1",
+      "size": 1149
+    },
+    {
+      "path": "deploy/monitoring/alerts/rules.tmpl.yml",
+      "sha256": "71ce473f14def1950e11951b9d71f0fe3c032bd87b0ad4f1fbbbf7a53ca1a8d6",
+      "size": 5235
+    },
+    {
+      "path": "deploy/monitoring/alerts/rules.yml",
+      "sha256": "e9fb927d337e97aab04ac1d88d2bbb7ea29e867d6edfd10d9d3af75b2e3e08e6",
+      "size": 1964
+    },
+    {
+      "path": "deploy/monitoring/blackbox/blackbox.yml",
+      "sha256": "f3dd8c6667cc753a994f4216cf7e5682cfc2da6a109e9d3fbde8e2b3fe816d60",
+      "size": 181
+    },
+    {
+      "path": "deploy/monitoring/grafana/dashboards/README.md",
+      "sha256": "51c32b29975ffd9a561df87c4a581529eb717e01a81c6906cf5df92f09503f30",
+      "size": 344
+    },
+    {
+      "path": "deploy/monitoring/grafana/dashboards/health.json",
+      "sha256": "29e191d3d8a28e532697770ee66b6b9ef1f5b3b24c07afd8bf81c85eb821e355",
+      "size": 903
+    },
+    {
+      "path": "deploy/monitoring/grafana/provisioning/dashboards/ml.json",
+      "sha256": "d845b38d288e3b9c594a6ac380f6fde8b49846c2e9dc41212543be642c015a6f",
+      "size": 663
+    },
+    {
+      "path": "deploy/monitoring/grafana/provisioning/datasources/prometheus.yml",
+      "sha256": "251ec322ed99a680e38e48829d43f0c62aebb06bbd00d56cad27595de42b27eb",
+      "size": 176
+    },
+    {
+      "path": "deploy/monitoring/loki/config.yml",
+      "sha256": "1e6c9c70e3d2c9a286a48be0609f51e804d7661ac8e65d96789ad3b4948ffbdc",
+      "size": 554
+    },
+    {
+      "path": "deploy/monitoring/prometheus.yml",
+      "sha256": "7c6066b2d5a47f18a7bb201b88c1166201af1c90e2e205bce3a0bec89605868c",
+      "size": 358
+    },
+    {
+      "path": "deploy/monitoring/prometheus/rules/ml.yml",
+      "sha256": "2a5c1641fe551808c3d4c80e7b0c9b7fdbfd2bbe53bae6bf60a8e4749fb40e62",
+      "size": 633
+    },
+    {
+      "path": "deploy/monitoring/prometheus/scrape_configs/sim.yml",
+      "sha256": "851557e4d94fab764d17663c7f051e584883edca4bc725f50d852d2abc21fb9e",
+      "size": 171
+    },
+    {
+      "path": "deploy/monitoring/promtail/config.yml",
+      "sha256": "b06587062ce7c8b6bd641f28beb64ea091cb6b02b1ea572dd5fe01eb514c070c",
+      "size": 554
+    },
+    {
+      "path": "deploy/nginx/nginx.conf.template",
+      "sha256": "6a792f35d93ddeda5103618f610cc6045623f7bda6b8fd7561ecfeef16f63dc8",
+      "size": 855
+    },
+    {
+      "path": "deploy/observability/grafana_dashboard_bridge.json",
+      "sha256": "b1160e3ef6e3f77218de727ed880b67c8d34ad7718b99c5b29ae17b04c1b3827",
+      "size": 1092
+    },
+    {
+      "path": "deploy/observability/prom_rules.yml",
+      "sha256": "8093f44950016ce87c65436727bac012cb14b2fc87ba793f57853c9f06d37756",
+      "size": 958
+    },
+    {
+      "path": "deploy/observability/prometheus.yml",
+      "sha256": "be2170997d8861acf10df619db8c9bc80aa30707581c8bda292124a9b26e540c",
+      "size": 435
+    },
+    {
+      "path": "deploy/observability/prometheus/prometheus.yml",
+      "sha256": "8b9fd896922109edef0cbb7492417cdbdc3b5e858cb211621ee05f92ec9e4449",
+      "size": 290
+    },
+    {
+      "path": "deploy/security/seccomp-bridge.json",
+      "sha256": "4096e2e6a1b5438f091b78797ea7bc2806cafd2ff0ffcb8a90abb574479f1a9f",
+      "size": 911
+    },
+    {
+      "path": "deploy/systemd/nereus-sensorsd.service",
+      "sha256": "0b5304ebe205fce83b34392849a042c8a1c9dcf4cef8c6c80157dd529262dada",
+      "size": 268
+    },
+    {
+      "path": "deploy/verify/verify_deploy.py",
+      "sha256": "c1da22ffae479ff18bb6b2bd7f39d475359473a5b233e533329eae21afc54c5f",
+      "size": 4437
+    },
+    {
+      "path": "deploy/verify/verify_deploy.sh",
+      "sha256": "bd463160c31c1ab5fd0a0838161f63c513f734f03ac1cbd1a3b642c500beb53c",
+      "size": 630
+    },
+    {
+      "path": "deploy/volumes/grafana/.keep",
+      "sha256": "1c61425b1ba94748e725edd6fbc902b80e08483116a8affb4b8829143e486f1e",
+      "size": 7
+    },
+    {
+      "path": "deploy/volumes/mosquitto/.keep",
+      "sha256": "1c61425b1ba94748e725edd6fbc902b80e08483116a8affb4b8829143e486f1e",
+      "size": 7
+    },
+    {
+      "path": "deploy/volumes/nats/.keep",
+      "sha256": "1c61425b1ba94748e725edd6fbc902b80e08483116a8affb4b8829143e486f1e",
+      "size": 7
+    },
+    {
+      "path": "deploy/volumes/redis/.keep",
+      "sha256": "1c61425b1ba94748e725edd6fbc902b80e08483116a8affb4b8829143e486f1e",
+      "size": 7
+    },
+    {
+      "path": "libs/__init__.py",
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "size": 1
+    },
+    {
+      "path": "libs/audit/__init__.py",
+      "sha256": "93ae5eec66c47bd5c184dd36ea0d09c9625dc0a67091355b88d0c21871ecf64f",
+      "size": 70
+    },
+    {
+      "path": "libs/audit/log.py",
+      "sha256": "03a9e8673fc9079767c135591e3caa08bace31686021b1f3e5e21b2b341d869b",
+      "size": 861
+    },
+    {
+      "path": "libs/audit/log_chain.py",
+      "sha256": "e8ea1a6e499c40cf4e24b1c6fd6fedbea10cfa88d640d070d993e16349cb7e50",
+      "size": 791
+    },
+    {
+      "path": "libs/calib/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    {
+      "path": "libs/calib/imu.py",
+      "sha256": "87d10d1847e22b84b44bbb6a68dfbd651b3167b4843c2ff6705193c640c11bec",
+      "size": 608
+    },
+    {
+      "path": "libs/common/__init__.py",
+      "sha256": "3b73db1cb38606ff50cb928d2309d914e52c7727b46478b9ea0b0b624540f1c4",
+      "size": 71
+    },
+    {
+      "path": "libs/common/errors.py",
+      "sha256": "f1c84cc32faa5fb82e8cda80307c7ddb6a4084be89a642602e26f255ff205b58",
+      "size": 181
+    },
+    {
+      "path": "libs/common/version.py",
+      "sha256": "9645d202a666e75a6d692a9646caa6de9fd4932d0c819d3f903d862adf70b3fa",
+      "size": 99
+    },
+    {
+      "path": "libs/comms/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    {
+      "path": "libs/comms/budget.py",
+      "sha256": "47fa33e74de7a1afa912f278f835ff2c2cc10cea2b0d72c0e852b981d4c6b43a",
+      "size": 1388
+    },
+    {
+      "path": "libs/comms/delta_codec.py",
+      "sha256": "435a98467531b3b84823d36aacc9585192bf2950aa82fde6b837553f6a77adff",
+      "size": 540
+    },
+    {
+      "path": "libs/comms/drivers.py",
+      "sha256": "c206317ffebe5499514611dfbe308c8ce590409a8861c47530ac0858ca18432d",
+      "size": 1739
+    },
+    {
+      "path": "libs/comms/dtn/__init__.py",
+      "sha256": "32c66546489c64f2372c4303f9735cad5f481e6e356cf37ce4d1425186980829",
+      "size": 68
+    },
+    {
+      "path": "libs/comms/dtn/ca_store.py",
+      "sha256": "06d9ae889bc5dbcd1e73e24463e9f04afbbd96dd54be241ea046b8a3dd1abb9c",
+      "size": 642
+    },
+    {
+      "path": "libs/comms/dtn_codec.py",
+      "sha256": "d37097d95e5b3a37fcab30f50101af3102cd097f5a12bf29a17f432f4f9ffc55",
+      "size": 502
+    },
+    {
+      "path": "libs/comms/hal.py",
+      "sha256": "fc97100ed57f582c72af173d4931f83dc46e54c1b243b4621fc405a8b7da87d3",
+      "size": 346
+    },
+    {
+      "path": "libs/comms/hal/__init__.py",
+      "sha256": "337cf27ffdeaf2e3946828f1527ce1ba078f38c5eb8ca5462bed312caf2abdd8",
+      "size": 53
+    },
+    {
+      "path": "libs/comms/link_qos.py",
+      "sha256": "2496e190b4a5092d7b1dfa060f8c5e58db6b0660b634a74406e205570ade85b3",
+      "size": 462
+    },
+    {
+      "path": "libs/config/client.py",
+      "sha256": "cbe3c85989c878722a956ba02909a9914d84b8c5a09545c1d1930ed7718b7405",
+      "size": 2224
+    },
+    {
+      "path": "libs/contracts/__init__.py",
+      "sha256": "ae4b01efce1b44126afdbee5844429c6fc48129f112b9c6651a332c8b4b75abc",
+      "size": 677
+    },
+    {
+      "path": "libs/contracts/mission_models.py",
+      "sha256": "d7f1b4aa63022d93d85d6cb48a7cca7b84bff9f018d1ed3bb879657ffce26266",
+      "size": 1442
+    },
+    {
+      "path": "libs/contracts/schema_utils.py",
+      "sha256": "95727aa53a5011c91a9f61248a6c8147a59c792649647893bd61a04644e41e12",
+      "size": 2241
+    },
+    {
+      "path": "libs/contracts/schemas.py",
+      "sha256": "4f3c80c735cbbb84a0dfa1161fbe938ca65d31daaca0f8702dcd977f37b508e7",
+      "size": 1511
+    },
+    {
+      "path": "libs/contracts/schemas/mission_plan.schema.json",
+      "sha256": "3c58e098bcda76cd3be9ecc46200353b15fdce896fff52e6a42db2842f38c6cc",
+      "size": 1119
+    },
+    {
+      "path": "libs/contracts/schemas_api.py",
+      "sha256": "b4760603af34f77c218a05bec28ae5dbdebf3d3a7aa74179e458207b6ca2626e",
+      "size": 1035
+    },
+    {
+      "path": "libs/contracts/schemas_autopilot.py",
+      "sha256": "d91a2cd74df0e0b0be1f0496619875c490bb76b81b1e066cec7f19517bc9df89",
+      "size": 632
+    },
+    {
+      "path": "libs/contracts/schemas_controller.py",
+      "sha256": "3d09a08075c286e10e1c785e466e29dbbc76f3a0f8b30dc240252d7653e5212b",
+      "size": 1445
+    },
+    {
+      "path": "libs/contracts/schemas_energy.py",
+      "sha256": "473bf2acc7be4077428e33fde7f4a424b21e7d40c97c04127f006d0aadb24952",
+      "size": 535
+    },
+    {
+      "path": "libs/contracts/schemas_health.py",
+      "sha256": "ae6a76bd63ddba5fe415f7567c516bd0a137fe4f889c07cee6cb8308bc676820",
+      "size": 583
+    },
+    {
+      "path": "libs/contracts/schemas_nav.py",
+      "sha256": "1f58f514da5f4cc0f825d3a2d10ac6be03590fda8595edb03daa046c1dd3fdc0",
+      "size": 900
+    },
+    {
+      "path": "libs/contracts/schemas_payload.py",
+      "sha256": "381d0ba8be02f4c4e469d2e7fbd91842ae19e6ecd62ddb37490853553966e88d",
+      "size": 1508
+    },
+    {
+      "path": "libs/contracts/schemas_telem.py",
+      "sha256": "f1e2e01110dd8e33e3729cc1ce4897e113bb76ea7dd2913f725d9b33b45af706",
+      "size": 621
+    },
+    {
+      "path": "libs/energy/__init__.py",
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "size": 1
+    },
+    {
+      "path": "libs/energy/anomaly.py",
+      "sha256": "56aabc7e9871742ad47eff73d9fdd47496f216b20a6437b0572a053be8c608af",
+      "size": 1854
+    },
+    {
+      "path": "libs/energy/autonomy.py",
+      "sha256": "0ec90946899eddaf5c122f1d36db981f8ef9c9cf8c2df1e2df9ba4371829dd96",
+      "size": 804
+    },
+    {
+      "path": "libs/energy/bms.py",
+      "sha256": "4e084c4ebb66fbac3f4b5a4bac70a02c131407dbe197b05c7a073b2a37121f13",
+      "size": 2300
+    },
+    {
+      "path": "libs/energy/estimator.py",
+      "sha256": "3110540b60ff527d2fceae071b5e7468b870a0ddca5bfd8c2a342adbd71aea7f",
+      "size": 1543
+    },
+    {
+      "path": "libs/energy/forecast.py",
+      "sha256": "0fd3af1046c2e843e465d2bd428412098da394fe4ffc30f8afc2f136052e3ad4",
+      "size": 3540
+    },
+    {
+      "path": "libs/energy/forecast_bridge.py",
+      "sha256": "a29fbcce29a175f2e0d023729191aa88f21b600ad584fbd11feaba1e54ada76d",
+      "size": 1275
+    },
+    {
+      "path": "libs/energy/forecast_grib.py",
+      "sha256": "ef225020c6ee8fa55497e703611dc72f5abdc7cc00d6fc6e32c840bf5a5e749c",
+      "size": 2304
+    },
+    {
+      "path": "libs/energy/forecast_grib_total.py",
+      "sha256": "103268ea7e1d9b2e5c0655910b0f5882a46e288d24131edf19d08d9891f7584f",
+      "size": 3636
+    },
+    {
+      "path": "libs/energy/hydro_opt.py",
+      "sha256": "64b41ed95a7c9699a40e67d1f298c055a6d2cbdcc3f294e15511987878fef02a",
+      "size": 1622
+    },
+    {
+      "path": "libs/energy/iv_sweep.py",
+      "sha256": "c9b80e22b373b834a76b4f256b3c8444a0db4b5527ee89d2d24de097b28c15df",
+      "size": 2002
+    },
+    {
+      "path": "libs/energy/load_scheduler.py",
+      "sha256": "9c783d7c2660d89b23942df304c8c7f68746c0cbdfe61071e89950b9c7720ad2",
+      "size": 2090
+    },
+    {
+      "path": "libs/energy/manager.py",
+      "sha256": "647e7047d8efcb1d6c87a06aad4d06ab255fdcc7e9a317dd9f3dd98d8baaa2cf",
+      "size": 941
+    },
+    {
+      "path": "libs/energy/model_cal.py",
+      "sha256": "8175dc6f6ca9a6f9383107a5c0ec3c3bcc0c82751f0699a88ae131ff1c3d71d4",
+      "size": 877
+    },
+    {
+      "path": "libs/energy/mppt/__init__.py",
+      "sha256": "c5c26991101422e4fc356e2249abc7029ebd187715c89d532ea9637695652ec8",
+      "size": 69
+    },
+    {
+      "path": "libs/energy/mppt/sombra_v2.py",
+      "sha256": "0cbe00d7110d8d42a1a27016f7015d97f40487335c3d9340ef9ac949d3b1b703",
+      "size": 652
+    },
+    {
+      "path": "libs/energy/mppt_coop.py",
+      "sha256": "1b7b0203d2e6879962b2bb5eba97c4e74c101c4ad19cf3b7eb8d99ad648f4234",
+      "size": 695
+    },
+    {
+      "path": "libs/energy/mppt_coordinator.py",
+      "sha256": "2bc73937caeb51aca496809e8c44d443b008f000ad257cfa22f6e55ad6579d46",
+      "size": 384
+    },
+    {
+      "path": "libs/energy/mppt_hal.py",
+      "sha256": "75ffcefcadca5c02bb2ed3b5c575fbb04ae9b76da54c35f8247e68b3ad250184",
+      "size": 2186
+    },
+    {
+      "path": "libs/energy/mppt_iv.py",
+      "sha256": "ede413cffc81b26c4e3c1f52a60522b6e7488bc9c5dd59206ffb9f68e25c2fde",
+      "size": 1112
+    },
+    {
+      "path": "libs/energy/oring.py",
+      "sha256": "2689db656a99032e0ee2169ab9f5ab5fe794340e7e881afbe6aa8603f312871a",
+      "size": 396
+    },
+    {
+      "path": "libs/energy/sea_consumption_rnn.py",
+      "sha256": "9b8a28e9628d0357e5fece38e7352c87d58e20ecfef73b2982136b0460ded1a9",
+      "size": 3135
+    },
+    {
+      "path": "libs/energy/soc_soh.py",
+      "sha256": "6393186e1b4b37110f90d95b355998236c18e3306f415b4d6955fae23f425467",
+      "size": 837
+    },
+    {
+      "path": "libs/energy/solar_window.py",
+      "sha256": "95fd2d8d5ebb49f9f5d9f0b341bb008d135c7de6355d508f5954b04a03280d67",
+      "size": 2293
+    },
+    {
+      "path": "libs/energy/thermal.py",
+      "sha256": "29ee2d88d267dd1a3b83d8669ad62a83386769a8b78b5b83212c1e101e736fbd",
+      "size": 368
+    },
+    {
+      "path": "libs/environment/__init__.py",
+      "sha256": "145f28e729b90d26942a90126e0e59a3315eef5d9105167f3758b12540fcd165",
+      "size": 76
+    },
+    {
+      "path": "libs/environment/sea_state.py",
+      "sha256": "678b632aa243de8fc14ebeb27db688e93b9e202a85c6e451b5628587f1ef725c",
+      "size": 1679
+    },
+    {
+      "path": "libs/geo/__init__.py",
+      "sha256": "2d22407bebf7010daed789a32eb27254a4cbeb4331116a5fdcb7df330446c44f",
+      "size": 68
+    },
+    {
+      "path": "libs/geo/geofence.py",
+      "sha256": "19c1ded8c8e010f4235ac755b7fb4e4f564c0f9a0d6ab6622707e9cf3d589a39",
+      "size": 280
+    },
+    {
+      "path": "libs/geo/timezone_auto.py",
+      "sha256": "98df8d89645e16e88177952935eb5030d391fd3c62817ede5d88879afb04c67c",
+      "size": 722
+    },
+    {
+      "path": "libs/health/__init__.py",
+      "sha256": "f0a4a8b33b60afd035295fd1845f5dcc288a131e70eb723e02bcf9df7f5b96bd",
+      "size": 71
+    },
+    {
+      "path": "libs/health/acoustic.py",
+      "sha256": "3f1d39ca027ba0ac3ef6f8a945728d77923ad42cb43f8b985f8f733e9f4d80a0",
+      "size": 855
+    },
+    {
+      "path": "libs/health/bioacoustic.py",
+      "sha256": "9297e04efefbd446bb9b0161d24368004fe8e01d2b650eee596e248d24740f8d",
+      "size": 916
+    },
+    {
+      "path": "libs/health/fta.py",
+      "sha256": "d53fc1607b4df9f5eb5eb32a3900ad4c25dccf7e7d6c0aabf1e90b9d0ab050be",
+      "size": 958
+    },
+    {
+      "path": "libs/health/vibration.py",
+      "sha256": "17329f729b3340f88c6e91b61eb15e2d8c78d1a5a4b8e06857541947964d3f94",
+      "size": 2678
+    },
+    {
+      "path": "libs/hw/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    {
+      "path": "libs/hw/hal.py",
+      "sha256": "ef081d95cedfb52ad32d382e851fc4fc9f5d27753229248f7cd15ce110f6e44b",
+      "size": 780
+    },
+    {
+      "path": "libs/logging/__init__.py",
+      "sha256": "ad0e71da507d86c9bb5305a5d26a9dd0f69e663fc79bbc4981cee52eefffb576",
+      "size": 163
+    },
+    {
+      "path": "libs/logging/hmac_sig.py",
+      "sha256": "83d9673fc4cacdd0af65ed81a296a805a3131a32c7067b7a8f3aed0597419a97",
+      "size": 603
+    },
+    {
+      "path": "libs/logging/logger.py",
+      "sha256": "cc64acefaf5f7445052006cfe54e2fa2bbd32731937a8bfe270ae5193912f098",
+      "size": 985
+    },
+    {
+      "path": "libs/logging/metrics.py",
+      "sha256": "a0d61afc345628dc747b8fbd835ca01efef4aeed07f7b819c5353e94081b3b5d",
+      "size": 2715
+    },
+    {
+      "path": "libs/logging/obs/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    {
+      "path": "libs/logging/obs/metrics.py",
+      "sha256": "9dd8218b13b86b7fde4a5fcaeb6d911224f3292673644d3b802aa38e3a1d410e",
+      "size": 672
+    },
+    {
+      "path": "libs/logging/schema.py",
+      "sha256": "53e5b0496599264dd4ef364ca85af4e83ba8852eed7e69b6974de55c65a4ffbc",
+      "size": 748
+    },
+    {
+      "path": "libs/maps/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    {
+      "path": "libs/maps/constraints.py",
+      "sha256": "c4d67a8f8afd45eb26ade13e79fd74e687178dff8d368712471fb18a77f5f657",
+      "size": 2265
+    },
+    {
+      "path": "libs/maps/coverage.py",
+      "sha256": "5c4359f5ae2a46275503af7fa5795e29e894935eb080269debb7d043fb85f4ba",
+      "size": 2961
+    },
+    {
+      "path": "libs/maps/geo/__init__.py",
+      "sha256": "2d22407bebf7010daed789a32eb27254a4cbeb4331116a5fdcb7df330446c44f",
+      "size": 68
+    },
+    {
+      "path": "libs/maps/geo/geofence.py",
+      "sha256": "19c1ded8c8e010f4235ac755b7fb4e4f564c0f9a0d6ab6622707e9cf3d589a39",
+      "size": 280
+    },
+    {
+      "path": "libs/maps/geofence.py",
+      "sha256": "f755c0a4992ecfdf63bd9780bed59e6d17c4a369df8f8db81b006f769ccb1e2f",
+      "size": 680
+    },
+    {
+      "path": "libs/maps/grids.py",
+      "sha256": "a584645a3717413aebbcc8cf7146a93c9196309fa3fc3edcc4a54f2390f5d185",
+      "size": 1429
+    },
+    {
+      "path": "libs/maps/loader.py",
+      "sha256": "1eca5706d0a9912093be66b99b8a29855cf14789ff265f50c031d5ac9b627b0f",
+      "size": 1313
+    },
+    {
+      "path": "libs/maps/ocean.py",
+      "sha256": "21f8280834afac50a068f5f2c1fc3bb74c1424689a819b51208712ee55838a5a",
+      "size": 3302
+    },
+    {
+      "path": "libs/maps/swh_cost.py",
+      "sha256": "38f1fd68c06ca124d1dc671e2da0107d298708e2eec729d433bff87deee70ac0",
+      "size": 1921
+    },
+    {
+      "path": "libs/maps/tides.py",
+      "sha256": "1f8b71bd05175488ae763dc7b9f1a1c93ac396d93559af8f5a9b4c380cbc0ba1",
+      "size": 356
+    },
+    {
+      "path": "libs/messaging/facade.py",
+      "sha256": "701e36f1ef838b7f338cc5704cdb8c7ce556e7deeee2534c03f32275ce18fd0d",
+      "size": 844
+    },
+    {
+      "path": "libs/mission/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    {
+      "path": "libs/mission/fsm.py",
+      "sha256": "068524810b4888507814f96d68b447e5962cde8cead504c5ffd8a0129b7d83d1",
+      "size": 792
+    },
+    {
+      "path": "libs/mission/loiter_window.py",
+      "sha256": "99d4904250c31049c633a309f46e57b75ecaaa1b485963041ffb2ae8048f16bd",
+      "size": 232
+    },
+    {
+      "path": "libs/mission/multicost.py",
+      "sha256": "93c9a96742c43d639deb1671ad6879708a6d58bca905d0d5c48cc93a79bb5431",
+      "size": 2385
+    },
+    {
+      "path": "libs/mission/planner.py",
+      "sha256": "5d25448b9d57c5cad002b2fa9b46fa0593fecec9333038db4308525a8a9d6c74",
+      "size": 2361
+    },
+    {
+      "path": "libs/mission/planner_flags.py",
+      "sha256": "675d2f96d9ff842b6ba7e0303272cc15f0cbfdc60ea73897b599ed8f419501b4",
+      "size": 335
+    },
+    {
+      "path": "libs/mission/planner_multicost.py",
+      "sha256": "966856c68dae6787c233ad1611ad5a19dd7b477ca14eda7fed6b39e34fb13542",
+      "size": 2473
+    },
+    {
+      "path": "libs/mission/scheduler_energy.py",
+      "sha256": "c79840fd4d6b413e56a18c0d43bc0c246686b5e5f3fa09e73517535a7558630f",
+      "size": 671
+    },
+    {
+      "path": "libs/mission/smooth.py",
+      "sha256": "bb5e81a2bb5392f6c96fbe9152f27da53e56616c3724b978c4210166a523e254",
+      "size": 548
+    },
+    {
+      "path": "libs/mission/state.py",
+      "sha256": "b7e357ff4248701fa857a5854d91e9406f85faae00b757f9e42dbd3464eec0bf",
+      "size": 553
+    },
+    {
+      "path": "libs/ml/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    {
+      "path": "libs/ml/acoustic_anomaly.py",
+      "sha256": "50ce5541645cb8edcd31b6c3690a7778518f52dc489e3563941dc523693fbf4b",
+      "size": 1145
+    },
+    {
+      "path": "libs/ml/anomaly.py",
+      "sha256": "869f55f44219926cf0daec1476034b5535c52882cc0215137ad870268fa83958",
+      "size": 422
+    },
+    {
+      "path": "libs/ml/drift.py",
+      "sha256": "326f57075a145991b7256f81ea91df713d79cbb25b1c1a9c9c319423574fdd5e",
+      "size": 1037
+    },
+    {
+      "path": "libs/ml/edge_infer.py",
+      "sha256": "78a34f3a5b4f34f4bb7260fd01ebb988f9eef3d5e9c4609681645b6dd105ffa9",
+      "size": 840
+    },
+    {
+      "path": "libs/ml/energy_forecast.py",
+      "sha256": "21e61a199da35c35680d5389e352ac8176f52f5be73cf8b3dc342330e37158b5",
+      "size": 1299
+    },
+    {
+      "path": "libs/ml/eta_forecast.py",
+      "sha256": "a0916e1f063b4ce2aa487e16058fa784c1287f7e10878a3d2fbde6d178d5c623",
+      "size": 1126
+    },
+    {
+      "path": "libs/ml/eval/__init__.py",
+      "sha256": "d8dce86c4c152912bd2eec95c63f22e6ea16461602a15375999022490348014e",
+      "size": 15
+    },
+    {
+      "path": "libs/ml/eval/evaluate.py",
+      "sha256": "c9e3dcce0b5cdd1980638fa98ddd126e70e5c923db73774b0e749d9b31308baf",
+      "size": 457
+    },
+    {
+      "path": "libs/ml/experiments/__init__.py",
+      "sha256": "3a4840566cd863922822ca9bff62c155e10b4db0e95207cac74b242dc59cc23d",
+      "size": 54
+    },
+    {
+      "path": "libs/ml/experiments/eval_experiment.py",
+      "sha256": "9f10c073c16f3aa8a33a71413cb1aa3338643661679f1aacf53c0d12add8bd7f",
+      "size": 193
+    },
+    {
+      "path": "libs/ml/experiments/package_and_sign.py",
+      "sha256": "4a0c6314a61c3abe94908dbf23ed7a2056f62671802c2decc69f66a1e06eed88",
+      "size": 512
+    },
+    {
+      "path": "libs/ml/experiments/train_experiment.py",
+      "sha256": "39e565f8584378e010c6961efad73f734a05c566b375c24e7c19caef9059214a",
+      "size": 1817
+    },
+    {
+      "path": "libs/ml/explainability/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    {
+      "path": "libs/ml/explainability/shap_utils.py",
+      "sha256": "1722cc4a6add7df3a19ab19ec992cfdabba223bfe9d10d3921414ce32f5f8f11",
+      "size": 872
+    },
+    {
+      "path": "libs/ml/feature_store.py",
+      "sha256": "2ec5d5f711013d6a6ee219f315cb58ae6b068944eddad1e713bb79ea213cbdb5",
+      "size": 1984
+    },
+    {
+      "path": "libs/ml/prioritizer.py",
+      "sha256": "47272642a003b70ab48c869267bebbbf38d341f5f180c62a32e2f871979d6024",
+      "size": 446
+    },
+    {
+      "path": "libs/ml/prop_guard.py",
+      "sha256": "d0c304af3797d0a08d404cf5776670ef9398899bac44a1f8f15aa9bf4b1688c3",
+      "size": 1524
+    },
+    {
+      "path": "libs/ml/registry.py",
+      "sha256": "5bc0ad2565a6ae404cab244b1dede34ae69033094090a1bfe82c80b984012d9a",
+      "size": 5061
+    },
+    {
+      "path": "libs/ml/risk_lr.py",
+      "sha256": "b05e9fd4e53d2f005878589490d0a2613ab77fb36b0017fbf3b4f2d46cbca748",
+      "size": 686
+    },
+    {
+      "path": "libs/ml/risk_model.py",
+      "sha256": "4f86d998b076070260ad852255919909ad13ab688277f3ce871eeb331b986942",
+      "size": 707
+    },
+    {
+      "path": "libs/ml/rul_model.py",
+      "sha256": "94e5e028231175451f46f3c96e7d0ff5dbb67456dfaff521ea0328038d5713f4",
+      "size": 824
+    },
+    {
+      "path": "libs/ml/soc_forecast.py",
+      "sha256": "1c4fbb066099dc43d51e6db76aa0ed087143a8ccce8a727449922de94e28cc7f",
+      "size": 273
+    },
+    {
+      "path": "libs/ml/train/__init__.py",
+      "sha256": "d8dce86c4c152912bd2eec95c63f22e6ea16461602a15375999022490348014e",
+      "size": 15
+    },
+    {
+      "path": "libs/ml/train/basic_train.py",
+      "sha256": "1558902cb0b6e884096638cccfeb553881d27051dd5a4ac7b59032f95f9bcf83",
+      "size": 1164
+    },
+    {
+      "path": "libs/ml/train_pipeline.py",
+      "sha256": "33f590bda54490c452a88d811dde3f8410405341fa2c1ccd2a58eabf66c5ddcd",
+      "size": 1704
+    },
+    {
+      "path": "libs/ml/utils/__init__.py",
+      "sha256": "d8dce86c4c152912bd2eec95c63f22e6ea16461602a15375999022490348014e",
+      "size": 15
+    },
+    {
+      "path": "libs/ml/utils/io_schema.py",
+      "sha256": "44c0ae4a9258d96d602612f6d33be7b0d10e7e0cccd35cf47c593cf9b5b82a69",
+      "size": 267
+    },
+    {
+      "path": "libs/navigation/__init__.py",
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "size": 1
+    },
+    {
+      "path": "libs/navigation/adaptive_fatigue.py",
+      "sha256": "6de32320e479288dbb5424209cc33dda884e6cac1e0c814fa8be9ea6bbd1c261",
+      "size": 653
+    },
+    {
+      "path": "libs/navigation/colregs.py",
+      "sha256": "8fdfa8a136f3dfc3d2c4c5a7c028bb73ed018d3ec923d740d3047351c8d89f45",
+      "size": 2294
+    },
+    {
+      "path": "libs/navigation/colregs_dyn.py",
+      "sha256": "3c571312e5178bd2cbe380ca4f0b4d4222014ae069bea5b382a2d12d4ee5d7c5",
+      "size": 435
+    },
+    {
+      "path": "libs/navigation/colregs_full.py",
+      "sha256": "3ac40a10b7b75057958641ce16aaa6d8d36c5c3d2f432f0155de2f7bf8dc0ca3",
+      "size": 1347
+    },
+    {
+      "path": "libs/navigation/colregs_rules.py",
+      "sha256": "7fe60ffef10aa48039c8a44fe5d3de605a87049a4fe5b091d0cf1c9c44da7c13",
+      "size": 986
+    },
+    {
+      "path": "libs/navigation/colregs_zonal.py",
+      "sha256": "d0e2e030046e568a57022a6b69b7b15e773827eca89bf97104e8866e1f48463a",
+      "size": 704
+    },
+    {
+      "path": "libs/navigation/colregs_zones.py",
+      "sha256": "8158e464ba857a256e93d67c3e6101f03d16428078547e78c646c2189ec9b85a",
+      "size": 723
+    },
+    {
+      "path": "libs/navigation/contact_class.py",
+      "sha256": "95d4afd54b6b74fcd0136493f6aef7ac750213f448f50e8d20e56fd9cbd00b93",
+      "size": 415
+    },
+    {
+      "path": "libs/navigation/control.py",
+      "sha256": "2ee52de10fa7ae78dcd9a7cc3f46992f9a86434b12215075a4c48a9ef7e0f759",
+      "size": 1741
+    },
+    {
+      "path": "libs/navigation/control/__init__.py",
+      "sha256": "fb318eb27d6d5a2523a6b8b32b65dcda4d3f37d042f21930d5e47d6dccd782a8",
+      "size": 72
+    },
+    {
+      "path": "libs/navigation/control/gains.py",
+      "sha256": "624e89c8b84bd6d97a9aec3db0e40edd691fc1f69c45e4f1f3c5868c917595dd",
+      "size": 4995
+    },
+    {
+      "path": "libs/navigation/control/heading_trim.py",
+      "sha256": "e4fdec5387837468dc40a054cdddfe83dcf74b1c1d27ac765d2dc73fcb74609d",
+      "size": 382
+    },
+    {
+      "path": "libs/navigation/controller.py",
+      "sha256": "962384d3bcbb7132093df11b2031050502a0b8617ff822259041fe97062f0fc9",
+      "size": 820
+    },
+    {
+      "path": "libs/navigation/cpa.py",
+      "sha256": "1188361872f9f52ddddda3b7a07bb65737c8dc6f5a0f2615525ffe77e24c647a",
+      "size": 773
+    },
+    {
+      "path": "libs/navigation/ekf.py",
+      "sha256": "51497997a224f4b41cc4da53e437baf8018cf993bd8163b54ef7ceeaedee2779",
+      "size": 1168
+    },
+    {
+      "path": "libs/navigation/estimation/__init__.py",
+      "sha256": "c7d4b9e0c1170f018fde6dec6282aa08ecc9797a56c78ab5945e1da730f59d19",
+      "size": 75
+    },
+    {
+      "path": "libs/navigation/estimation/heading_fusion.py",
+      "sha256": "768fa51994793217f8baad180e9bfced091aeaa58d51ddaef41b117ecbefafdd",
+      "size": 4659
+    },
+    {
+      "path": "libs/navigation/fusion.py",
+      "sha256": "58c623ba8aa6717efb7c92400f79f6f990130dbd403aa7339939d0e693f7369c",
+      "size": 678
+    },
+    {
+      "path": "libs/navigation/geo.py",
+      "sha256": "901bee30b168da1eace6f804c83970cb8f6b26073449585e15b33cffefe26902",
+      "size": 4639
+    },
+    {
+      "path": "libs/navigation/imu_calibd.py",
+      "sha256": "f49c1dbb199eb777d86b2e410c41e6f6fad31d3b6d5603985910467291f0591e",
+      "size": 1094
+    },
+    {
+      "path": "libs/navigation/planner_tidal.py",
+      "sha256": "b2df72c9dab02f08c2e5a52e147b834ffce8b6d965253093d55630745e0948c6",
+      "size": 715
+    },
+    {
+      "path": "libs/navigation/policy.py",
+      "sha256": "8431485567863cc5128fa17d6867bff2f5989e7db192b059516a8d9b9be62f7a",
+      "size": 1399
+    },
+    {
+      "path": "libs/navigation/policy_multi.py",
+      "sha256": "7fba34994003f13b2f0167cc65ffe6ffeff939e7ba9c9a1c05826654b85a83c0",
+      "size": 1595
+    },
+    {
+      "path": "libs/navigation/sea_state_predictor.py",
+      "sha256": "3976d1f1312cf3691434023b6ae268be22a2c28022fd63139a9f976ba50df027",
+      "size": 809
+    },
+    {
+      "path": "libs/navigation/shadow.py",
+      "sha256": "3a015ca6e428ac148870bb4f0a8090293023d345c04143988bee9e455a91e2e2",
+      "size": 537
+    },
+    {
+      "path": "libs/navigation/speed_policy.py",
+      "sha256": "c996e83b8511a3bfb44bfcc4b8d4a3434d1d6e3b437296dbe09d7458a9a4ab04",
+      "size": 369
+    },
+    {
+      "path": "libs/navigation/surfacing.py",
+      "sha256": "9ead9f9240ce771cb8b380fddc5744ea1ff65ba122740667df1c402099452a00",
+      "size": 496
+    },
+    {
+      "path": "libs/obs/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    {
+      "path": "libs/obs/metrics.py",
+      "sha256": "9dd8218b13b86b7fde4a5fcaeb6d911224f3292673644d3b802aa38e3a1d410e",
+      "size": 672
+    },
+    {
+      "path": "libs/ota/__init__.py",
+      "sha256": "ac7a7717fd7f9835ddc5fcd6ca21d33490aa3b186713e873a7eb9c9c51fa59d4",
+      "size": 68
+    },
+    {
+      "path": "libs/ota/ab.py",
+      "sha256": "109e3aba12bf14a23c1ff3b2bb569c2cb98fbdad4c30c39bf9140f35837abf48",
+      "size": 1483
+    },
+    {
+      "path": "libs/planner/__init__.py",
+      "sha256": "9668688fd556b4ea4b332f53ad7d8c70c8252c8ad2965f8dffcd41e49581fd67",
+      "size": 72
+    },
+    {
+      "path": "libs/planner/weights.py",
+      "sha256": "b6b2003e4a22310ea337238f2070d1833a9cc6bba3c38e11e78d3e63381b9e2b",
+      "size": 641
+    },
+    {
+      "path": "libs/planning/alerts_logic.py",
+      "sha256": "60dcae16e881f227fa1a15e0874a768199a9d71feb32e69df443da0cf8849c44",
+      "size": 1199
+    },
+    {
+      "path": "libs/planning/core.py",
+      "sha256": "36171f9b4750c5d56255bbb677b1bb820a090ce4f6aacb308dc54a79a2a99e0a",
+      "size": 2172
+    },
+    {
+      "path": "libs/planning/policy.py",
+      "sha256": "8b17746e15d8ce999cafaf19a4783b89f929b61d935f9a548bd0697adc10290d",
+      "size": 2604
+    },
+    {
+      "path": "libs/rate_limit/__init__.py",
+      "sha256": "4d22b0a419b08b4aa4edc28ca2a7fdd6ff2ed64fa2804d26d4074bd62842d620",
+      "size": 75
+    },
+    {
+      "path": "libs/rate_limit/token_bucket.py",
+      "sha256": "0189e90c6ba436b8aff745d1c9b9c4e3b5833f99eabae36c894d4b7a0357dad1",
+      "size": 905
+    },
+    {
+      "path": "libs/ris/__init__.py",
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "size": 1
+    },
+    {
+      "path": "libs/ris/api.py",
+      "sha256": "ea9f5ee8d789a55d636408dcae66158e57a9df116a679ec0052680c40f8c0521",
+      "size": 1702
+    },
+    {
+      "path": "libs/ris/core.py",
+      "sha256": "5d534413f5267eeffb0da1e664cd39bf36e09db0e34a4a47d5c5810cb2411846",
+      "size": 1088
+    },
+    {
+      "path": "libs/ris/fec.py",
+      "sha256": "0ad06b65bc57acfe51626340037d1b996b11a2d19a8f4f8b762d25c9d41fdf6e",
+      "size": 776
+    },
+    {
+      "path": "libs/ris/interleave.py",
+      "sha256": "d8ad13bc2bf9a03848f97aa3337b5d5dcb4238b6a39ac0fe68f9ca0af4b4018c",
+      "size": 237
+    },
+    {
+      "path": "libs/ris/policy.py",
+      "sha256": "5e4e38c0d9786f7a11275e038e2b953f6ba349089b816356f0bc1dd8246e6dee",
+      "size": 1414
+    },
+    {
+      "path": "libs/ris/prioritizer.py",
+      "sha256": "08d72de72c13ffe296552daa439201dc4f6d21c19ede03c77df2663aca27e10c",
+      "size": 644
+    },
+    {
+      "path": "libs/risk/__init__.py",
+      "sha256": "aeea3ab574abe4a761331cefe8d6fd462b0c7159593b4ce87ea2546c6c6d0d64",
+      "size": 69
+    },
+    {
+      "path": "libs/risk/detectability.py",
+      "sha256": "46e1a9c67ed83be5a43cd55ef065db7a45bd46b8b8d94070525ec67b54629441",
+      "size": 3953
+    },
+    {
+      "path": "libs/safety/__init__.py",
+      "sha256": "9d14409eef0cc1b53bdc27c20464a44caf509e1077cce43d6f81250054639e8b",
+      "size": 17
+    },
+    {
+      "path": "libs/safety/guardrails.py",
+      "sha256": "90fa30fb3a6f6fe8b20871924633170d5d9baa5be2e48866589689b37c7d9c54",
+      "size": 744
+    },
+    {
+      "path": "libs/safety/health_gate.py",
+      "sha256": "8ed6f1574dfe99201595b09cf7a6ad5b43f212658d22883845e7399f22974a39",
+      "size": 1664
+    },
+    {
+      "path": "libs/safety/keystore.py",
+      "sha256": "d7b0ede45a000e147c67b749fa23de2e347b33cb3567c9c9d30f865d673a094c",
+      "size": 475
+    },
+    {
+      "path": "libs/safety/rules.py",
+      "sha256": "087efffab8738c541e046f021f84a30d1ce0f4a839e400ca381b5af89a84531e",
+      "size": 1582
+    },
+    {
+      "path": "libs/safety/safe_state.py",
+      "sha256": "f2babf48c93a9c3cfc2b4e16263daa39f01f16b79e13ad0690afa383080d8ba9",
+      "size": 295
+    },
+    {
+      "path": "libs/security/__init__.py",
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "size": 1
+    },
+    {
+      "path": "libs/security/abac.py",
+      "sha256": "3ef65cca7b84195b337f9f70842958362a89dd11efde4cd5c8b9c694856e82fb",
+      "size": 676
+    },
+    {
+      "path": "libs/security/auth.py",
+      "sha256": "6d6e735eb1d7eea4f51b41636da6f6977c5c9335a9a61f7493c0f182157b1fe0",
+      "size": 783
+    },
+    {
+      "path": "libs/security/crypto.py",
+      "sha256": "a8cc44cfed56c86c593e9b963f46cab2ec4f7f0653c82d0aa55c93b8f99fd4a9",
+      "size": 1314
+    },
+    {
+      "path": "libs/security/jwt_simple.py",
+      "sha256": "37212d61bc2edb1c50bd02d5fade84261a898ca02d45fce6b451697d7d0154a8",
+      "size": 1312
+    },
+    {
+      "path": "libs/security/key_rotationd.py",
+      "sha256": "becc923b55d7e8885c951fc8b708732ed82685c616d6bfd4131d7e392ac8186b",
+      "size": 1725
+    },
+    {
+      "path": "libs/security/keystore.py",
+      "sha256": "d00206ea7980a12162f69fcc3c5f43399df376061fd1491f96a227d5c0020a43",
+      "size": 1799
+    },
+    {
+      "path": "libs/security/middleware.py",
+      "sha256": "317adfeb953de297d865815dcdcf02a15ebefd34a65cca13b08035c20fb6f3dc",
+      "size": 1766
+    },
+    {
+      "path": "libs/security/oidc.py",
+      "sha256": "c4f102bc7c55b8776cc925c7610a7bd507fa4362579fd4e0cf4e9faec4864d4a",
+      "size": 542
+    },
+    {
+      "path": "libs/security/oidc_discovery.py",
+      "sha256": "14a44e79db29188aba8651d0d369a05d15b03bc7f672547e6d8bc7aabb678dcb",
+      "size": 574
+    },
+    {
+      "path": "libs/security/oidc_verify.py",
+      "sha256": "13e66240650e263c7a274350b264fbe6de7897e70b7b6fe9c5072945124be006",
+      "size": 1364
+    },
+    {
+      "path": "libs/security/pinning.py",
+      "sha256": "711c9aae487def91d0c0b26ba4caffe5d00c880622355bcb9e54b828569e6444",
+      "size": 928
+    },
+    {
+      "path": "libs/security/ratelimiter.py",
+      "sha256": "e1bb6a3176944fc298b053c67ecf160bb08956d1460ef708dcf545f01f300037",
+      "size": 1015
+    },
+    {
+      "path": "libs/security/ratelimiter_redis.py",
+      "sha256": "7fa99bbe64b61b4dd8efd3225502df6bafca13ad57ca7657a89cc71aa3f5eac0",
+      "size": 928
+    },
+    {
+      "path": "libs/security/rbac.py",
+      "sha256": "d6f3b95c3b7c3347843335e3823eed7cbccad47134cf9de3cfeefd5f04ba4047",
+      "size": 487
+    },
+    {
+      "path": "libs/security/tokens.py",
+      "sha256": "f8fc21c21652586a21f83593b1291de2e710ecd5ef28e751fe0949182aeb7f19",
+      "size": 380
+    },
+    {
+      "path": "libs/sensors/__init__.py",
+      "sha256": "ad2393875d8378b0581516bf4dc6dbd4bc0a6eb47ada712cfee72d2271e22751",
+      "size": 257
+    },
+    {
+      "path": "libs/sensors/autodiscovery.py",
+      "sha256": "733fe74bf0a3aa0b5a425483d9b87316d3917718839216a8e51ab4fd96c3419a",
+      "size": 841
+    },
+    {
+      "path": "libs/sensors/calibration/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    {
+      "path": "libs/sensors/calibration/imu.py",
+      "sha256": "87d10d1847e22b84b44bbb6a68dfbd651b3167b4843c2ff6705193c640c11bec",
+      "size": 608
+    },
+    {
+      "path": "libs/sensors/client.py",
+      "sha256": "ce719a461b4c1ba87a5dcb336e5c87dd2a76935125cbcd0d7481d6e81df9e2d6",
+      "size": 6108
+    },
+    {
+      "path": "libs/sensors/filters.py",
+      "sha256": "c132d6219ec799b382cc395f304634544c3ead7886a44955f4f15a197926d14b",
+      "size": 773
+    },
+    {
+      "path": "libs/sensors/gps_nmea.py",
+      "sha256": "0c8a6249dd5898de5c2a556d1dbce0ccdc8b82946b6cb5c3d54930c5989bd931",
+      "size": 2996
+    },
+    {
+      "path": "libs/sensors/hal.py",
+      "sha256": "05f483af8ea1c8e2a520628743c5e81058bd6bbff4d440f36191b862a226ec4f",
+      "size": 686
+    },
+    {
+      "path": "libs/sensors/hal/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    {
+      "path": "libs/sensors/hal/hal.py",
+      "sha256": "ef081d95cedfb52ad32d382e851fc4fc9f5d27753229248f7cd15ce110f6e44b",
+      "size": 780
+    },
+    {
+      "path": "libs/sensors/hal_detect.py",
+      "sha256": "a7fe3c221fc27c128e388c4fd80d3f06501bf8af847911878d3c0aeea667f375",
+      "size": 613
+    },
+    {
+      "path": "libs/sensors/hal_merge.py",
+      "sha256": "779e1bf0337cdf56c2fab2616607bcec421e25e40e2dd472ba5d35cbeab28300",
+      "size": 1048
+    },
+    {
+      "path": "libs/sensors/mag_calibration.py",
+      "sha256": "5945496716e50497420c29161c972f948a5e025de598fca550f557f94bc6f6e1",
+      "size": 2743
+    },
+    {
+      "path": "libs/sensors/mag_quality.py",
+      "sha256": "4074869217f00477b60a7cfab0465254675a46a48c2f67f12f908acd487a0119",
+      "size": 639
+    },
+    {
+      "path": "libs/sensors/magnetometer.py",
+      "sha256": "887c139f75384f07642a24afd85b396e9ad591e607c43e89af753c78a6013535",
+      "size": 3893
+    },
+    {
+      "path": "libs/sensors/proximity.py",
+      "sha256": "b6c2a6b39a1ea2c38099a24ffb17fa22052aa7f1a3b2eb1ed362a8ed239b608d",
+      "size": 2681
+    },
+    {
+      "path": "libs/sensors/schemas.py",
+      "sha256": "7280bff1f92fe149bb221dd7d835e26256de5daf592cd939e91a509036132aa3",
+      "size": 1050
+    },
+    {
+      "path": "libs/sensors/th.py",
+      "sha256": "22ed81438d8901bfb988256c703893c5ae1681d45bb1c3b31f94a5f6ff04477b",
+      "size": 2407
+    },
+    {
+      "path": "libs/sensors/thermal_comp.py",
+      "sha256": "918ede8e01cef080e2985061fe380ac530c08045bd7306a090fb3a1d29787e05",
+      "size": 1112
+    },
+    {
+      "path": "libs/sim/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    {
+      "path": "libs/sim/sea.py",
+      "sha256": "8b1a11f22886e055bef0c28655573462da8a6491e4e21f3d90e5931a1e7d79a5",
+      "size": 303
+    },
+    {
+      "path": "libs/state_store.py",
+      "sha256": "7d8449e59088eafc0256f2ad5539523af1533bafe84cc354e26c1e8f0c471b75",
+      "size": 2484
+    },
+    {
+      "path": "libs/utils/__init__.py",
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "size": 1
+    },
+    {
+      "path": "libs/utils/cpugov.py",
+      "sha256": "5361a32b99842a5f490197df3c6a87a1ead34dec9e7fe1c855ec4f607c37aa91",
+      "size": 543
+    },
+    {
+      "path": "libs/utils/filelock.py",
+      "sha256": "26f05ade3881fb247c3b223370fd340123baa121f28841df70ef3106fd26b152",
+      "size": 624
+    },
+    {
+      "path": "libs/utils/geo.py",
+      "sha256": "0d43a42fb37412a21484cde52dbad4e3135bbd40c023f7f7b41845a59e36da80",
+      "size": 506
+    },
+    {
+      "path": "libs/utils/idempotency.py",
+      "sha256": "e54f945aed7b7ddaa5ca7ccdf27e7dec252f1f57e4ac442f989a6d5b7ab82d3e",
+      "size": 424
+    },
+    {
+      "path": "libs/utils/units.py",
+      "sha256": "23e294270813a264683dc163059b38dc910bc7cd8517905ee27a23e34dd905aa",
+      "size": 383
+    },
+    {
+      "path": "libs/vision/__init__.py",
+      "sha256": "f54afb2b6a06b7a84324fbebcfc3fcfa6f82cba287eb85e2a2a67db7adfa5410",
+      "size": 71
+    },
+    {
+      "path": "libs/vision/adaptive_rate.py",
+      "sha256": "aadf4a356378622373f82312da08d5f5ef55d4a48669a61e77350aab5b3c95a0",
+      "size": 500
+    },
+    {
+      "path": "libs/vision/coral_infer.py",
+      "sha256": "f1f03454f9d736cb2bf85769d61d215a2f91ea0946c71d49a63e56e8f4f6ead3",
+      "size": 3488
+    },
+    {
+      "path": "libs/vision/markers.py",
+      "sha256": "0104c5cdea329038ab3edf0c4258ded763280c75d6d585f8e18f4d860168c831",
+      "size": 5287
+    },
+    {
+      "path": "libs/vision/pose_tags.py",
+      "sha256": "f79c928323e12c7e7f3b261ed0611d94ca422e5c965b0104845e46b55b7746d3",
+      "size": 812
+    },
+    {
+      "path": "mypy.ini",
+      "sha256": "d476a88fecf3272028dfa3ee275a4998372eb50fc89e2b0fbce8a8162fa19ed0",
+      "size": 161
+    },
+    {
+      "path": "playbooks/DEPLOY_MIGRATIONS.md",
+      "sha256": "71fee91e1d26250718fa47e5d68d7030f6896f089ad477fd9da44875827e91b3",
+      "size": 385
+    },
+    {
+      "path": "playbooks/README.md",
+      "sha256": "a88c95a11865acfd00f893384dc1129fd439d2871525f3fa097fed5f78697daa",
+      "size": 1829
+    },
+    {
+      "path": "playbooks/SMOKES.md",
+      "sha256": "535485e6829653be67066ed76866c696d46945b1ab2da8fb6d0ddc84e3b509e3",
+      "size": 4120
+    },
+    {
+      "path": "playbooks/ais/CHECKLIST.md",
+      "sha256": "1b400db8d1d154d616f8f9fd445e22a8b5ea9c7331b7fb418cf114238e373ae5",
+      "size": 66
+    },
+    {
+      "path": "playbooks/ais/INCIDENTS.md",
+      "sha256": "e48ca7cf1ae470f5fe125779054e8b54b665b8f480eb7fe2132100607a09bb5f",
+      "size": 103
+    },
+    {
+      "path": "playbooks/ais/PLAYBOOK.md",
+      "sha256": "b93542c28997cb59e9de61ded23a7f4703c006d8ed269b6e98fb17b0922fba63",
+      "size": 210
+    },
+    {
+      "path": "playbooks/ais/checklist.md",
+      "sha256": "037463b16f3620def4fba9c5acbaa400c01e400abc24e39ccf72fb0ff5af996c",
+      "size": 58
+    },
+    {
+      "path": "playbooks/alerts/PLAYBOOK.md",
+      "sha256": "500982b79fd5edde78621aad54618eeb2416cfdfb22aab4cd6103cfd429e5061",
+      "size": 216
+    },
+    {
+      "path": "playbooks/alerts/checklist.md",
+      "sha256": "037463b16f3620def4fba9c5acbaa400c01e400abc24e39ccf72fb0ff5af996c",
+      "size": 58
+    },
+    {
+      "path": "playbooks/api_gateway/CHECKLIST.md",
+      "sha256": "1b9bfb99091ce2ada74b6850356378760ec109d8a0c8a726c276f6acd6eb6056",
+      "size": 74
+    },
+    {
+      "path": "playbooks/api_gateway/INCIDENTS.md",
+      "sha256": "f3b945c0abf683d925292a8da6ec409199f70af7f5790393ec533a6a7579f5cc",
+      "size": 70
+    },
+    {
+      "path": "playbooks/api_gateway/PLAYBOOK.md",
+      "sha256": "f5dd734710462afbc829378825c6fca559340952808799bc955b7b94bf3a6cb3",
+      "size": 639
+    },
+    {
+      "path": "playbooks/api_gateway/ROUTES.md",
+      "sha256": "d0f814330421f3c5af0d3dd5bb56e716915c082144e361d705bd234deacf0b36",
+      "size": 2228
+    },
+    {
+      "path": "playbooks/api_gateway/RUNBOOKS.md",
+      "sha256": "b15905f2d0593ea27fac3207243bd0a0eb7775a3745c8968b0fb24598169cef7",
+      "size": 547
+    },
+    {
+      "path": "playbooks/api_gateway/checklist.md",
+      "sha256": "10ccc1c4a65d94586864471b5461d8cc27e1b3c4a634deae919bc51ee7c97ccb",
+      "size": 56
+    },
+    {
+      "path": "playbooks/autopilot/PLAYBOOK.md",
+      "sha256": "cabd044bf8ff2ecb23a83a24569929da684e28d6899bc80a322803d7d8c6a927",
+      "size": 347
+    },
+    {
+      "path": "playbooks/autopilot/checklist.md",
+      "sha256": "c15759a46a101bd7e094817eb74decd9f0e825245c9c9b04ee82ca72bec5bafb",
+      "size": 60
+    },
+    {
+      "path": "playbooks/can/CHECKLIST.md",
+      "sha256": "4a6882cebd752662a026ff7ad2b8b005dab5367222a050428c9d7dedf8dfc4d1",
+      "size": 782
+    },
+    {
+      "path": "playbooks/can/RUNBOOKS.md",
+      "sha256": "19a56a8c7db262d166a2e7d8656ae5405faa0be75cc70f6de9b687f42600e1b3",
+      "size": 1118
+    },
+    {
+      "path": "playbooks/commsd/PLAYBOOK.md",
+      "sha256": "895ea352a5e8b43c0e8239901918ebfea4fd5fcd9fa36fceaff68c24c27f4c6f",
+      "size": 507
+    },
+    {
+      "path": "playbooks/commsd/checklist.md",
+      "sha256": "77672b5a33076709f0370db966dfcc5fad32bcd28095d770c6163d4b55d59f30",
+      "size": 61
+    },
+    {
+      "path": "playbooks/controller/PLAYBOOK.md",
+      "sha256": "1169fe84faae2eea1c2149d7b9c57e014a2ea7188c7895e2af53e7a96ec99ce0",
+      "size": 995
+    },
+    {
+      "path": "playbooks/controller/checklist.md",
+      "sha256": "7bda76269ace9bebd5dd502c34388cc97db3c24b377d603086a06a34006fe539",
+      "size": 85
+    },
+    {
+      "path": "playbooks/derived_metrics_exporter/PLAYBOOK.md",
+      "sha256": "858e4156a87d08c4e91d2f83cc38d1cafe5d51ab3a81704c2668a44a28d7cddc",
+      "size": 252
+    },
+    {
+      "path": "playbooks/derived_metrics_exporter/checklist.md",
+      "sha256": "037463b16f3620def4fba9c5acbaa400c01e400abc24e39ccf72fb0ff5af996c",
+      "size": 58
+    },
+    {
+      "path": "playbooks/dtn/PLAYBOOK.md",
+      "sha256": "cada85f82b986019231fd578fd4d32d3c97f875b6a588b178e5631c3ae726da1",
+      "size": 210
+    },
+    {
+      "path": "playbooks/dtn/checklist.md",
+      "sha256": "037463b16f3620def4fba9c5acbaa400c01e400abc24e39ccf72fb0ff5af996c",
+      "size": 58
+    },
+    {
+      "path": "playbooks/energyd/PLAYBOOK.md",
+      "sha256": "33b2cbfa232227adae84260869176c7b6d77461d7b7863d0d4b325ac27fe5e1a",
+      "size": 560
+    },
+    {
+      "path": "playbooks/energyd/checklist.md",
+      "sha256": "e78c7b874d75d3230e5701ec7512f28c63ef0933e2c655ef4ef3777aaad0fe26",
+      "size": 61
+    },
+    {
+      "path": "playbooks/forecast/CHECKLIST.md",
+      "sha256": "735c4fd53bd7050527f0f39c2cf9cfab8a8794ebfc676f029fc874cdeaa74fee",
+      "size": 71
+    },
+    {
+      "path": "playbooks/forecast/INCIDENTS.md",
+      "sha256": "fc8b2f657d1d4a8e38296ab62f85eab988eee3cf07636aa81e60b7aee1128a28",
+      "size": 108
+    },
+    {
+      "path": "playbooks/forecast/PLAYBOOK.md",
+      "sha256": "73dc00a64a59170db7f96d5795a1756573edfc8df163a2869d65e1c906506d36",
+      "size": 367
+    },
+    {
+      "path": "playbooks/forecast/checklist.md",
+      "sha256": "fa8ef1a4ba631abffeab302a0ad8a2caaf29726e6deb3fad219cb2e86dd7a2f6",
+      "size": 148
+    },
+    {
+      "path": "playbooks/geofence/CHECKLIST.md",
+      "sha256": "e4fced7bfbf23c4382abeeaced22239f0d7ad877d61c216faafd6725f5b3daf4",
+      "size": 71
+    },
+    {
+      "path": "playbooks/geofence/PLAYBOOK.md",
+      "sha256": "4a105067a4c7ade659485cf0df88ec08ffbf9cf6265a81dbe6700f4708ccd852",
+      "size": 220
+    },
+    {
+      "path": "playbooks/geofence/checklist.md",
+      "sha256": "037463b16f3620def4fba9c5acbaa400c01e400abc24e39ccf72fb0ff5af996c",
+      "size": 58
+    },
+    {
+      "path": "playbooks/geofence_edit/PLAYBOOK.md",
+      "sha256": "0883e22dd01a0a5ba63a5b39106d4a24f0ca780ba7a11d4d6fa114f2168a6da6",
+      "size": 230
+    },
+    {
+      "path": "playbooks/geofence_edit/checklist.md",
+      "sha256": "037463b16f3620def4fba9c5acbaa400c01e400abc24e39ccf72fb0ff5af996c",
+      "size": 58
+    },
+    {
+      "path": "playbooks/healthd/PLAYBOOK.md",
+      "sha256": "fc3fbce5ff49f77994ded66af14c94d7ecf8d3681ac391d8f34ed4b190eec350",
+      "size": 479
+    },
+    {
+      "path": "playbooks/healthd/checklist.md",
+      "sha256": "89c45cbc3d441d6ca4dfbb9ade9d9d91511ff13230a817031f6cc13757d0ab1a",
+      "size": 57
+    },
+    {
+      "path": "playbooks/hil/PLAYBOOK.md",
+      "sha256": "1910ccd48e46c0a1afaa3614f7d1478c0954dac1428836117e71196b02659c07",
+      "size": 210
+    },
+    {
+      "path": "playbooks/hil/checklist.md",
+      "sha256": "037463b16f3620def4fba9c5acbaa400c01e400abc24e39ccf72fb0ff5af996c",
+      "size": 58
+    },
+    {
+      "path": "playbooks/ml_experiments/PLAYBOOK.md",
+      "sha256": "7b8f7565e7765821f366c2b6e71149329c867419d653e1f49a4acc8c41084b3b",
+      "size": 566
+    },
+    {
+      "path": "playbooks/ml_experiments/checklist.md",
+      "sha256": "145eecd40e5efeec7645e388430cbbe6c9b62e581f4740f8d1796e0fab057c70",
+      "size": 149
+    },
+    {
+      "path": "playbooks/ml_inference/ADDENDUM.md",
+      "sha256": "a0c2354d5c4a217f3b2567e1232a5ef0e5354affeb252e11f40787eae2e6b26e",
+      "size": 59
+    },
+    {
+      "path": "playbooks/ml_inference/OBSERVABILITY.md",
+      "sha256": "6f709bd0eecf02c0f4f99e0f1298105849693af5b0f57f021c5bcadf72a4adfc",
+      "size": 502
+    },
+    {
+      "path": "playbooks/ml_inference/PLAYBOOK.md",
+      "sha256": "66ec54b44daac401df0b33d3e7b4ef47d417bd7a3b658a93cde5bc86611bc16d",
+      "size": 228
+    },
+    {
+      "path": "playbooks/ml_inference/checklist.md",
+      "sha256": "037463b16f3620def4fba9c5acbaa400c01e400abc24e39ccf72fb0ff5af996c",
+      "size": 58
+    },
+    {
+      "path": "playbooks/navstack/PLAYBOOK.md",
+      "sha256": "60a89496987a814c505f34981d21c0ec7107fabac3ee8b31852a35a83aab598c",
+      "size": 510
+    },
+    {
+      "path": "playbooks/navstack/checklist.md",
+      "sha256": "8a211facf8d8ed7a4b7ce25b36e536a1f1e858f3b86f939d25a60b0a6452e730",
+      "size": 62
+    },
+    {
+      "path": "playbooks/observability/PLAYBOOK.md",
+      "sha256": "fdc0660f51bf1de99e5108be92f158dfa92768fab94e573068c8811f77f81c82",
+      "size": 230
+    },
+    {
+      "path": "playbooks/observability/checklist.md",
+      "sha256": "037463b16f3620def4fba9c5acbaa400c01e400abc24e39ccf72fb0ff5af996c",
+      "size": 58
+    },
+    {
+      "path": "playbooks/ota_update/PLAYBOOK.md",
+      "sha256": "0bafb29cd3bc3946b1494d34c1bed896ba1371ba4134e0b781477f3ebcaec751",
+      "size": 479
+    },
+    {
+      "path": "playbooks/ota_update/checklist.md",
+      "sha256": "e332f4b56c4ca7a9460bc74f77da0caf28124cb69754e6f03015d83a5851895f",
+      "size": 61
+    },
+    {
+      "path": "playbooks/payloadd/PLAYBOOK.md",
+      "sha256": "4a554319ad93782069dc592d9d70483bc976280f93e1ffd922efb987989b98fd",
+      "size": 216
+    },
+    {
+      "path": "playbooks/payloadd/checklist.md",
+      "sha256": "037463b16f3620def4fba9c5acbaa400c01e400abc24e39ccf72fb0ff5af996c",
+      "size": 58
+    },
+    {
+      "path": "playbooks/replay/PLAYBOOK.md",
+      "sha256": "c0366061fb9af4c94e848100e65e5634b11a3ea543de09ed8b3e0ecbe35e9f50",
+      "size": 216
+    },
+    {
+      "path": "playbooks/replay/checklist.md",
+      "sha256": "037463b16f3620def4fba9c5acbaa400c01e400abc24e39ccf72fb0ff5af996c",
+      "size": 58
+    },
+    {
+      "path": "playbooks/report_service/PLAYBOOK.md",
+      "sha256": "899bd2f397cc2a77f73882466b02ec3ac36ad92fc29ad3933c10eb1355ebbcc0",
+      "size": 439
+    },
+    {
+      "path": "playbooks/report_service/checklist.md",
+      "sha256": "781d341d2e47fb05848a5a2a99d88e2756ad12a20953e44891943dd6eb3b86ca",
+      "size": 62
+    },
+    {
+      "path": "playbooks/ris/PLAYBOOK.md",
+      "sha256": "6a7dec4aa0af4a09962284ffac21e8c8c0f3fbe8e4ceb4fd500423393ced3853",
+      "size": 470
+    },
+    {
+      "path": "playbooks/ris/checklist.md",
+      "sha256": "b563617494be5623e2ebbcdc4d4978eabc4a7f149a09cf1d731bf88cc752c55c",
+      "size": 167
+    },
+    {
+      "path": "playbooks/ros2/CHECKLIST.md",
+      "sha256": "c41230270093f67992f9f02a2fa6ebd859fc0787d3f3a030e142158d3c457ed1",
+      "size": 898
+    },
+    {
+      "path": "playbooks/ros2/RUNBOOKS.md",
+      "sha256": "ee42ffa958b52cd7d681faabbe7a08968b30a58a08730c789187bbcd03566674",
+      "size": 1430
+    },
+    {
+      "path": "playbooks/route_planner_multi/PLAYBOOK.md",
+      "sha256": "25fc5ea825e30c9b545c977e6ac36b2d7fac2d0c9ce747e8d4058bd663a3f402",
+      "size": 236
+    },
+    {
+      "path": "playbooks/route_planner_multi/checklist.md",
+      "sha256": "b8d581192e8c23dd237e965cc8e2478f0eca57fdfc805141a18e6461fb5055f8",
+      "size": 111
+    },
+    {
+      "path": "playbooks/route_planner_qgis/PLAYBOOK.md",
+      "sha256": "4acaede32f3924d9abca3254319c83f0f9022a6230555459887bcf6bc3c42aed",
+      "size": 250
+    },
+    {
+      "path": "playbooks/route_planner_qgis/checklist.md",
+      "sha256": "ce23ef1d3417c67e5a03fc7880b00bf3c6ea1dc855f28832cbce4fe1caa0bae1",
+      "size": 110
+    },
+    {
+      "path": "playbooks/router_planner/CHECKLIST.md",
+      "sha256": "4f6933372eb8067f9ac84ce05336a2ff0225ee4eb82082e455f18341107ffaa6",
+      "size": 77
+    },
+    {
+      "path": "playbooks/sensorsd/PLAYBOOK.md",
+      "sha256": "2d63896871dcd90ad2b4c8665ac5099c49bf5c25456ad7fb76353c758e00612c",
+      "size": 216
+    },
+    {
+      "path": "playbooks/sensorsd/checklist.md",
+      "sha256": "037463b16f3620def4fba9c5acbaa400c01e400abc24e39ccf72fb0ff5af996c",
+      "size": 58
+    },
+    {
+      "path": "playbooks/sim_orchestrator/CHECKLIST.md",
+      "sha256": "a3277096647e5c6972d3ed4635fad0172b8fa0d0a063a789fd494fea17c91067",
+      "size": 2306
+    },
+    {
+      "path": "playbooks/sim_orchestrator/INCIDENTS.md",
+      "sha256": "33d2d6eb65162afbbf9c8b09bc2dbed15fe933f9d37b87a43d964341766c74af",
+      "size": 1835
+    },
+    {
+      "path": "playbooks/sim_orchestrator/RUNBOOKS.md",
+      "sha256": "78321a296fa1e4373105f376526f0fda089a4187e2b3f62d49fed7c090b492c6",
+      "size": 351
+    },
+    {
+      "path": "playbooks/sim_orchestrator_bridge/PLAYBOOK.md",
+      "sha256": "3953f025534bbc33ba6ab40e22230711f893cebaa7c8cde5eaf1559858d38311",
+      "size": 2850
+    },
+    {
+      "path": "playbooks/sim_orchestrator_bridge/checklist.md",
+      "sha256": "5ddf31255be0ecd79a51f8bbdf4afde778356e0311d0340dfbe86a05cebe60c4",
+      "size": 756
+    },
+    {
+      "path": "playbooks/sim_orchestrator_bridge/checklist_print.html",
+      "sha256": "ae83ae3858a7578fbbab93ef6b4e0c489e998c663ffa3447984de8e254ebb54f",
+      "size": 1472
+    },
+    {
+      "path": "playbooks/sim_orchestrator_ros2/PLAYBOOK.md",
+      "sha256": "0db11efd138979403c64aaf432563c124d93b1652825a18710419808ed319a32",
+      "size": 1029
+    },
+    {
+      "path": "playbooks/sim_orchestrator_ros2/checklist.md",
+      "sha256": "54424a5a813bddc7a9b42ad226d10190ad70a1779f2d78c647a4dd952ec67aca",
+      "size": 278
+    },
+    {
+      "path": "playbooks/sim_orchestrator_ros2/checklist_print.html",
+      "sha256": "61e3285cd211af1a9054c36a96b3314c8f71390f60898e56c511cb47d4e37fa3",
+      "size": 642
+    },
+    {
+      "path": "playbooks/telem_ingest/PLAYBOOK.md",
+      "sha256": "d6d47143419588f2c5de1ebe21cc076b205d9cddc27633b4cf23e15adf647c75",
+      "size": 351
+    },
+    {
+      "path": "playbooks/telem_ingest/checklist.md",
+      "sha256": "aa69312e498506df1b24171c61a546c77f997bf926dfde399df77894216e23e6",
+      "size": 56
+    },
+    {
+      "path": "playbooks/timeseriesd/CHECKLIST.md",
+      "sha256": "81b327ee0552f26636e8d04b694c8166026728a2553889322b172141573f04d7",
+      "size": 74
+    },
+    {
+      "path": "playbooks/timeseriesd/INCIDENTS.md",
+      "sha256": "c96a7a4c5a761a7fe219a8058cf75676b2edf65ebcaa67370185623d92f68bac",
+      "size": 70
+    },
+    {
+      "path": "playbooks/timeseriesd/PLAYBOOK.md",
+      "sha256": "37cdc223f51fde3220db2fffa8de09edcb7a12dfde78556b262777e514a27d82",
+      "size": 226
+    },
+    {
+      "path": "playbooks/timeseriesd/checklist.md",
+      "sha256": "037463b16f3620def4fba9c5acbaa400c01e400abc24e39ccf72fb0ff5af996c",
+      "size": 58
+    },
+    {
+      "path": "playbooks/vision_markersd/PLAYBOOK.md",
+      "sha256": "8e671c9a8a62089d8fe319f6bccf677c137072f7323272ab1729789ffe9cbf1c",
+      "size": 230
+    },
+    {
+      "path": "playbooks/vision_markersd/checklist.md",
+      "sha256": "037463b16f3620def4fba9c5acbaa400c01e400abc24e39ccf72fb0ff5af996c",
+      "size": 58
+    },
+    {
+      "path": "playbooks/web_backend/PLAYBOOK.md",
+      "sha256": "7d4506723a399840f0175363c7ddcafdaffcd6cc723dcf67ea9e7c07a9ab7260",
+      "size": 390
+    },
+    {
+      "path": "playbooks/web_backend/checklist.md",
+      "sha256": "035d6195472e8a4d10330a4dcf4f3e9f25809c1260b3a006ae6a31a7ac75d725",
+      "size": 62
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "6de51fe147c8e62a7a644ab7c93d2b4f54fb661a7bf5b6ba2210f8791406e9fe",
+      "size": 47
+    },
+    {
+      "path": "services/ais/.dockerignore",
+      "sha256": "cecab0097971abe1c4056172b0989098f425f9d8c8c29cf53670484f3eb87cec",
+      "size": 83
+    },
+    {
+      "path": "services/ais/Dockerfile",
+      "sha256": "b1cc97053cadd4800ad5e73d6663a03ed3db14bda108026ea639661062f1fe2f",
+      "size": 741
+    },
+    {
+      "path": "services/ais/main.py",
+      "sha256": "7f74576dcc77f7abb7d8cbbaf69dac9d563d1fc5e15148a3782deeb0c8a21912",
+      "size": 2520
+    },
+    {
+      "path": "services/ais/policy.py",
+      "sha256": "f466b16ca55358f8c04bc78931e0b907f2735347366b875e60d7d79ac446965f",
+      "size": 1363
+    },
+    {
+      "path": "services/ais/requirements.txt",
+      "sha256": "a942488b76518fd9902d4222b2869f53217974a75d02d99b148107b707191f51",
+      "size": 149
+    },
+    {
+      "path": "services/alerts/.dockerignore",
+      "sha256": "cecab0097971abe1c4056172b0989098f425f9d8c8c29cf53670484f3eb87cec",
+      "size": 83
+    },
+    {
+      "path": "services/alerts/Dockerfile",
+      "sha256": "602efc8b3d0d3094da35b68a3be5b840d98515ff3cea4d083bfaf43549947c6c",
+      "size": 1073
+    },
+    {
+      "path": "services/alerts/main.py",
+      "sha256": "58686f04396225e7552ff7a2e09d9b38ba3a69126874602db95c3211235cbea2",
+      "size": 3523
+    },
+    {
+      "path": "services/alerts/policy.py",
+      "sha256": "73cb96cd59e45b1ba00292eb83f74a82bd9cac49ae0c42aefc760b36d4b8bf6c",
+      "size": 1366
+    },
+    {
+      "path": "services/alerts/requirements.txt",
+      "sha256": "2e38080aaa8cc35782e1d714d2fad2ea0f26838fb9ce18f4ad383d0153b84008",
+      "size": 197
+    },
+    {
+      "path": "services/api_gateway/.dockerignore",
+      "sha256": "cecab0097971abe1c4056172b0989098f425f9d8c8c29cf53670484f3eb87cec",
+      "size": 83
+    },
+    {
+      "path": "services/api_gateway/Dockerfile",
+      "sha256": "1c5bf8b81eef23ea84c625171d43f6b10d9aa6636ce3046cf4f84530c73b802f",
+      "size": 1131
+    },
+    {
+      "path": "services/api_gateway/__init__.py",
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "size": 1
+    },
+    {
+      "path": "services/api_gateway/acoustic.py",
+      "sha256": "f97e780669c4b12595f4104889087b4aa66f5df6e7ea11f7164b04240063cffa",
+      "size": 322
+    },
+    {
+      "path": "services/api_gateway/alerts.py",
+      "sha256": "5fda23008931d2ef9dca5ab31b3ec2b2fae22dc024ec2ca1dc9646d1d3e98145",
+      "size": 908
+    },
+    {
+      "path": "services/api_gateway/alerts_hook.py",
+      "sha256": "493ac931fb97cef8b8788b78155da3fbd9f996236c27fa5844b4a8bcfeaa65e0",
+      "size": 1497
+    },
+    {
+      "path": "services/api_gateway/alerts_nats.py",
+      "sha256": "91394dad62b3ccabd04e0db43013f5e8edb043581396cfe45ef6c03f772d5baa",
+      "size": 3800
+    },
+    {
+      "path": "services/api_gateway/alerts_proxy.py",
+      "sha256": "ad1af737d14f4a79fc27c3a4735f077d3c0670b60b7c15a31e783f4837fdf95d",
+      "size": 745
+    },
+    {
+      "path": "services/api_gateway/audit_api.py",
+      "sha256": "05310e610534e5e119ad9bcd993065ae1b459e9a6668c0fc925773fc2f2089c8",
+      "size": 1058
+    },
+    {
+      "path": "services/api_gateway/audit_proxy.py",
+      "sha256": "4be5906d8a91129b52aa09675933fdb63fa0543ee4ed2e09e29e1ef3fa315a75",
+      "size": 1365
+    },
+    {
+      "path": "services/api_gateway/audit_utils.py",
+      "sha256": "e6362d6b18728cea0217c8c3de52f23dade3666a5a75c570b3f793c4ea3132d2",
+      "size": 1636
+    },
+    {
+      "path": "services/api_gateway/auth_info.py",
+      "sha256": "7295d54911be3726898ab3a8333d0c0e85d8a927a33719fcbe0eed01846d6841",
+      "size": 407
+    },
+    {
+      "path": "services/api_gateway/colregs.py",
+      "sha256": "810dae4ba554c204da9dbcba67f8007b9ae1599dd081ed567fc8aa6522972d9d",
+      "size": 318
+    },
+    {
+      "path": "services/api_gateway/comms_config.py",
+      "sha256": "2ec2d82686a60000e866bab6312ac72268bb2a5edcf57856b20e318ccfcfb7ec",
+      "size": 1576
+    },
+    {
+      "path": "services/api_gateway/comms_ws.py",
+      "sha256": "bc4ada3a65c7324437e1821c14c1ec9d482db1e17046fb02faeb5ab676b32abc",
+      "size": 2335
+    },
+    {
+      "path": "services/api_gateway/coverage_api.py",
+      "sha256": "5fbb8b09ef1dada8da8d3ce17dc1ced71699c0f73af2c1bbcb43518cdca2b148",
+      "size": 374
+    },
+    {
+      "path": "services/api_gateway/coverage_list.py",
+      "sha256": "de6b0847991a501daa288cc794c12ee04ffcdaedaf74e671d60a4dab0b6d7a02",
+      "size": 580
+    },
+    {
+      "path": "services/api_gateway/cpugov.py",
+      "sha256": "51d0ee3e1a8ef440109b9cd580e7617c8a0fb307e2897329999bda4802fc1079",
+      "size": 407
+    },
+    {
+      "path": "services/api_gateway/dashboard.py",
+      "sha256": "9ea0812032a6502dd19469654551dadf394dbb172e97308c1d4dcf26ef868cae",
+      "size": 985
+    },
+    {
+      "path": "services/api_gateway/detect_api.py",
+      "sha256": "4c03d3f751dee1774cd6c67e9cb1f6aec59205130712b6934165755a4e7b3eb3",
+      "size": 2008
+    },
+    {
+      "path": "services/api_gateway/dock_api.py",
+      "sha256": "994504c6e5a1daf544a5ec69f08c78bc18f4eb600d693351525e53cffbb113ce",
+      "size": 352
+    },
+    {
+      "path": "services/api_gateway/docking.py",
+      "sha256": "2a2a85b6a1f9902855b0c23ece6fe2562028f13f86802064202a76a5f637fc01",
+      "size": 776
+    },
+    {
+      "path": "services/api_gateway/docking_tuning.py",
+      "sha256": "c1e69d54677f757b4a944e5cabd78d1c54340e7343081ea7a214118bd1350bfc",
+      "size": 728
+    },
+    {
+      "path": "services/api_gateway/dtn.py",
+      "sha256": "7bfe84af7edf62e51da1ab6973324d02658fdddfc330b8c046ed8b9ae7324626",
+      "size": 577
+    },
+    {
+      "path": "services/api_gateway/energy_forecast.py",
+      "sha256": "bf20094071095f243042813b9ac9c703b241c10523609b95d7b65acf80b3926f",
+      "size": 632
+    },
+    {
+      "path": "services/api_gateway/energy_oring.py",
+      "sha256": "b2c5d94a925551da578d859e9db85912edcdc4cd1cae5f7d3e95492aa8d9a889",
+      "size": 318
+    },
+    {
+      "path": "services/api_gateway/energy_plus.py",
+      "sha256": "4af7523f45161e21470d7c48b1f1841b5b8f063c1d45160520c97f4415395c67",
+      "size": 445
+    },
+    {
+      "path": "services/api_gateway/energy_routes.py",
+      "sha256": "260da6472a5e6a25316c37c0514b415d039c2ea68b976eef0d4e41924cc14674",
+      "size": 1056
+    },
+    {
+      "path": "services/api_gateway/energy_schedule.py",
+      "sha256": "c35011b5b0038f98f26788551ddb4af99ef90c83ef55b182c1d5c9666f0deb5c",
+      "size": 424
+    },
+    {
+      "path": "services/api_gateway/energy_status.py",
+      "sha256": "dbce4dd771c19c2a0877f4c5144da8c242e37b9cfe85264767665897a9521086",
+      "size": 1224
+    },
+    {
+      "path": "services/api_gateway/energy_ws.py",
+      "sha256": "b177d3b64e8927c3b6777376816d6c2e5b8f1169189596c90aa9dc32067a4b32",
+      "size": 1605
+    },
+    {
+      "path": "services/api_gateway/env_api.py",
+      "sha256": "835d951ef2e4e731020c56ac8a1ca3fd2101e6e27026a9801879beb29f879e56",
+      "size": 694
+    },
+    {
+      "path": "services/api_gateway/feature_flags_api.py",
+      "sha256": "050c56c33261018636555fc08f2e1ac222540ce415aba2ef75b1564dbf91bf90",
+      "size": 484
+    },
+    {
+      "path": "services/api_gateway/health_alerts_api.py",
+      "sha256": "16b94efe16042a8a962fa574c627cbb5ce9cf7bf09916d8a73460ec3e4698b30",
+      "size": 525
+    },
+    {
+      "path": "services/api_gateway/health_overview.py",
+      "sha256": "41df00b88dccec170e93280f69ac58a5aa2469acb6051e741c6dfb873f55ad00",
+      "size": 957
+    },
+    {
+      "path": "services/api_gateway/health_policy_api.py",
+      "sha256": "cfeb3adc56389fd6feb2e76d83b9de43e6b3934434c0b61b6bc40af96b22ffe6",
+      "size": 2016
+    },
+    {
+      "path": "services/api_gateway/main.py",
+      "sha256": "d95bcc0b3f97eff97147f12e86ee59557ea4f9cca798277af2e28060f32d9ecc",
+      "size": 11271
+    },
+    {
+      "path": "services/api_gateway/metrics.py",
+      "sha256": "a3322a95208c5e40a2147d45ca70c4b0b01ca31801734374847c9ae9febf9077",
+      "size": 719
+    },
+    {
+      "path": "services/api_gateway/mission.py",
+      "sha256": "84a61cf9df00f4885e467d02d6587912222e1d2f03c5fe28c8b058892ba8634a",
+      "size": 4595
+    },
+    {
+      "path": "services/api_gateway/mission_api.py",
+      "sha256": "6fe8383d475eda3a79558a8ee381103df387d3c148403950650e398e8770f57a",
+      "size": 3381
+    },
+    {
+      "path": "services/api_gateway/mission_gate.py",
+      "sha256": "5d55bf9c374c5fdec68b6188b584f9eed036c1d89526d2357434f29377180cc0",
+      "size": 1692
+    },
+    {
+      "path": "services/api_gateway/mtls.py",
+      "sha256": "34dd4f721dcba615c3560b1328be6e4470aaa75b8a75aa3bd362a6f78c5a570c",
+      "size": 291
+    },
+    {
+      "path": "services/api_gateway/nav_control.py",
+      "sha256": "0f5a663fc1bb85f8ba102c8b4b2714f3b2d8bfe6b735cb20046094949564eb1e",
+      "size": 3782
+    },
+    {
+      "path": "services/api_gateway/nav_ctrl_api.py",
+      "sha256": "3ab266f6fb93b60032663e7e13d39af631ac16a6d668dfae6543466c649c1482",
+      "size": 2207
+    },
+    {
+      "path": "services/api_gateway/nav_ws.py",
+      "sha256": "692f8bd57a453ebcd312bb596a95df78b8608e8f24416910fedd0176039478b6",
+      "size": 2239
+    },
+    {
+      "path": "services/api_gateway/ota.py",
+      "sha256": "6caca2791336f6b6d7c2eee9da65cf1138f3cc08dfae9e49970d03d5214bb882",
+      "size": 868
+    },
+    {
+      "path": "services/api_gateway/pinning.py",
+      "sha256": "704c8c0bcd0de64603d3be3148d26046573f549df3d78f7f97d152067bf1e4b3",
+      "size": 561
+    },
+    {
+      "path": "services/api_gateway/planner_activate.py",
+      "sha256": "4f30a5402abbb1b209cad8f73cc7d17fc9ec73494397c6d8fd70988a2fbf24ee",
+      "size": 1666
+    },
+    {
+      "path": "services/api_gateway/planner_energy_routes.py",
+      "sha256": "dcd188eaf8022f8baa6af3ca1e9866ec3713f278f3dab4847df4b18947eb9752",
+      "size": 2360
+    },
+    {
+      "path": "services/api_gateway/planner_hint.py",
+      "sha256": "6ed7c4029ac017e346747382a425d67635d9014fbc23b591fa003cea6e79da23",
+      "size": 442
+    },
+    {
+      "path": "services/api_gateway/planner_mc.py",
+      "sha256": "0205db6ba9e811a41c9ca5b9d2008ff223625cc9d58ff1f1ab62b7ad57e1b1a9",
+      "size": 806
+    },
+    {
+      "path": "services/api_gateway/planner_mc_eval.py",
+      "sha256": "7ec1e666261a0bfc66a1a3706e0bea80094c0529684f1fe993913ea081a5e11f",
+      "size": 1269
+    },
+    {
+      "path": "services/api_gateway/planner_swh_api.py",
+      "sha256": "35151868c3dcac1b2b71b61c0fa40b8dd85c9deb0f7fef1eb97918e7a65620d1",
+      "size": 3451
+    },
+    {
+      "path": "services/api_gateway/planner_weights.py",
+      "sha256": "eb1cf101ea30470a341e30a4d9b0bd0bc30c9ba255eeb340fe814032a844a1f7",
+      "size": 361
+    },
+    {
+      "path": "services/api_gateway/policy.py",
+      "sha256": "6382b5cbb98c3368214e07c35b8ef4eeed9458f07f553850854757bc6d83e768",
+      "size": 1583
+    },
+    {
+      "path": "services/api_gateway/preflight.py",
+      "sha256": "ce25963058044801cc035f3d8cd433cddd54baf3846066b5a96094e521918721",
+      "size": 1436
+    },
+    {
+      "path": "services/api_gateway/presets.py",
+      "sha256": "26ec74abbafd7c3aba12ed5e3ab977da3795d921c85daf786a23fc36ea920c16",
+      "size": 781
+    },
+    {
+      "path": "services/api_gateway/qos.py",
+      "sha256": "307c9c5da59281a86dd9cebf682722d3d6e7bf57b88663dad8c3b743bc3f84f6",
+      "size": 263
+    },
+    {
+      "path": "services/api_gateway/replay.py",
+      "sha256": "d2c6a10bb2020b2ee864379dd47e00bf7d47e91d996ee9e3698747ee2e7d145e",
+      "size": 310
+    },
+    {
+      "path": "services/api_gateway/reports_proxy.py",
+      "sha256": "d0b3942e4e95d8eb49d279a0f3402982a9ab93663de269c7778100960525be43",
+      "size": 2623
+    },
+    {
+      "path": "services/api_gateway/requirements.txt",
+      "sha256": "6087e48b5da648faee896564c21b321eb7bf2bfb972ccc70fa33feae6c308763",
+      "size": 249
+    },
+    {
+      "path": "services/api_gateway/ris.py",
+      "sha256": "d1dbacb6fff70c6e25847dd0e2df044db244fd03ee117b570666a9bc87d6f58b",
+      "size": 339
+    },
+    {
+      "path": "services/api_gateway/risk.py",
+      "sha256": "eed8a45276d31b068d8965df025ff4e06db7a1d70ee22af967cf19de47efe579",
+      "size": 419
+    },
+    {
+      "path": "services/api_gateway/route_tidal.py",
+      "sha256": "bbaccab40930342b0257c25baa57a039d5fb7349acb23b2bc0369e631ab17f9d",
+      "size": 407
+    },
+    {
+      "path": "services/api_gateway/routers/planner_proxy.py",
+      "sha256": "7d054472c5aa0aff98eb71aa2ff840adfaac21a0f009fe9e770fe60519730dce",
+      "size": 1944
+    },
+    {
+      "path": "services/api_gateway/routes/__init__.py",
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "size": 1
+    },
+    {
+      "path": "services/api_gateway/routes/ai_actions_guard.py",
+      "sha256": "1adb74222196b4f82dc3f189d1921cf0d06935d9eee883d0edcb8804799fcfef",
+      "size": 530
+    },
+    {
+      "path": "services/api_gateway/routes/ais_proxy.py",
+      "sha256": "92f282b9efe9d8d1888cdc24efd79e187547a319804f9241b2081c00f7f57ff7",
+      "size": 2337
+    },
+    {
+      "path": "services/api_gateway/routes/auth.py",
+      "sha256": "40c1809541910655cc6e75a05e83875e7d307e2c8c2579ab3f62a6d831b726e2",
+      "size": 1009
+    },
+    {
+      "path": "services/api_gateway/routes/controls.py",
+      "sha256": "c54eca8f0631858188399063addd19e416d625ab9b9d7231667f7174a0130b8c",
+      "size": 890
+    },
+    {
+      "path": "services/api_gateway/routes/export.py",
+      "sha256": "e48a1acc9904e20f9193238018272f48eff07577ba07e4180361476a780e5e98",
+      "size": 694
+    },
+    {
+      "path": "services/api_gateway/routes/planner.py",
+      "sha256": "40877389e9e623ea0abb283c504329ab655ee613fd255fd061471632475f6e55",
+      "size": 608
+    },
+    {
+      "path": "services/api_gateway/routes/planner_eta.py",
+      "sha256": "b09f4921fb45de672d8a1513f51aa194cf0356145d561ed362d721a4ae608a6b",
+      "size": 395
+    },
+    {
+      "path": "services/api_gateway/routes/speed_policy.py",
+      "sha256": "09efd77e6e4a1da7511b57af00b603acbe1c56ae3893085983381cff6f281ca7",
+      "size": 506
+    },
+    {
+      "path": "services/api_gateway/routes/telem.py",
+      "sha256": "dc73f7defaa4cc02615320e6e6c2f70fdf7be34ca782f0a098e76c667750803e",
+      "size": 952
+    },
+    {
+      "path": "services/api_gateway/routes_policy.py",
+      "sha256": "de14a10b0239a02d332e13ec48398722fdb0971611a82d445eff3be833b19836",
+      "size": 591
+    },
+    {
+      "path": "services/api_gateway/routes_store.py",
+      "sha256": "cdb04b04b2dd64bd186f8973c27db5e86b7196bb00fd721085792135380d5d76",
+      "size": 1217
+    },
+    {
+      "path": "services/api_gateway/routes_unified.py",
+      "sha256": "d05a247d8ee6623ea4ae7221243443803c2ed3fd2a12f64ab05370b2fd75de72",
+      "size": 3649
+    },
+    {
+      "path": "services/api_gateway/security.py",
+      "sha256": "c840070965f8eae7abe7a79b2cb8e1b00c94914776239bce12e4ccdb767ef289",
+      "size": 3485
+    },
+    {
+      "path": "services/api_gateway/security_keys.py",
+      "sha256": "84bd8e4e4f785eeb3a2589488adda1a0b9515c44260d18978ce5032f208a83af",
+      "size": 2324
+    },
+    {
+      "path": "services/api_gateway/security_status.py",
+      "sha256": "5354834f11d2a6792d8243ad959cfed3d09b7a9cbe8b0b989298b5a0f8a36f26",
+      "size": 734
+    },
+    {
+      "path": "services/api_gateway/sensors.py",
+      "sha256": "cbf47e79e6b3e91387d1eba0fa4cda5654eab7a8653236fa0e6def3b89d92b3a",
+      "size": 1040
+    },
+    {
+      "path": "services/api_gateway/sensors_mag_api.py",
+      "sha256": "0136746f913dee6457aec893da8037c5cbd207044f6ddab25dbd329fe6c5e2b7",
+      "size": 8367
+    },
+    {
+      "path": "services/api_gateway/speed_policy.py",
+      "sha256": "d628704d746861450af776651884089c274fa3bd267e2dbafe8b7300d1f7d176",
+      "size": 671
+    },
+    {
+      "path": "services/api_gateway/svc_proxy.py",
+      "sha256": "ac5175ecf818891fc1a2032d7fce8e21ddb1eada6c7f45f1633a50656812934f",
+      "size": 1430
+    },
+    {
+      "path": "services/api_gateway/telem_proxy.py",
+      "sha256": "763530bbb0b2a084af2f3a7e4a18d9464e6e226fe41f8062bdec4414eb01137d",
+      "size": 803
+    },
+    {
+      "path": "services/api_gateway/tileserver.py",
+      "sha256": "ee15cd591466751182db4ca5660926691e92732c138a7a67d7c561b0fd1e7807",
+      "size": 892
+    },
+    {
+      "path": "services/api_gateway/timeline.py",
+      "sha256": "544f08aa825165603854b155e6ab22b1a0c99eecf7d17492e70014d718d1a47c",
+      "size": 1734
+    },
+    {
+      "path": "services/api_gateway/vision_coral.py",
+      "sha256": "c1ddcc4d8283d6b7e07eb4099ac0f8fd022c59870022320fb0613f750ef42924",
+      "size": 694
+    },
+    {
+      "path": "services/api_gateway/vision_markers.py",
+      "sha256": "ba41722322e85dc471108e06ddd44e9f71058c95db20d65816f743b4a07ad1fa",
+      "size": 1006
+    },
+    {
+      "path": "services/api_gateway/vision_stream.py",
+      "sha256": "2762d58e997347496b42d22cd1fbdf68ecb98899e317d1d47531735c13865187",
+      "size": 849
+    },
+    {
+      "path": "services/api_gateway/web_mount.py",
+      "sha256": "7a66b23615ead92dabb8c16c86f4bbf35b08094d28f5ad1e17e68924046451d9",
+      "size": 1291
+    },
+    {
+      "path": "services/autopilot/.dockerignore",
+      "sha256": "cecab0097971abe1c4056172b0989098f425f9d8c8c29cf53670484f3eb87cec",
+      "size": 83
+    },
+    {
+      "path": "services/autopilot/Dockerfile",
+      "sha256": "602efc8b3d0d3094da35b68a3be5b840d98515ff3cea4d083bfaf43549947c6c",
+      "size": 1073
+    },
+    {
+      "path": "services/autopilot/actuators.py",
+      "sha256": "0500b4683780c0acfd6ab6f50b36843605f2fb6bb7787bdb9c510259e89f7e5d",
+      "size": 296
+    },
+    {
+      "path": "services/autopilot/main.py",
+      "sha256": "99428db7ed2afea93ef35c3a32900c5ee8695c487c3ba7d3467d665fbe6bcb50",
+      "size": 7086
+    },
+    {
+      "path": "services/autopilot/policy.py",
+      "sha256": "a53203e886822fe4a79febce7e0676808c5ff087f16ef673850750e74a6c5db3",
+      "size": 2110
+    },
+    {
+      "path": "services/autopilot/requirements.txt",
+      "sha256": "2e38080aaa8cc35782e1d714d2fad2ea0f26838fb9ce18f4ad383d0153b84008",
+      "size": 197
+    },
+    {
+      "path": "services/autopilot/safety.py",
+      "sha256": "0afa11c8bdd14b812c60340d83b7a8fb7b63b9d87f2d32f7cb53111a64fb5fb1",
+      "size": 2892
+    },
+    {
+      "path": "services/autopilot/state_store.py",
+      "sha256": "119ffac33838d5fbf49757c8653f2071ef1b124ee169187876ba85acb2188ced",
+      "size": 1323
+    },
+    {
+      "path": "services/commsd/.dockerignore",
+      "sha256": "cecab0097971abe1c4056172b0989098f425f9d8c8c29cf53670484f3eb87cec",
+      "size": 83
+    },
+    {
+      "path": "services/commsd/Dockerfile",
+      "sha256": "602efc8b3d0d3094da35b68a3be5b840d98515ff3cea4d083bfaf43549947c6c",
+      "size": 1073
+    },
+    {
+      "path": "services/commsd/dtn_codec.py",
+      "sha256": "877e18f37deaf1415a7c37d1318c60a17e88362cbd8faf587ba3c22c2f8ab96a",
+      "size": 227
+    },
+    {
+      "path": "services/commsd/main.py",
+      "sha256": "defa9d2517808b190fadf9fc5f547a1dbf79bd9a80a767495d5a64301164c6b8",
+      "size": 3245
+    },
+    {
+      "path": "services/commsd/policy.py",
+      "sha256": "ea1b8f09eda076246b80aee42f78873198add1e4eb1f19f8f406682c5855353a",
+      "size": 2211
+    },
+    {
+      "path": "services/commsd/requirements.txt",
+      "sha256": "e3df55c7a13c06ac1121e69a6dc1556c20eeb95983797e8e4ad4a87c19173a68",
+      "size": 132
+    },
+    {
+      "path": "services/commsd/voi.py",
+      "sha256": "2cd0a136d0215909d66d0ef15b797bfee3c2c1fd1dd12f707445bd6ee74cc555",
+      "size": 277
+    },
+    {
+      "path": "services/dtn/.dockerignore",
+      "sha256": "cecab0097971abe1c4056172b0989098f425f9d8c8c29cf53670484f3eb87cec",
+      "size": 83
+    },
+    {
+      "path": "services/dtn/Dockerfile",
+      "sha256": "602efc8b3d0d3094da35b68a3be5b840d98515ff3cea4d083bfaf43549947c6c",
+      "size": 1073
+    },
+    {
+      "path": "services/dtn/__init__.py",
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "size": 1
+    },
+    {
+      "path": "services/dtn/coder.py",
+      "sha256": "47b4c141e56738e952ec8c566d29f991a82b804c1ccfbcc2e4e6f642c6569a86",
+      "size": 390
+    },
+    {
+      "path": "services/dtn/fec.py",
+      "sha256": "3a686edf07b1a92a3899a0d0bf34ac35fb3b7c815ddd7caf81392455e22bf2dc",
+      "size": 935
+    },
+    {
+      "path": "services/dtn/links.py",
+      "sha256": "c8e7f34a99ae1afde4e10bc9c9359531f5feac195f2badcd3226bc446ee7e10b",
+      "size": 1172
+    },
+    {
+      "path": "services/dtn/main.py",
+      "sha256": "4f2aaddb8e5f02e221cfb991173eac29813460ea9c1097e1ac13547de60d5538",
+      "size": 2844
+    },
+    {
+      "path": "services/dtn/policy.py",
+      "sha256": "5a8b52cc7f0c0edf99ee1f251bcda2def2f822782e4f34881d6801c4f9936346",
+      "size": 1366
+    },
+    {
+      "path": "services/dtn/quotas.py",
+      "sha256": "8ddddd1bf64f69d95acf41e88fb37b8c652401ca810810485133a633f2d55ba6",
+      "size": 81
+    },
+    {
+      "path": "services/dtn/requirements.txt",
+      "sha256": "2e38080aaa8cc35782e1d714d2fad2ea0f26838fb9ce18f4ad383d0153b84008",
+      "size": 197
+    },
+    {
+      "path": "services/dtn/scheduler.py",
+      "sha256": "6e0e343ea2e40e949a28ef47d9724371ec759e32454a2f1a4b262e691ec92af1",
+      "size": 918
+    },
+    {
+      "path": "services/dtn/state.py",
+      "sha256": "8fbc229ec037b2d4a32ed41c3ee41ac80ad26a5288c1b092e4e0a6cec0c005ea",
+      "size": 755
+    },
+    {
+      "path": "services/forecast/Dockerfile",
+      "sha256": "a0a568cc6d40786c4e2ae992380c86f09d08452389baae8ff884dd4d3618a235",
+      "size": 761
+    },
+    {
+      "path": "services/forecast/main.py",
+      "sha256": "8d49a5973a855e3f678638d33f3c692cf42c6770d2ffb09348dc7cb31a1da2ff",
+      "size": 1555
+    },
+    {
+      "path": "services/forecast/requirements.txt",
+      "sha256": "760bee788c4f4072e4072f637a6a2359fd559d6d4a80ff58c7634f6bd7240a12",
+      "size": 136
+    },
+    {
+      "path": "services/geofence/.dockerignore",
+      "sha256": "cecab0097971abe1c4056172b0989098f425f9d8c8c29cf53670484f3eb87cec",
+      "size": 83
+    },
+    {
+      "path": "services/geofence/Dockerfile",
+      "sha256": "602efc8b3d0d3094da35b68a3be5b840d98515ff3cea4d083bfaf43549947c6c",
+      "size": 1073
+    },
+    {
+      "path": "services/geofence/adapters/edit/main.py",
+      "sha256": "8406db2b743f65483ea45f52fbd824d773081b8e3a21908ba07249dc9cdf5010",
+      "size": 1666
+    },
+    {
+      "path": "services/geofence/adapters/edit/policy.py",
+      "sha256": "9c0064879d9f64d8d260efc00ed2b8db7c1565012335b4d28e1ebc78010a995f",
+      "size": 1416
+    },
+    {
+      "path": "services/geofence/main.py",
+      "sha256": "56a5ca50dad8229f35ecc136a518af37e3e01dcc5c5354732e4074a06bf7705b",
+      "size": 640
+    },
+    {
+      "path": "services/geofence/policy.py",
+      "sha256": "62c78e918ead10f0af6f0c802064ed2370d892f2e90fb27e00eaae4419f81940",
+      "size": 1364
+    },
+    {
+      "path": "services/geofence/requirements.txt",
+      "sha256": "f697fe99bbeb97d70f056a2ecf0e1d819cae347be5e92437ef4154331f965044",
+      "size": 140
+    },
+    {
+      "path": "services/geofence/service.py",
+      "sha256": "36f764b2fe4785bed15e7c6a91b2d59a8794448befb6cf5707ae007a17a29986",
+      "size": 697
+    },
+    {
+      "path": "services/hil/.dockerignore",
+      "sha256": "cecab0097971abe1c4056172b0989098f425f9d8c8c29cf53670484f3eb87cec",
+      "size": 83
+    },
+    {
+      "path": "services/hil/Dockerfile",
+      "sha256": "602efc8b3d0d3094da35b68a3be5b840d98515ff3cea4d083bfaf43549947c6c",
+      "size": 1073
+    },
+    {
+      "path": "services/hil/main.py",
+      "sha256": "bec76d8a838bfbf97001e57373970cd4148ef5d641ac206443771abcd3ca210a",
+      "size": 664
+    },
+    {
+      "path": "services/hil/policy.py",
+      "sha256": "5ee40135ba5bfcac7c2b731a993f5ac25d5161f4f85b465fe7ede0319ec9bf3c",
+      "size": 1706
+    },
+    {
+      "path": "services/hil/requirements.txt",
+      "sha256": "2e38080aaa8cc35782e1d714d2fad2ea0f26838fb9ce18f4ad383d0153b84008",
+      "size": 197
+    },
+    {
+      "path": "services/observability/.dockerignore",
+      "sha256": "cecab0097971abe1c4056172b0989098f425f9d8c8c29cf53670484f3eb87cec",
+      "size": 83
+    },
+    {
+      "path": "services/observability/Dockerfile",
+      "sha256": "602efc8b3d0d3094da35b68a3be5b840d98515ff3cea4d083bfaf43549947c6c",
+      "size": 1073
+    },
+    {
+      "path": "services/observability/main.py",
+      "sha256": "ebd3e7207169cfa75dead879f89c5f7fda21e97dea2d071fc7cbb0d6e6e84f79",
+      "size": 691
+    },
+    {
+      "path": "services/observability/otel.py",
+      "sha256": "ad8409b079d2d5f5c802e298acd8bf0d500dd684302fff4ed9e215fcfafa7dcd",
+      "size": 609
+    },
+    {
+      "path": "services/observability/policy.py",
+      "sha256": "f6f3bceaa62bcb93c91b43a46ede4520ec5737551dab901e61cc5435949ce957",
+      "size": 2527
+    },
+    {
+      "path": "services/observability/requirements.txt",
+      "sha256": "e3df55c7a13c06ac1121e69a6dc1556c20eeb95983797e8e4ad4a87c19173a68",
+      "size": 132
+    },
+    {
+      "path": "services/ota_update/.dockerignore",
+      "sha256": "cecab0097971abe1c4056172b0989098f425f9d8c8c29cf53670484f3eb87cec",
+      "size": 83
+    },
+    {
+      "path": "services/ota_update/Dockerfile",
+      "sha256": "602efc8b3d0d3094da35b68a3be5b840d98515ff3cea4d083bfaf43549947c6c",
+      "size": 1073
+    },
+    {
+      "path": "services/ota_update/ab.py",
+      "sha256": "6f1571391cc60becfa0144d774d3c312d881f0dd94e56f6e0130dfaa5b28b732",
+      "size": 1044
+    },
+    {
+      "path": "services/ota_update/canary.py",
+      "sha256": "55a08802d6da50e7a54062edb3604102daac4b730cad618b12eb4fa155796157",
+      "size": 501
+    },
+    {
+      "path": "services/ota_update/main.py",
+      "sha256": "99b032bec88895aa06106d876ef990e7a16a67caed7f6198b34363e394ff3eab",
+      "size": 3701
+    },
+    {
+      "path": "services/ota_update/policy.py",
+      "sha256": "a0b59cd601663289d4347290142d43143c2dd1f5b238887fd48b751bb0420026",
+      "size": 2118
+    },
+    {
+      "path": "services/ota_update/requirements.txt",
+      "sha256": "2e38080aaa8cc35782e1d714d2fad2ea0f26838fb9ce18f4ad383d0153b84008",
+      "size": 197
+    },
+    {
+      "path": "services/ota_update/utils.py",
+      "sha256": "57791883b0b9aec013afac08932ed8e5e267f2e007f88375c6516d299ea0e24c",
+      "size": 529
+    },
+    {
+      "path": "services/replay/.dockerignore",
+      "sha256": "cecab0097971abe1c4056172b0989098f425f9d8c8c29cf53670484f3eb87cec",
+      "size": 83
+    },
+    {
+      "path": "services/replay/Dockerfile",
+      "sha256": "602efc8b3d0d3094da35b68a3be5b840d98515ff3cea4d083bfaf43549947c6c",
+      "size": 1073
+    },
+    {
+      "path": "services/replay/main.py",
+      "sha256": "9c416390f865952772bbef9b8f6baace390a7a80a9017e87706e8dc20a52bb70",
+      "size": 2478
+    },
+    {
+      "path": "services/replay/montecarlo.py",
+      "sha256": "eac1348b078df23d38cf496285da361b78677669497a1abe0809dfac8626f73c",
+      "size": 525
+    },
+    {
+      "path": "services/replay/policy.py",
+      "sha256": "9c099ed82f3d0db289c30af3c113eda7b290b0643742d9ce0acdcb0dd9a363be",
+      "size": 1739
+    },
+    {
+      "path": "services/replay/requirements.txt",
+      "sha256": "2e38080aaa8cc35782e1d714d2fad2ea0f26838fb9ce18f4ad383d0153b84008",
+      "size": 197
+    },
+    {
+      "path": "services/replay/service.py",
+      "sha256": "5b6fba3c1f99c477a0a438e902ae6a0a0d0295adbeedf07c16bb4c8982018127",
+      "size": 1182
+    },
+    {
+      "path": "services/report_service/.dockerignore",
+      "sha256": "cecab0097971abe1c4056172b0989098f425f9d8c8c29cf53670484f3eb87cec",
+      "size": 83
+    },
+    {
+      "path": "services/report_service/Dockerfile",
+      "sha256": "602efc8b3d0d3094da35b68a3be5b840d98515ff3cea4d083bfaf43549947c6c",
+      "size": 1073
+    },
+    {
+      "path": "services/report_service/__init__.py",
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "size": 1
+    },
+    {
+      "path": "services/report_service/alert_receiver.py",
+      "sha256": "442c41bb7c2c67b603ffe037b909c4a69f278dcee0f889a44710dfcf3cfd5380",
+      "size": 1171
+    },
+    {
+      "path": "services/report_service/kpi_service.py",
+      "sha256": "c8d03f502a67b53d3966e5cba1a8df2d99176333efe8e3934620a2d8376d2d07",
+      "size": 1450
+    },
+    {
+      "path": "services/report_service/main.py",
+      "sha256": "260f2a0884936a747d4ae6a7d47865a8e4273b81f84fc659e2984126101ffcaa",
+      "size": 5756
+    },
+    {
+      "path": "services/report_service/metrics.py",
+      "sha256": "7569c9c1ca2c67862703acb655224ae377cc4ddd7df202023886c7f0a3f15a3d",
+      "size": 501
+    },
+    {
+      "path": "services/report_service/policy.py",
+      "sha256": "76dba7dd687f31fa10ba891b7cf7baead941dc298dfc371f5f8777b4e4f5ace3",
+      "size": 1938
+    },
+    {
+      "path": "services/report_service/requirements.txt",
+      "sha256": "2e38080aaa8cc35782e1d714d2fad2ea0f26838fb9ce18f4ad383d0153b84008",
+      "size": 197
+    },
+    {
+      "path": "services/report_service/trend_compactor.py",
+      "sha256": "5d79de0dcab0b2d873a347ce10653c83b49d98aa53482fe296a8e3dbb687cb96",
+      "size": 1367
+    },
+    {
+      "path": "services/report_service/utils.py",
+      "sha256": "e2a4906c59cb7f1e028786b7ecda5659ce321292fec0e0bd0ff663a7e8d353a9",
+      "size": 1061
+    },
+    {
+      "path": "services/router_planner/.dockerignore",
+      "sha256": "cecab0097971abe1c4056172b0989098f425f9d8c8c29cf53670484f3eb87cec",
+      "size": 83
+    },
+    {
+      "path": "services/router_planner/Dockerfile",
+      "sha256": "602efc8b3d0d3094da35b68a3be5b840d98515ff3cea4d083bfaf43549947c6c",
+      "size": 1073
+    },
+    {
+      "path": "services/router_planner/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    {
+      "path": "services/router_planner/adapters/multi/main.py",
+      "sha256": "01e8c58462934adcc2a065ba066981d6fb6e4023d160a1359d732fa430b6d373",
+      "size": 2906
+    },
+    {
+      "path": "services/router_planner/adapters/multi/policy.py",
+      "sha256": "16eacb1d708226236b2c717399e8dbc54a518406d10d0faf30906e3ad2333dc0",
+      "size": 1781
+    },
+    {
+      "path": "services/router_planner/adapters/qgis/alternatives.py",
+      "sha256": "0f187e251b1874e5914ffbdaa4e2a528267ff8f0308fde34aa47fab6c40688d8",
+      "size": 123
+    },
+    {
+      "path": "services/router_planner/adapters/qgis/config/coverage.yaml",
+      "sha256": "e986ff2d0387c13a2ff45a3dd6e4362d900a31edd47333b90102d758da08affe",
+      "size": 45
+    },
+    {
+      "path": "services/router_planner/adapters/qgis/coverage.py",
+      "sha256": "a2aca1258134439c88d3fd3b1c49544a72a175853bc57fcfb0b6e5f5007972dd",
+      "size": 232
+    },
+    {
+      "path": "services/router_planner/adapters/qgis/coverage_cost.py",
+      "sha256": "6a62b61935bcd802097343c8b3045a5b83095132dbb4965fdb2ebdfb82a6f30d",
+      "size": 653
+    },
+    {
+      "path": "services/router_planner/adapters/qgis/energy_wave_planner.py",
+      "sha256": "2261575e7e22d6b21cf57373fa0ff0142a50389d59b95cdd7ff4969b6192d538",
+      "size": 8672
+    },
+    {
+      "path": "services/router_planner/adapters/qgis/main.py",
+      "sha256": "971a89c7d2601a1fc6a6308a05c125de0c51bee4ebc0f13b818ee9b3a97f7daf",
+      "size": 1252
+    },
+    {
+      "path": "services/router_planner/adapters/qgis/mc_eval.py",
+      "sha256": "e619baa847cc401f81fbd7367ef2c06a8e09daef3940233ffadfc5803629af09",
+      "size": 977
+    },
+    {
+      "path": "services/router_planner/adapters/qgis/mc_planner.py",
+      "sha256": "1f570efcb0f243724e1a6f7955682e398bd40416b71b56586f2242e401aac848",
+      "size": 983
+    },
+    {
+      "path": "services/router_planner/adapters/qgis/policy.py",
+      "sha256": "55f91156b377f590346aa719c117115f930dabb5132b508a9a6567a816e20837",
+      "size": 2017
+    },
+    {
+      "path": "services/router_planner/adapters/qgis/qgis_adapter.py",
+      "sha256": "88fe27c9cdd21a0924a83ccb267653fba2d6a39b27b8c459387d07123dc31e81",
+      "size": 1570
+    },
+    {
+      "path": "services/router_planner/adapters/qgis/swh_api.py",
+      "sha256": "7ad8ac6922200a59d0b39cd029a9982d32e345a59999dcd104a31f061abbec8a",
+      "size": 306
+    },
+    {
+      "path": "services/router_planner/adapters/qgis/windows.py",
+      "sha256": "1aec6a9c3d32dc28240d1ce21bc9240f795762598279bdaae0b7dcbb41816dc5",
+      "size": 306
+    },
+    {
+      "path": "services/router_planner/drivers.py",
+      "sha256": "cbedd987282a6040092d977963d7acd130a266351747c856ba28da6ece732276",
+      "size": 394
+    },
+    {
+      "path": "services/router_planner/main.py",
+      "sha256": "945adf02190228399176ff8c3548788c12e2374f7eac478369243399aed67ecc",
+      "size": 1895
+    },
+    {
+      "path": "services/router_planner/polygon_priority.py",
+      "sha256": "956125dae3dec00f73d5d668c5dde2a65cf4c15298bbdf08ade3c9bfc72868d4",
+      "size": 1140
+    },
+    {
+      "path": "services/router_planner/requirements.txt",
+      "sha256": "12439d4e4082cb72d1308a112ac6dc7f21111c76290755e3293041c378bdffed",
+      "size": 170
+    },
+    {
+      "path": "services/sim_orchestrator/.dockerignore",
+      "sha256": "cecab0097971abe1c4056172b0989098f425f9d8c8c29cf53670484f3eb87cec",
+      "size": 83
+    },
+    {
+      "path": "services/sim_orchestrator/Dockerfile",
+      "sha256": "0d0196249f412bac2f91336e74ee29f669b38d3d69cbbf2c13b313a9b6de6fde",
+      "size": 1593
+    },
+    {
+      "path": "services/sim_orchestrator/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    {
+      "path": "services/sim_orchestrator/adapters/bridge/Dockerfile.hardened",
+      "sha256": "293d8de5643c3bbf4bd4b17e86908e812adbe4c6a188c0416523a526af95b08d",
+      "size": 428
+    },
+    {
+      "path": "services/sim_orchestrator/adapters/bridge/README_HARDENING.md",
+      "sha256": "febdca2525100119d25af94ac89f900722c1cb970a06ded419c6c71930257011",
+      "size": 735
+    },
+    {
+      "path": "services/sim_orchestrator/adapters/bridge/adapters.py",
+      "sha256": "ec1327256dac492f966f8fc7a4cfc5105f353a5b1f80ab98be15f19764b38032",
+      "size": 2101
+    },
+    {
+      "path": "services/sim_orchestrator/adapters/bridge/alembic.ini",
+      "sha256": "cae1b10f30a4b6200a8a9c3b51d5fd5a82df59cdf303b4d5764472854d00f687",
+      "size": 112
+    },
+    {
+      "path": "services/sim_orchestrator/adapters/bridge/artifacts.py",
+      "sha256": "7835856381cafd4bcf53bdc07819217551578e57533486e169d741b555f783f4",
+      "size": 6275
+    },
+    {
+      "path": "services/sim_orchestrator/adapters/bridge/db.py",
+      "sha256": "0d5edbafe62340185318f80f14f36ec54c910854d74b692c6fdbb5dc617385ee",
+      "size": 812
+    },
+    {
+      "path": "services/sim_orchestrator/adapters/bridge/events.py",
+      "sha256": "1773fd41a38d991b156d2447a8ebb71e61a140abe929eec2b7c789d47107f0f7",
+      "size": 1120
+    },
+    {
+      "path": "services/sim_orchestrator/adapters/bridge/exporters.py",
+      "sha256": "c711724c906371c8d92bee4007293e15c0153bf765887ab8329637c527f225bc",
+      "size": 1268
+    },
+    {
+      "path": "services/sim_orchestrator/adapters/bridge/geofence.py",
+      "sha256": "b28e06d423c1648b773d55d4969500389e3d7e6177f34ee1bcf5ebb54761388e",
+      "size": 1939
+    },
+    {
+      "path": "services/sim_orchestrator/adapters/bridge/janitor.py",
+      "sha256": "cc44b23c8f2d2a47a2ae7aa8f950d6646f8e1ac1e29932c770f1f5e1821e7bde",
+      "size": 1943
+    },
+    {
+      "path": "services/sim_orchestrator/adapters/bridge/jwks.py",
+      "sha256": "72e8b14537bb7e7a74fa1f90d8e0c8cb73851c5f812e4963414117aed602b9d9",
+      "size": 749
+    },
+    {
+      "path": "services/sim_orchestrator/adapters/bridge/logging_setup.py",
+      "sha256": "6a8348abcf2e80b585089055fafc8b9b21a5fcec246933ef8b976f7ef1e7aa30",
+      "size": 781
+    },
+    {
+      "path": "services/sim_orchestrator/adapters/bridge/main.patch",
+      "sha256": "293cbaa88959a5c47b3bacbb27d3821f84ab159ba9966ab42e8a938c5c424ed5",
+      "size": 471
+    },
+    {
+      "path": "services/sim_orchestrator/adapters/bridge/main.py",
+      "sha256": "e86c5638a127fff7295ac5fb48a30448f46ec9a7c60688e2573c97e05808c5f5",
+      "size": 15356
+    },
+    {
+      "path": "services/sim_orchestrator/adapters/bridge/metrics.py",
+      "sha256": "f63d524498d41bf8b7ee09d9250ec0ff65a7d2926b11ee873fa5d0ae8e16a37f",
+      "size": 1835
+    },
+    {
+      "path": "services/sim_orchestrator/adapters/bridge/middleware.py",
+      "sha256": "134c290e2d802bbb30c06a03a0fa5ce811226420c138d2ba737dc176db203307",
+      "size": 1590
+    },
+    {
+      "path": "services/sim_orchestrator/adapters/bridge/middleware_request_id.py",
+      "sha256": "8fc8c377c490e91389d8e082cbf87cc4c96f61efe550cbede384afcf43fafa41",
+      "size": 592
+    },
+    {
+      "path": "services/sim_orchestrator/adapters/bridge/middleware_sec_headers.py",
+      "sha256": "e78438f9cb03a6312a44c3d9166c266aef7af6fb8725ebcd4dc5822d032f57aa",
+      "size": 727
+    },
+    {
+      "path": "services/sim_orchestrator/adapters/bridge/migrations/README",
+      "sha256": "3d597160c72afa5e29f1f526f2cc7668ba36048a6b5d1a4d074d2b93cdc9cbed",
+      "size": 54
+    },
+    {
+      "path": "services/sim_orchestrator/adapters/bridge/migrations/env.py",
+      "sha256": "2d1244e0196544e8c74ddd9675cf10d5825e3fe2d70037b55cf2de0a10edf939",
+      "size": 816
+    },
+    {
+      "path": "services/sim_orchestrator/adapters/bridge/migrations/versions/0001_init_jobs.py",
+      "sha256": "5fcea257541463b55c3714556aa8d35a3d66e7d885f51736baa391efd38d9a09",
+      "size": 766
+    },
+    {
+      "path": "services/sim_orchestrator/adapters/bridge/migrations/versions/0002_token_jti_and_idem_idx.py",
+      "sha256": "87e38de46d20c16624f4d09dd50aa53e2ca7139442637035c203edb72f820a67",
+      "size": 598
+    },
+    {
+      "path": "services/sim_orchestrator/adapters/bridge/models.py",
+      "sha256": "0815a3d7541a4ab45eda729ef05360714efdf3376d0625a9b4c8b8659b4e5f4e",
+      "size": 3458
+    },
+    {
+      "path": "services/sim_orchestrator/adapters/bridge/ocean_backends.py",
+      "sha256": "d812d5d21da4cd48b7c45bc3d11b195422d15a2f51a7da3a5fe31e9a85d7fa69",
+      "size": 568
+    },
+    {
+      "path": "services/sim_orchestrator/adapters/bridge/ocean_cache.py",
+      "sha256": "d6c9765795225e49bd0776affa523e6b1bab6446f3a1ad418a0ec2110441b651",
+      "size": 804
+    },
+    {
+      "path": "services/sim_orchestrator/adapters/bridge/openapi_yaml.py",
+      "sha256": "d96bcd1b796fe3bb041991f322f5869a3d0f2853584ab48c9fb7551acfdce109",
+      "size": 589
+    },
+    {
+      "path": "services/sim_orchestrator/adapters/bridge/policy.py",
+      "sha256": "b9cc104a49800fe81cdd9d4c36ee56e6819fb8be9cf79ffe09e437c2aaaccbfd",
+      "size": 1801
+    },
+    {
+      "path": "services/sim_orchestrator/adapters/bridge/problem.py",
+      "sha256": "91bfbb2313654a251743add8fc20010cad2a6c3ad52f4dd0e71c211ebb076a95",
+      "size": 945
+    },
+    {
+      "path": "services/sim_orchestrator/adapters/bridge/quotas.py",
+      "sha256": "1915a8a918e678999b40ba618b92d656bf021a6856a3ce344bfc262775569ec0",
+      "size": 1812
+    },
+    {
+      "path": "services/sim_orchestrator/adapters/bridge/redact.py",
+      "sha256": "360e8765bed89a0029c183ad4c4d36c126f0b2b73b2c6575330240cd8c6ad728",
+      "size": 345
+    },
+    {
+      "path": "services/sim_orchestrator/adapters/bridge/redis_backend.py",
+      "sha256": "75063e78b2796a44a34d96b4c6bb7a14c4730e0bfe59ee0d27b18b51bcde5894",
+      "size": 2672
+    },
+    {
+      "path": "services/sim_orchestrator/adapters/bridge/s3_store.py",
+      "sha256": "2fc1672d50ad3d4c76dbd583398ca28c5fca3b656b00dd0e99821c952db25398",
+      "size": 703
+    },
+    {
+      "path": "services/sim_orchestrator/adapters/bridge/security.py",
+      "sha256": "e81856d2bc7e25c5b43f41e25122af76f1ecc0eb4345ef8de9cae4097af72136",
+      "size": 3141
+    },
+    {
+      "path": "services/sim_orchestrator/adapters/bridge/settings.py",
+      "sha256": "d0909b7fe8f60aa9085852137d7b7df46cfe0015a08ae4f11e3701e98e08b7e2",
+      "size": 2339
+    },
+    {
+      "path": "services/sim_orchestrator/adapters/ros2/Dockerfile.hardened",
+      "sha256": "49ee7e24044d820024064d84cc76a473f445cf63409e26077c147ac3b5088a9a",
+      "size": 383
+    },
+    {
+      "path": "services/sim_orchestrator/adapters/ros2/main.py",
+      "sha256": "dfbde7eca6e838217471a238f8fc472ae516dd3e56d692ba447aca675e97f26a",
+      "size": 929
+    },
+    {
+      "path": "services/sim_orchestrator/adapters/ros2/min_node.py",
+      "sha256": "95f4e21644e151b3c54b1f48eff373e9780291027cfb870345fc39dacd44d3e6",
+      "size": 740
+    },
+    {
+      "path": "services/sim_orchestrator/adapters/ros2/policy.py",
+      "sha256": "d6cd26ec1080b5a96229d31e5e3c2b8434bc8630350aa9d461758f7d90251896",
+      "size": 1779
+    },
+    {
+      "path": "services/sim_orchestrator/adapters/ros2/sim_orchestrator_ros2/fastapi_main.py",
+      "sha256": "dd8859446e516b903f8d2437593302cd8867b0760976cd466bab651a3b9bb9eb",
+      "size": 4552
+    },
+    {
+      "path": "services/sim_orchestrator/adapters/ros2/sim_orchestrator_ros2/logging_setup.py",
+      "sha256": "01d08e083ff40248d0624263ae51b0228a72482e7a479115b33da40a591ca6f6",
+      "size": 578
+    },
+    {
+      "path": "services/sim_orchestrator/adapters/ros2/sim_orchestrator_ros2/metrics.py",
+      "sha256": "0bf388c70c6be3a4c80bc072113a9995588b6e9eb60eeaaa5100dc06b87d8f76",
+      "size": 603
+    },
+    {
+      "path": "services/sim_orchestrator/adapters/ros2/sim_orchestrator_ros2/models.py",
+      "sha256": "c5ba6b8b8b91f8a637fcaa42e16450fcb3bdab74482fd2eab41a9d08fc8a93e4",
+      "size": 1023
+    },
+    {
+      "path": "services/sim_orchestrator/adapters/ros2/sim_orchestrator_ros2/node.py",
+      "sha256": "b8ce17f3fb70a26726c1a59e7cd21420728eda2475c1a55327e29c35d82ede10",
+      "size": 1993
+    },
+    {
+      "path": "services/sim_orchestrator/adapters/ros2/sim_orchestrator_ros2/writer.py",
+      "sha256": "c74fad4cdc01716781a3029582514c5bc83848fac874bd97d9e0a30ecc5537c4",
+      "size": 1168
+    },
+    {
+      "path": "services/sim_orchestrator/main.py",
+      "sha256": "ea7964420fc3673f060e8df195f7755e74ae30dab7c3195014a09cd8f38bf109",
+      "size": 1160
+    },
+    {
+      "path": "services/sim_orchestrator/orchestrator_boot.py",
+      "sha256": "55183c3d9e71d8274cec90e4a34e3453c85e8f1d33303e70d4c905793053ace2",
+      "size": 2845
+    },
+    {
+      "path": "services/sim_orchestrator/requirements.ros2.txt",
+      "sha256": "566b59da2b5c1fe689f9d18dcbdb259ff2418922fa91de98699e570bad5925f2",
+      "size": 6
+    },
+    {
+      "path": "services/sim_orchestrator/requirements.txt",
+      "sha256": "b8c91851781b2affa3b0b42cbe0f7eabdcbc92676d992081a0cdb2828d1b9561",
+      "size": 157
+    },
+    {
+      "path": "services/telem_ingest/.dockerignore",
+      "sha256": "cecab0097971abe1c4056172b0989098f425f9d8c8c29cf53670484f3eb87cec",
+      "size": 83
+    },
+    {
+      "path": "services/telem_ingest/Dockerfile",
+      "sha256": "602efc8b3d0d3094da35b68a3be5b840d98515ff3cea4d083bfaf43549947c6c",
+      "size": 1073
+    },
+    {
+      "path": "services/telem_ingest/hmac_middleware.py",
+      "sha256": "b2ecb72df0900ac285936548504caab0be852bd388ee86472e173e967acfd59f",
+      "size": 532
+    },
+    {
+      "path": "services/telem_ingest/main.py",
+      "sha256": "97c23e66f6cbbcfb451ac701af09593e96cf5e07592874e5e337956cc54085cd",
+      "size": 3105
+    },
+    {
+      "path": "services/telem_ingest/policy.py",
+      "sha256": "b412502b4e0a6a3cd81dceed20d9ad717c5590d7b79ec9ff0b8a3bc63afb1ba8",
+      "size": 1854
+    },
+    {
+      "path": "services/telem_ingest/requirements.txt",
+      "sha256": "2e1692610e577d73dea77e8a7448d9b0a271a7e8813b69013e18c0ed68b57d72",
+      "size": 212
+    },
+    {
+      "path": "services/timeseriesd/.dockerignore",
+      "sha256": "cecab0097971abe1c4056172b0989098f425f9d8c8c29cf53670484f3eb87cec",
+      "size": 83
+    },
+    {
+      "path": "services/timeseriesd/Dockerfile",
+      "sha256": "0694f84173d90884d52769fb8efaca9d4f13eb8497c846b8b16acafac61b8ed3",
+      "size": 1191
+    },
+    {
+      "path": "services/timeseriesd/adapters/derived/main.py",
+      "sha256": "ff9546c54450590b8284931728aa43dee36c67e75cfa7ba6b6a8343a6444653d",
+      "size": 3744
+    },
+    {
+      "path": "services/timeseriesd/adapters/derived/policy.py",
+      "sha256": "0b12ffa6a87b322d9a4d0a84dcb25cb6fcebd15253f8ec975cdcae3cf6d50907",
+      "size": 1887
+    },
+    {
+      "path": "services/timeseriesd/db.py",
+      "sha256": "335e20eaa49396eedf741047ca9ce8a714fd424caf4ab1a3f2ad2dc8657ef599",
+      "size": 3193
+    },
+    {
+      "path": "services/timeseriesd/derived_metrics.py",
+      "sha256": "8fd7825a5249717aebb370836048f5f7badcfad8cb38266ec26c67030e320c96",
+      "size": 1192
+    },
+    {
+      "path": "services/timeseriesd/main.py",
+      "sha256": "6b03578bc0225543af40114b5845ccc4ca56b90ddf7fc29c6ff47a844b136905",
+      "size": 3019
+    },
+    {
+      "path": "services/timeseriesd/policy.py",
+      "sha256": "a8d306f2950d7d37c86d2d3b213f60ed664cfa3570a8716c341623def0f9a2c0",
+      "size": 1700
+    },
+    {
+      "path": "services/timeseriesd/requirements.txt",
+      "sha256": "622eebade00185562eb2eaa9c3e8f4273e8f1b78bb7a21b8e790caeaf008ef02",
+      "size": 111
+    },
+    {
+      "path": "services/timeseriesd/timeseriesd_boot.py",
+      "sha256": "b0e2c7cbb37bedb7f57cb400279551eb2a12eb9b761f32e85f1a8cc162e0c442",
+      "size": 2904
+    },
+    {
+      "path": "tests/README.md",
+      "sha256": "a28f0157a412eddaf4020c985ddac4a63a56a7eecaa227f8f008b9c63d311ed4",
+      "size": 539
+    },
+    {
+      "path": "tests/contract/test_routes_unique.py",
+      "sha256": "431eb484cd28914df18ebf6a21b927bafb8f1aadd82ade91db9bc16cca2e92c2",
+      "size": 916
+    },
+    {
+      "path": "tests/integration/ml/test_infer_endpoint.py",
+      "sha256": "8a1a287f79f56f543e285b4de4ceaa1a0f60190d679e5c0f2218d6dab62cbcc2",
+      "size": 855
+    },
+    {
+      "path": "tests/integration/ml/test_infer_explain_interval.py",
+      "sha256": "31bad1562ded089e6a9be15258c19cf21acabe486facbb4e6945696970fcffb1",
+      "size": 902
+    },
+    {
+      "path": "tests/integration/ml/test_infer_validated.py",
+      "sha256": "8e64cd59f724a594cf441612bd137bbae106ac62b4f4a99bc2e9babd9f2b0117",
+      "size": 433
+    },
+    {
+      "path": "tests/integration/test_ais_http.py",
+      "sha256": "eec594e11b686ae9f42092b4ae72c2cc01b92e596b298db7ce30a2f3dc60b1d3",
+      "size": 191
+    },
+    {
+      "path": "tests/integration/test_alerts_http.py",
+      "sha256": "7ab8048c8251a7bcfb35da4fd9501d7e92af75ae7935dc1cd19e66335d632651",
+      "size": 197
+    },
+    {
+      "path": "tests/integration/test_api_gateway_abac_negative.py",
+      "sha256": "21092ea30720eac68fc3790477f43ce56e4dae02ca61f8d958b08a70015257e6",
+      "size": 253
+    },
+    {
+      "path": "tests/integration/test_api_gateway_alerts_hook_policy.py",
+      "sha256": "51f9980ca0a0b7b93fc4e8a60e541aaf82fba5ce6207c3de0017517766726aaa",
+      "size": 1649
+    },
+    {
+      "path": "tests/integration/test_api_gateway_dashboard_alerts.py",
+      "sha256": "81cd2513c1ee892484eff74d0354ceca796a5243c24586a4fb7a3970cbc69f79",
+      "size": 849
+    },
+    {
+      "path": "tests/integration/test_api_gateway_energy.py",
+      "sha256": "b810bb1818085336448ef8a6d50e427ebc989523877c592fcfcbc434bacca39a",
+      "size": 465
+    },
+    {
+      "path": "tests/integration/test_api_gateway_energy_routes.py",
+      "sha256": "8f930811ca59514c78ccb8fd4ff6c76fc144d64806ca47a423da4b3bd4a145df",
+      "size": 310
+    },
+    {
+      "path": "tests/integration/test_api_gateway_energy_status.py",
+      "sha256": "f163cf25da26fdb53142bb0e70ea0814fbaff4cd29c04b5b2de351bf75291a11",
+      "size": 420
+    },
+    {
+      "path": "tests/integration/test_api_gateway_energy_ws.py",
+      "sha256": "fa503c9cec21eb971d26832a58c1d32d4fccca1094322999d05148229c06c8b8",
+      "size": 318
+    },
+    {
+      "path": "tests/integration/test_api_gateway_nats_optional.py",
+      "sha256": "0e88cee9445c620efb0e77345d71f14acfb24a51568546b5f7c875a03a198a02",
+      "size": 210
+    },
+    {
+      "path": "tests/integration/test_api_gateway_preflight.py",
+      "sha256": "9dfd722b61fe92feee7e4b2c91ddb3e24d517b7e18e66f3164c16540ecd31235",
+      "size": 681
+    },
+    {
+      "path": "tests/integration/test_api_gateway_routes_policy.py",
+      "sha256": "84ce7d835b4939d30d4f5428ef90077f2fd1a990b45b1997245a04423d96689f",
+      "size": 830
+    },
+    {
+      "path": "tests/integration/test_api_gateway_routes_policy_presets.py",
+      "sha256": "4d88f4d86b2868bef1bc9dfaa6b0e4a31d078b8f2c7c1661d94290e8e89b6ab4",
+      "size": 1757
+    },
+    {
+      "path": "tests/integration/test_api_gateway_routes_unified.py",
+      "sha256": "0bd8786eb77712e8ab9bac7627c2f032adde8e72d90f6a566baf116531c199fb",
+      "size": 672
+    },
+    {
+      "path": "tests/integration/test_api_gateway_routes_unified_weights.py",
+      "sha256": "b422acafa0e5621c9b3bf05d6093dfe24bfc0464952276c8dc512d9d98eccb16",
+      "size": 901
+    },
+    {
+      "path": "tests/integration/test_api_gateway_svc_proxy.py",
+      "sha256": "79480d8ea47e1abc2f747b135a33e37a3b846c3d1d13e6cbf709b47a4986761f",
+      "size": 1105
+    },
+    {
+      "path": "tests/integration/test_controller_http.py",
+      "sha256": "296f6e8ab58f4bb1600a9eade6c1b0354640cabf9ee2d8a8a32eb9253c1e610c",
+      "size": 201
+    },
+    {
+      "path": "tests/integration/test_controller_preflight_http.py",
+      "sha256": "453c216b4d41b796a4983e5f59fc1d69ffdc62090023f0b3f327343bfdc1f33f",
+      "size": 668
+    },
+    {
+      "path": "tests/integration/test_derived_metrics_exporter_http.py",
+      "sha256": "c1ff3033c627a46c819e83d8599c4060a7ae2fc0958a25b1a7d7aedad6f95104",
+      "size": 233
+    },
+    {
+      "path": "tests/integration/test_dtn_http.py",
+      "sha256": "be655e2a760a91885e90aa4959ff2153052b8c4d2289a3442ce797c35cad7f1f",
+      "size": 191
+    },
+    {
+      "path": "tests/integration/test_forecast_http.py",
+      "sha256": "23c9664b1b56ef5673e2614a88e47b60f2d51a445a8e8838d98782818994b48f",
+      "size": 201
+    },
+    {
+      "path": "tests/integration/test_geofence_edit_http.py",
+      "sha256": "36d2b0c2a4e9c11db2ddaa94dc3f8766b3ab3e58fa6a0c2660aaf142463b72fc",
+      "size": 211
+    },
+    {
+      "path": "tests/integration/test_geofence_http.py",
+      "sha256": "f015a7f9254c9fda00bfe119eaff7d6330cf88c03bf31b5117c2da8db0fd8460",
+      "size": 201
+    },
+    {
+      "path": "tests/integration/test_hil_http.py",
+      "sha256": "2d1ce042eb00af528e6d3b4d3b4253d6d72e3ee3b237bc479d29c4ea97d8b378",
+      "size": 191
+    },
+    {
+      "path": "tests/integration/test_metrics_endpoints.py",
+      "sha256": "2daa6ae779f57bf1847c58aceab1b6defcd1fff1ce6932257add68e3391cb7af",
+      "size": 986
+    },
+    {
+      "path": "tests/integration/test_ml_inference_http.py",
+      "sha256": "a367eba3fefb0eed6db7712d4514c1d5be03df24caf2581c521a56b18e6637ec",
+      "size": 209
+    },
+    {
+      "path": "tests/integration/test_observability_http.py",
+      "sha256": "8673702cabbeb521c850c0c4cd8789a79e1505d365ce73aa7738573416b461f7",
+      "size": 211
+    },
+    {
+      "path": "tests/integration/test_payloadd_http.py",
+      "sha256": "d8514cc924a63985de49c9d18b064f21d7d696e248641c873b2cb6004d3213f1",
+      "size": 197
+    },
+    {
+      "path": "tests/integration/test_replay_http.py",
+      "sha256": "7340ee0696c18a3535a02a50bcb9833f4378d21ab353c79406ff1aa24bdf22c2",
+      "size": 197
+    },
+    {
+      "path": "tests/integration/test_route_planner_multi_http.py",
+      "sha256": "384f9aa4fbd4ce1fc0fc63c37a02789d03ad59a16ebca53ca600c81c824f5b59",
+      "size": 223
+    },
+    {
+      "path": "tests/integration/test_route_planner_qgis_http.py",
+      "sha256": "738d72e8b6b58d543d79c1b05e7f3da6c17432c6f88d85a2f96829f019ebb65e",
+      "size": 695
+    },
+    {
+      "path": "tests/integration/test_sensorsd_http.py",
+      "sha256": "36f48ed2d7ca7a52e5776eda02a96adfa39080ef78ce7aa1f6403ff2814bf761",
+      "size": 197
+    },
+    {
+      "path": "tests/integration/test_sim_orchestrator_bridge_http.py",
+      "sha256": "99fdb4227b261574b6bc80e870fd6a7405e78e56afce2c9e4bb86c76d64559bc",
+      "size": 231
+    },
+    {
+      "path": "tests/integration/test_sim_orchestrator_ros2_http.py",
+      "sha256": "75b161715749aa15377c8356b68367202b896882d6a88a1632f0ae2ffb616cc6",
+      "size": 227
+    },
+    {
+      "path": "tests/integration/test_timeseriesd_http.py",
+      "sha256": "57a3c22f10f3edd077fc74e9282a288a632cfe09a2cb61914aba3ea6384cf4b2",
+      "size": 207
+    },
+    {
+      "path": "tests/integration/test_vision_markersd_http.py",
+      "sha256": "e65768c0a0a19e6da0f335adb0f3b9b306a8842e22f5821ea286b2eb2bcdf2d4",
+      "size": 211
+    },
+    {
+      "path": "tests/load/locustfile.py",
+      "sha256": "49634c25ea654a24e88f85703a76b1a8f5e9ba17df69ea6b788299ffd87cd795",
+      "size": 259
+    },
+    {
+      "path": "tests/requirements.txt",
+      "sha256": "e7923c9db6c7353e56d1b9660e1bd126557643d126330b4ac97bd416d7ca9f52",
+      "size": 101
+    },
+    {
+      "path": "tests/unit/libs_adoption/test_libs_adoption_imports.py",
+      "sha256": "752faf5196ad0946de95aea61f6046cfe3c3978a8b00e3d1cc65d6d6778fc6fb",
+      "size": 314
+    },
+    {
+      "path": "tests/unit/ml/test_drift.py",
+      "sha256": "145b145134b9c3afd37400e5bf02f8c669641ea68b53b8cc3e8183dc71345f9c",
+      "size": 222
+    },
+    {
+      "path": "tests/unit/ml/test_experiments_train.py",
+      "sha256": "4e4d8f71cd19c3fc58fb401d4a01cb7a28f19c55bc6a8389954fc77fe98bdef4",
+      "size": 433
+    },
+    {
+      "path": "tests/unit/ml/test_feature_store_versioning.py",
+      "sha256": "72e9a044cdc87775341195f04821b83af628c8194830f27cd0be1860afd9acff",
+      "size": 713
+    },
+    {
+      "path": "tests/unit/ml/test_registry.py",
+      "sha256": "7b7ac36d7c4bd3839a97b33fbc4f8dafd4df5db4076da2ec02c6443e1c10169e",
+      "size": 757
+    },
+    {
+      "path": "tests/unit/ml/test_registry_canary.py",
+      "sha256": "ca11fd6d78e92135196b4876d3b3d900e9e2a0205948c17bffbd565a13c6fbe2",
+      "size": 929
+    },
+    {
+      "path": "tests/unit/test_alerts_logic_decide.py",
+      "sha256": "b89b74d6873d4175a5be98c07c64d0b7c210a842eb1d60917879788c0344596c",
+      "size": 379
+    },
+    {
+      "path": "tests/unit/test_alerts_metrics_exist.py",
+      "sha256": "753c50e91bcd9b857f849013a920462c9143e5632eb426637efd501d79cc2eb8",
+      "size": 270
+    },
+    {
+      "path": "tests/unit/test_energy_forecast_bridge.py",
+      "sha256": "fee2333545217cd60cddbec3ab15501bced7fc44332287b68a755c705dd8dac2",
+      "size": 265
+    },
+    {
+      "path": "tests/unit/test_energy_forecast_grib_csv.py",
+      "sha256": "d366b7b98777a428c68e8969e0cbfcdf664d1fea329fac0e4bdd9934cad766c9",
+      "size": 210
+    },
+    {
+      "path": "tests/unit/test_safety_rules.py",
+      "sha256": "663db22f85c190a56abd021b3a9081f5e2729ef0a892e06df36e8912ae42508f",
+      "size": 615
+    },
+    {
+      "path": "tools/alerts/render_alertmanager.py",
+      "sha256": "cffb3fc549ed1177ea1db392d5276b401fee6a8209e7f659e44943fc368248a3",
+      "size": 948
+    },
+    {
+      "path": "tools/alerts/render_rules.py",
+      "sha256": "31624ba592ff42e478ca6092a092067c36edd2c8002a0dc20f29803766097c66",
+      "size": 1312
+    },
+    {
+      "path": "tools/alerts/silence_cli.py",
+      "sha256": "21ef74ed61eac0e4fa124510e68390c45b155220b9b8bcc56046bd9843308a88",
+      "size": 845
+    },
+    {
+      "path": "tools/ci/check_compose_env.py",
+      "sha256": "8f7ba2fc051530fe8dac3502455ce614e238d39590501529dfd2f17f3fed22ec",
+      "size": 6428
+    },
+    {
+      "path": "tools/ci/update_badges.py",
+      "sha256": "4ea3b86919a4c4304b99ce259aee8f6a62f2880e6137ad13ea6e138be270115e",
+      "size": 1824
+    },
+    {
+      "path": "tools/ci_no_pass.py",
+      "sha256": "7fd2773bee4b34398e83ab59230bd32661cb50bb2e31d1eed7032774d815370d",
+      "size": 581
+    },
+    {
+      "path": "tools/cli/build-all.sh",
+      "sha256": "90d66503502ce9c13eaafcee18f9c938e9794349e5eb8bc8bb6f2eb44c5ddfb4",
+      "size": 381
+    },
+    {
+      "path": "tools/cli/depcheck.sh",
+      "sha256": "8d23c5ed1a905f56d22c94160dd569e5d8955fb890890ff93d1f3893522444cd",
+      "size": 553
+    },
+    {
+      "path": "tools/cli/down.sh",
+      "sha256": "6a942c1c212f02e3699642e22aacc1977a3c2f8ca65e2dfadccef4b26f4d4ea3",
+      "size": 442
+    },
+    {
+      "path": "tools/cli/health.sh",
+      "sha256": "51039fb7a62ec97ef827a812136e7fa1c28fd0248130414affdf7751cd7690ba",
+      "size": 709
+    },
+    {
+      "path": "tools/cli/logs.sh",
+      "sha256": "ad417a948e41287fb6a4728489cb0af3ccb2e386ccfbd4d6ab36b67b35cca545",
+      "size": 590
+    },
+    {
+      "path": "tools/cli/nereus.py",
+      "sha256": "d0e04fbff9d8b3dba169e003b3024a13d20870a26b9a100b52fc2eb962bc2d99",
+      "size": 430
+    },
+    {
+      "path": "tools/cli/ps.sh",
+      "sha256": "990d4594845002953abd75e0bb84241ae01feabc3e60711717daf6bd5b66282a",
+      "size": 314
+    },
+    {
+      "path": "tools/cli/rebuild.sh",
+      "sha256": "79cef3b414e78bc9b725e2012b1039c81166801c7a4f2ccad844841b142a3f13",
+      "size": 584
+    },
+    {
+      "path": "tools/cli/restart.sh",
+      "sha256": "b559a3cdea4e8a48ce83055a71896c62113d8228a82ecb72bb4a1ea12141b47d",
+      "size": 462
+    },
+    {
+      "path": "tools/cli/simctl_bridge.sh",
+      "sha256": "d9deff7183ea2b3d0048cd3889a08f0b183b0d8c22c4b5db2e72cb8c2e1bc6c1",
+      "size": 400
+    },
+    {
+      "path": "tools/cli/simctl_ros2.sh",
+      "sha256": "cb857570867390785f25fecfb5d6bb2b6347ab91dd09b78c11ed6bd96ec941e4",
+      "size": 427
+    },
+    {
+      "path": "tools/cli/smoke.py",
+      "sha256": "821c532f7ab72ba754aff84d1d81f1e48ee65e0a1447cd2f1c41aeb25100b394",
+      "size": 1463
+    },
+    {
+      "path": "tools/cli/smoke.sh",
+      "sha256": "9a5dd1f2e32b307f8660403471bd4a3a8e988db87c06b958866430fe4afcaded",
+      "size": 153
+    },
+    {
+      "path": "tools/cli/up-dev.sh",
+      "sha256": "1cd15b1985d63229c9bce09154dcc29ab56a7b689112e7d84447154f2ee9dcd0",
+      "size": 243
+    },
+    {
+      "path": "tools/cli/up-prod.sh",
+      "sha256": "91e0424e2faf5023f303e2c2ecccab4d0f189138a697ca14ba821020a83b90b9",
+      "size": 305
+    },
+    {
+      "path": "tools/cli/ws-test.sh",
+      "sha256": "f5a42a236c3d0645e735659f35a731020f972c734de609faf54d23f9eb38c526",
+      "size": 993
+    },
+    {
+      "path": "tools/dev/Dockerfile",
+      "sha256": "3197f6580e61809140568d5314954f6caa76ca954ed3e9aeeddc918fa9f1096a",
+      "size": 214
+    },
+    {
+      "path": "tools/dev/lint_watch.py",
+      "sha256": "0e1d3fa6e53ead29017c8c5582dc871038cac96dfa73f2d46f1453226560ef4f",
+      "size": 943
+    },
+    {
+      "path": "tools/dev/requirements-dev.txt",
+      "sha256": "127225b2dfb021a74bde13f8815954633c9662e5046d39134950c430c9ca4559",
+      "size": 37
+    },
+    {
+      "path": "tools/exporters/geojson.py",
+      "sha256": "b319f758f74df69c83a06ed02ac4db5fe9806e1264a2884c2d69a989171f985f",
+      "size": 281
+    },
+    {
+      "path": "tools/exporters/route_export.py",
+      "sha256": "920804603e3795546c9056ed81b67d8f2a6a1f51b740f5605111e867f591ff1f",
+      "size": 656
+    },
+    {
+      "path": "tools/generate_playbooks.py",
+      "sha256": "8580fe2e45e83090582df2b048c436bbfae132cce8297c006080fcdb5021a2e1",
+      "size": 1697
+    },
+    {
+      "path": "tools/jobs/retention.py",
+      "sha256": "6e1941096a4023a71975e7ebd7fe6b63bd7328264694a6253eeb4ef41abd3826",
+      "size": 1038
+    },
+    {
+      "path": "tools/keys/rotate_keys.py",
+      "sha256": "aa5564f3f292bd75e2c37a71249ecb3507d388fe07ea16f8dc09b77c952c0d83",
+      "size": 673
+    },
+    {
+      "path": "tools/nereus.py",
+      "sha256": "4c5e4d30c9f3ee53f13bec867be0c62d441e7a7e3fa331bbbabd46bdd507d3a1",
+      "size": 1494
+    },
+    {
+      "path": "tools/release/audit_deps.py",
+      "sha256": "87c78e55c9e01e2e5a469ab29564e4bd664f4f29107fbed7cdb8ac133142e473",
+      "size": 1559
+    },
+    {
+      "path": "tools/release/package_release.py",
+      "sha256": "82911ae4a8bbd2b4b95e028adb026f4189009e33a84aedaf9c6b36c7247df0b0",
+      "size": 1104
+    },
+    {
+      "path": "tools/release/profiles_check.py",
+      "sha256": "6742dfb24fea7699d4340915ea86f1941ac3077a79ce3876f7c7a89cf7058fb4",
+      "size": 1439
+    },
+    {
+      "path": "tools/release/record_release.py",
+      "sha256": "6dd23b7d98204b5dea30e7df38a329983a253f399d98fd8fb870496cfcf7682c",
+      "size": 5403
+    },
+    {
+      "path": "tools/release/release_diff.py",
+      "sha256": "166dddea74c46f6d04066877fda40b09a82e62fae6a34e166b0521b6b22d672f",
+      "size": 3124
+    },
+    {
+      "path": "tools/signing/cosign_sign.sh",
+      "sha256": "49b1b3fe6ead71025c3bab463ab40ec3518e26d426fa88e4418eade4d532b8d4",
+      "size": 153
+    },
+    {
+      "path": "tools/smoke/.env.sample",
+      "sha256": "a76f6806aee82e3226bb247392e46132463b4ea92a128d6d11c1613fabbb9833",
+      "size": 302
+    },
+    {
+      "path": "tools/smoke/Makefile",
+      "sha256": "ac8d511300616f8635e3f5d30ac61ed279cf35d2e734503d301620b63f70fae4",
+      "size": 126
+    },
+    {
+      "path": "tools/smoke/README.md",
+      "sha256": "d1d22a1daf5e3160953108d02fdaaf55734d087b7e7e15abaf60b500527625f9",
+      "size": 1732
+    },
+    {
+      "path": "tools/smoke/job_csv.json",
+      "sha256": "68fd52b9b490d883beba2e784e22c60ef0d702cf5284dc7ff6f6a7bd611f7a4e",
+      "size": 651
+    },
+    {
+      "path": "tools/smoke/job_qgis.json",
+      "sha256": "6cd8a68c277f4fcf6d173857625759a9f36193813598321b49e89ef13b21677d",
+      "size": 823
+    },
+    {
+      "path": "tools/smoke/smoke.sh",
+      "sha256": "d1658e1f19c554b83ffddbaf7cf72ac632efc0b4374e3a186b9704acae472557",
+      "size": 636
+    },
+    {
+      "path": "tools/smoke/smoke_csv.sh",
+      "sha256": "1ebfe1145c0a8abd82f5ef66bb5b106b14fb03c43e516bec14b00ec79e98234d",
+      "size": 2080
+    },
+    {
+      "path": "tools/smoke/smoke_qgis.sh",
+      "sha256": "e364458c1268f77f4ed608ee3f05ca933f0071cd0dc1ca4db08a2c5e06a76ee6",
+      "size": 1756
+    },
+    {
+      "path": "tools/smoke/verify_artifacts.py",
+      "sha256": "273b7fa5c18407c7b8aa4f4787b14febc37ce4302a9bd631a3e0c69aef70f8c7",
+      "size": 1145
+    },
+    {
+      "path": "tools/timeseries_migrate.py",
+      "sha256": "5cdce7192a7a247c8563fbe42b0cd06b9743f593002ec21ebdf2d79df6e13202",
+      "size": 1191
+    },
+    {
+      "path": "tools/tls/generate_self_signed.py",
+      "sha256": "587b1cbfa0bb488685183e53a5740c9a57a72df20e841f9b5992d53f04f7f03a",
+      "size": 1333
+    },
+    {
+      "path": "tools/validators/__init__.py",
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "size": 1
+    },
+    {
+      "path": "tools/validators/assets_check.py",
+      "sha256": "46c21d92850d2e3e7fa9a2194fbcd0fe3148a75827015739d136219c8d7d1e4f",
+      "size": 860
+    },
+    {
+      "path": "tools/validators/assets_checkd.py",
+      "sha256": "eef19e3a4df8b49bca7c802593698f031b0009983b678f9fa8866536420df249",
+      "size": 409
+    },
+    {
+      "path": "tools/validators/check_duplicates.py",
+      "sha256": "0823bc43d2d4686d28f4b07bbc6576f8ea16618bda5d266fe2fdf7f00eac140a",
+      "size": 935
+    },
+    {
+      "path": "tools/validators/config_lint.py",
+      "sha256": "fd3c28f1e4887bab5a80cc6ac9d126086b1b558a7993594b0ad828ba37859e55",
+      "size": 428
+    },
+    {
+      "path": "tools/validators/cron_smoke.py",
+      "sha256": "ac785462297402157b364b2ab58a6bbb061ce3211cbeaab6d03b48a7858f9e2a",
+      "size": 4832
+    },
+    {
+      "path": "tools/validators/depcheck.py",
+      "sha256": "02daa821bb6fbafdc92d46ff263cbb7d99b68587986e9ea09cbbf0c038cee664",
+      "size": 9209
+    },
+    {
+      "path": "tools/validators/depcheck_report.json",
+      "sha256": "ddfe37d26f13fa960d29f180430670bece568cc3330178127ecde6385173b735",
+      "size": 9787
+    },
+    {
+      "path": "tools/validators/mission_validator.py",
+      "sha256": "85ac223da6e7c2b9d93ff7ac2c71a90627e3062d8cb3a2d2843f6dc33ec455eb",
+      "size": 365
+    },
+    {
+      "path": "tools/validators/model_hash.py",
+      "sha256": "a3d5203cd835dc0c1bfb410ff5f09ef69a1885715bd0156981545eb9b2986a5a",
+      "size": 792
+    },
+    {
+      "path": "tools/validators/openapi_contract.py",
+      "sha256": "93ee99ccdabb63e61deba729423eb543527d2f714bdd8f5ec51e4654b852e431",
+      "size": 1000
+    },
+    {
+      "path": "tools/validators/openapi_dump.py",
+      "sha256": "4f5241f6317e2773b5d9e39ddf4e692ca266dd9394f12b94df277c03fd6b4384",
+      "size": 1577
+    },
+    {
+      "path": "tools/validators/orphan_scan.py",
+      "sha256": "c9cd8fe691f526b7379cd32df6a86bfc9880b279b9d8c746159656f565bb1bde",
+      "size": 2246
+    },
+    {
+      "path": "tools/validators/rbac_policy_validator.py",
+      "sha256": "6427707275a0a57dee6071afa9f5044d0e19274dbc5e27c2cff6851d35846d1e",
+      "size": 803
+    },
+    {
+      "path": "tools/validators/rollup_daemon.py",
+      "sha256": "3a5e469cdcab489b36bf7d0263401f239546e5bd9793169a3590b5a49bfdabd1",
+      "size": 1954
+    },
+    {
+      "path": "tools/validators/run_all.sh",
+      "sha256": "e0fa444bb3579de71b72e99bd80969cab6474b08ba0d0497d2505615199ed0a3",
+      "size": 199
+    },
+    {
+      "path": "tools/validators/smoke_rollup.py",
+      "sha256": "2ae7e6c81410e7842547f56c616bee09b3730a6602cf415eafa18de55134a6de",
+      "size": 4155
+    },
+    {
+      "path": "tools/validators/stl_check.py",
+      "sha256": "5b698dabf91de67cef73786f194cf06cf404db3bf97d2208058f62836a50c3f9",
+      "size": 443
+    },
+    {
+      "path": "tools/validators/syslib_audit.json",
+      "sha256": "e13c0ec899e7276282b6fec6b6f9b3ba8ccd4f290c1381e4017241f982757100",
+      "size": 322
+    },
+    {
+      "path": "web/frontend/.env.development",
+      "sha256": "ec527f593e460a301dc49ea5cdc231e5d941a0ea1f13739a004b51fe17b1d43e",
+      "size": 185
+    },
+    {
+      "path": "web/frontend/.eslintrc.cjs",
+      "sha256": "7e26c5f5304fd5f08568eee217fab4166972435151a8a115b63f96d6c4740498",
+      "size": 647
+    },
+    {
+      "path": "web/frontend/Caddyfile",
+      "sha256": "e0e3a5557c6b3247b7611152efb5ae2947aa22545a354d87160d947f7c20e965",
+      "size": 669
+    },
+    {
+      "path": "web/frontend/Dockerfile",
+      "sha256": "e2b1f9b2de8b114a6cb601cdbbbf229c39e91dead5e52dfce04d8e944672eebb",
+      "size": 324
+    },
+    {
+      "path": "web/frontend/Dockerfile.dev",
+      "sha256": "df2663a95e58ab2088236465de423c9cf28b583985d3278ac70f247ccf467e97",
+      "size": 164
+    },
+    {
+      "path": "web/frontend/index.html",
+      "sha256": "65157a3d9238b367743e0b66ffcb968b183612e58a0431f146eacff8db897f77",
+      "size": 306
+    },
+    {
+      "path": "web/frontend/lighthouserc.json",
+      "sha256": "a8355335b6178681a44d722b505ba92380c19bdf963eebb2b3a8f1e08fb16efb",
+      "size": 331
+    },
+    {
+      "path": "web/frontend/manifest.json",
+      "sha256": "d91f8ae70a4c86adbef73317779a89ceb013241ac673a9025f63cb685a7bb693",
+      "size": 177
+    },
+    {
+      "path": "web/frontend/package.json",
+      "sha256": "adc5c935b06a17f2f1728354fa518861002544a6412ad643b7732e2ad5f79bab",
+      "size": 1450
+    },
+    {
+      "path": "web/frontend/playwright.config.ts",
+      "sha256": "65aa3e9a7b7b17ffd70594cc40f00f1f31e18f8fe94ce73942e9787259b2b381",
+      "size": 466
+    },
+    {
+      "path": "web/frontend/public/dummy.pmtiles",
+      "sha256": "01c0cb26ba0848033288b52b592c5bd3f616a4f0ae841f6198bbd28e6fb12ebb",
+      "size": 21
+    },
+    {
+      "path": "web/frontend/public/manifest.webmanifest",
+      "sha256": "ccff828154aaf848562212b47b33557fb383eaa45219c58111995ec748a1279f",
+      "size": 160
+    },
+    {
+      "path": "web/frontend/public/pwa-192.png",
+      "sha256": "4b415e4044f3fcc1172465c932c081d2bd439a6889f0a5026f47733786e9ccdb",
+      "size": 623
+    },
+    {
+      "path": "web/frontend/public/pwa-512-maskable.png",
+      "sha256": "27c5b2eaafb6b06d9f3f9718aa04ea2592e7f9947739024f33e61ae000cc8ceb",
+      "size": 2233
+    },
+    {
+      "path": "web/frontend/public/pwa-512.png",
+      "sha256": "27c5b2eaafb6b06d9f3f9718aa04ea2592e7f9947739024f33e61ae000cc8ceb",
+      "size": 2233
+    },
+    {
+      "path": "web/frontend/public/sw.js",
+      "sha256": "71c257de476bf6db07fbf1250156c82a37046f3c72ca4c12f4922bb4337bac77",
+      "size": 2399
+    },
+    {
+      "path": "web/frontend/src/features/policy/SpeedPolicyPanel.tsx",
+      "sha256": "3c83d9414cb514504b63258ba2dcdb54bbb6192a9434b3ee3aae84d68c0f271d",
+      "size": 514
+    },
+    {
+      "path": "web/frontend/src/lib/api.ts",
+      "sha256": "868411ea864efeb5ae72d010fd5b6779914de04dfcdd86627e4cabbd9e919d31",
+      "size": 1735
+    },
+    {
+      "path": "web/frontend/src/lib/fetch.ts",
+      "sha256": "abde384592e351be7a44e9a766ffd283c9d2690dd8440f598614981b251452c5",
+      "size": 266
+    },
+    {
+      "path": "web/frontend/src/lib/offlineQueue.ts",
+      "sha256": "f1c47428843991b9d109f8b2c9aad317de10fcaf7939bef7b02470db97f94c60",
+      "size": 811
+    },
+    {
+      "path": "web/frontend/src/lib/vitals.ts",
+      "sha256": "142bcc1380a7e45372c6122990b9326f3a8a7611bf89bc77138d16258ba5b6fb",
+      "size": 208
+    },
+    {
+      "path": "web/frontend/src/lib/ws.ts",
+      "sha256": "a99a3a14f85c12e5aaf800c537ba80d1bc02f9bb6b5e746c9bcdee7c815e496b",
+      "size": 1096
+    },
+    {
+      "path": "web/frontend/src/main.tsx",
+      "sha256": "502be58ae4c4f280fdb0f1bca4fa25b3de50bfb2a61f16c9b7dbaad64477afe8",
+      "size": 305
+    },
+    {
+      "path": "web/frontend/src/sw.ts",
+      "sha256": "e10a166d800e45ac0571881196797fae322623ea7fc4b9d6ae783a215204691e",
+      "size": 2364
+    },
+    {
+      "path": "web/frontend/src/ui/App.tsx",
+      "sha256": "f428a61b09e0b86652a29ad731f89cac6af49f2764e8713d5b2469158abe3d00",
+      "size": 1731
+    },
+    {
+      "path": "web/frontend/src/ui/AssetsPanel.tsx",
+      "sha256": "275109e6c715aadf70f7cc65271342182332b0dfeff8a06655a70a885521c319",
+      "size": 634
+    },
+    {
+      "path": "web/frontend/src/ui/Auth.tsx",
+      "sha256": "95a82c9cd0fce7f3c7b163ad611e1a7b35cb32bcaca9486451311e9dcebeb505",
+      "size": 529
+    },
+    {
+      "path": "web/frontend/src/ui/CacheManager.tsx",
+      "sha256": "2c208b6bb5b0743d0dcf5e326297cbc80e57770e91803a5dbc1992b13bc8d47f",
+      "size": 1330
+    },
+    {
+      "path": "web/frontend/src/ui/CommsPanel.tsx",
+      "sha256": "21a1614e20d971c20970b0fbe597598896dbdb61760462682f9906cf50a736b2",
+      "size": 1763
+    },
+    {
+      "path": "web/frontend/src/ui/CommsProfiles.tsx",
+      "sha256": "ea26833884fec579c48dd404427011d383c2e9f424c66f803c3fdb1927d7bcbc",
+      "size": 862
+    },
+    {
+      "path": "web/frontend/src/ui/Controls.tsx",
+      "sha256": "20d320f926efced23b2a06b6bb30fa3299b1a926a616a3ee7bb1a3997ed6920e",
+      "size": 1560
+    },
+    {
+      "path": "web/frontend/src/ui/CoverageHeatmap.tsx",
+      "sha256": "7d0069b363c2eba48cc2c7a86e4229517f25a191c68370d26b14ddbc03ca17a5",
+      "size": 1084
+    },
+    {
+      "path": "web/frontend/src/ui/Dashboard.tsx",
+      "sha256": "72cd2eeb4b3e7b37d1a5c85de7ce5f2b38bdfa0e49a2cfd81637bcbfdb3198a0",
+      "size": 676
+    },
+    {
+      "path": "web/frontend/src/ui/EnergyAdvanced.tsx",
+      "sha256": "87e9be25fa639e393dd2c23441c8bd65e0eb38bc10f5800f46a550085bb1860f",
+      "size": 1244
+    },
+    {
+      "path": "web/frontend/src/ui/EnergyPanel.tsx",
+      "sha256": "13657597713307006c1fb0a9c89d97cf73069fc1c5ac31fe414f7b003cbe11d4",
+      "size": 5549
+    },
+    {
+      "path": "web/frontend/src/ui/GeofenceEditor.tsx",
+      "sha256": "f8a33ff4c0827c1e64980fb67efafe51d41c592104688c660c0042f0780c4dbe",
+      "size": 4115
+    },
+    {
+      "path": "web/frontend/src/ui/HealthPredictive.tsx",
+      "sha256": "41fc9e1071fed30d9a2c101314b303f0c3c8a6ddab01bb6f17f9a239c650a562",
+      "size": 962
+    },
+    {
+      "path": "web/frontend/src/ui/MapView.tsx",
+      "sha256": "98796363612e093055c4da5650d79c992570508c981f144be7bb4da03460381c",
+      "size": 1741
+    },
+    {
+      "path": "web/frontend/src/ui/MissionEditor.tsx",
+      "sha256": "5a7f8bd8f14434fc72a5184d9a27f5f3d1be4ebc8d6c407ff6612ea8f551ff4e",
+      "size": 2679
+    },
+    {
+      "path": "web/frontend/src/ui/MissionTimeline.tsx",
+      "sha256": "2f226e4071364859249bcceb1cd2be4403ce774003ef0b5c1f2ba019428e0821",
+      "size": 938
+    },
+    {
+      "path": "web/frontend/src/ui/NavPanel.tsx",
+      "sha256": "0a9df69d513fd8f65cbe8f9671c11a12305ceaecdafe145c11885f47dd2a2ba2",
+      "size": 2779
+    },
+    {
+      "path": "web/frontend/src/ui/PMTilesManager.tsx",
+      "sha256": "f0bdbb05a69c8e205af242a134f78c6fa60baf3f316d6a48a3488383f98ee4b6",
+      "size": 3809
+    },
+    {
+      "path": "web/frontend/src/ui/QGISManager.tsx",
+      "sha256": "a1a96e5eb1cc252fe7e874d37ab397cc38219ede427f93d5fbc188777399c0c6",
+      "size": 1073
+    },
+    {
+      "path": "web/frontend/src/ui/RBACPanel.tsx",
+      "sha256": "6e90d17b489adfad58313d64e7e0a9f06a35f71eb9f29e18182a04e55ab43320",
+      "size": 1393
+    },
+    {
+      "path": "web/frontend/src/ui/Replay.tsx",
+      "sha256": "9085538274895a5196b5b96f306c7faa7f9d6cbe74db0e33f40417df97dbd32e",
+      "size": 684
+    },
+    {
+      "path": "web/frontend/src/ui/ReportsPanel.tsx",
+      "sha256": "40db33064d2da84ebbeaa9dd1fdc0996e62be536cbb0d79c3c94773d981926b4",
+      "size": 830
+    },
+    {
+      "path": "web/frontend/src/ui/VisionPanel.tsx",
+      "sha256": "f40cbc7c50e7826dd5d3ef67226e99197cdfffaf48ac5168e2a0d48a8d0a9bcb",
+      "size": 1630
+    },
+    {
+      "path": "web/frontend/sw.js",
+      "sha256": "aba474cb7966c49837345c328c2c4993e528be29578ab2781f5484a7ae3acaf8",
+      "size": 252
+    },
+    {
+      "path": "web/frontend/tests/e2e/basic.spec.ts",
+      "sha256": "1c6b60cb65a3461450337f2397b2e76c728718e833ec62005bf57d0d61239370",
+      "size": 236
+    },
+    {
+      "path": "web/frontend/tests/e2e/sw-pmtiles.spec.ts",
+      "sha256": "4043a13203882491d6721358b70e95ec503f27a6caf5aea1137d7e0b7a9dce13",
+      "size": 1305
+    },
+    {
+      "path": "web/frontend/tests/e2e/sw.spec.ts",
+      "sha256": "8a89a9fd6af2a56920aa36d9503ded8e483f9ba4b0ce10007c7366d2a237a88c",
+      "size": 540
+    },
+    {
+      "path": "web/frontend/tsconfig.json",
+      "sha256": "5130b92163f08cc3f0728ebcde9a262f3b503d7e985184c530b49be2bcc9904e",
+      "size": 378
+    },
+    {
+      "path": "web/frontend/vite.config.ts",
+      "sha256": "cd1f8e1417cab3cc44cc14dbc70289d75d1d0e6afa1ed947f701f9615ce132f6",
+      "size": 738
+    }
+  ],
+  "services_dirs": [
+    "ais",
+    "alerts",
+    "api_gateway",
+    "autopilot",
+    "commsd",
+    "dtn",
+    "forecast",
+    "geofence",
+    "hil",
+    "observability",
+    "ota_update",
+    "replay",
+    "report_service",
+    "router_planner",
+    "sim_orchestrator",
+    "telem_ingest",
+    "timeseriesd"
+  ],
+  "compose": {
+    "deploy/compose.dev.yml": {
+      "present": true,
+      "profiles": {
+        "build": {
+          "profiles": [
+            "core"
+          ]
+        },
+        "app_controller": {
+          "profiles": [
+            "core"
+          ]
+        },
+        "app_energyd": {
+          "profiles": [
+            "aux",
+            "hw"
+          ]
+        },
+        "app_healthd": {
+          "profiles": [
+            "core"
+          ]
+        },
+        "app_navstack": {
+          "profiles": [
+            "hw"
+          ]
+        },
+        "app_payloadd": {
+          "profiles": [
+            "core"
+          ]
+        },
+        "app_sensorsd": {
+          "profiles": [
+            "aux",
+            "hw"
+          ]
+        },
+        "app_vision-markersd": {
+          "profiles": [
+            "core"
+          ]
+        },
+        "service_ais": {
+          "profiles": [
+            "core"
+          ]
+        },
+        "service_alerts": {
+          "profiles": [
+            "core"
+          ]
+        },
+        "service_api-gateway": {
+          "profiles": [
+            "core"
+          ]
+        },
+        "service_commsd": {
+          "profiles": [
+            "core"
+          ]
+        },
+        "service_nats": {
+          "profiles": [
+            "aux",
+            "hw"
+          ]
+        },
+        "service_mqtt": {
+          "profiles": [
+            "aux",
+            "hw"
+          ]
+        },
+        "service_redis": {
+          "profiles": [
+            "aux",
+            "hw"
+          ]
+        },
+        "service_grafana": {
+          "profiles": [
+            "aux",
+            "hw"
+          ]
+        },
+        "depends_on": {
+          "profiles": [
+            "core"
+          ]
+        },
+        "expose": {
+          "profiles": [
+            "core"
+          ]
+        },
+        "healthcheck": {
+          "profiles": [
+            "core"
+          ]
+        },
+        "environment": {
+          "profiles": [
+            "core"
+          ]
+        },
+        "volumes": {
+          "profiles": [
+            "core"
+          ]
+        },
+        "api-gateway": {
+          "profiles": [
+            "core"
+          ]
+        },
+        "commsd": {
+          "profiles": [
+            "core"
+          ]
+        },
+        "controller": {
+          "profiles": [
+            "core"
+          ]
+        },
+        "energyd": {
+          "profiles": [
+            "core"
+          ]
+        },
+        "ml-inference": {
+          "profiles": [
+            "core"
+          ]
+        },
+        "navstack": {
+          "profiles": [
+            "hw"
+          ]
+        },
+        "report-service": {
+          "profiles": [
+            "core"
+          ]
+        },
+        "route-planner-multi": {
+          "profiles": [
+            "core"
+          ]
+        },
+        "route-planner-qgis": {
+          "profiles": [
+            "hw"
+          ]
+        },
+        "vision-markersd": {
+          "profiles": [
+            "core"
+          ]
+        },
+        "ports": {
+          "profiles": [
+            "core"
+          ]
+        }
+      }
+    },
+    "deploy/compose.prod.yml": {
+      "present": true,
+      "profiles": {
+        "build": {
+          "profiles": [
+            "core"
+          ]
+        },
+        "api-gateway": {
+          "profiles": [
+            "core"
+          ]
+        },
+        "energyd": {
+          "profiles": [
+            "core"
+          ]
+        },
+        "navstack": {
+          "profiles": [
+            "hw"
+          ]
+        },
+        "commsd": {
+          "profiles": [
+            "core"
+          ]
+        },
+        "controller": {
+          "profiles": [
+            "core"
+          ]
+        },
+        "route-planner-qgis": {
+          "profiles": [
+            "hw"
+          ]
+        },
+        "route-planner-multi": {
+          "profiles": [
+            "core"
+          ]
+        },
+        "vision-markersd": {
+          "profiles": [
+            "core"
+          ]
+        },
+        "ml-inference": {
+          "profiles": [
+            "core"
+          ]
+        },
+        "report-service": {
+          "profiles": [
+            "core"
+          ]
+        },
+        "service_nats": {
+          "profiles": [
+            "aux",
+            "hw"
+          ]
+        },
+        "service_mqtt": {
+          "profiles": [
+            "aux",
+            "hw"
+          ]
+        },
+        "service_redis": {
+          "profiles": [
+            "aux",
+            "hw"
+          ]
+        },
+        "service_grafana": {
+          "profiles": [
+            "aux",
+            "hw"
+          ]
+        },
+        "depends_on": {
+          "profiles": [
+            "core"
+          ]
+        },
+        "expose": {
+          "profiles": [
+            "core"
+          ]
+        },
+        "environment": {
+          "profiles": [
+            "core"
+          ]
+        },
+        "volumes": {
+          "profiles": [
+            "core"
+          ]
+        },
+        "healthcheck": {
+          "profiles": [
+            "core"
+          ]
+        },
+        "app_controller": {
+          "profiles": [
+            "core"
+          ]
+        },
+        "app_energyd": {
+          "profiles": [
+            "aux",
+            "hw"
+          ]
+        },
+        "app_healthd": {
+          "profiles": [
+            "core"
+          ]
+        },
+        "app_navstack": {
+          "profiles": [
+            "hw"
+          ]
+        },
+        "app_payloadd": {
+          "profiles": [
+            "core"
+          ]
+        },
+        "app_sensorsd": {
+          "profiles": [
+            "aux",
+            "hw"
+          ]
+        },
+        "app_vision-markersd": {
+          "profiles": [
+            "core"
+          ]
+        },
+        "service_ais": {
+          "profiles": [
+            "core"
+          ]
+        },
+        "service_alerts": {
+          "profiles": [
+            "core"
+          ]
+        },
+        "service_api-gateway": {
+          "profiles": [
+            "core"
+          ]
+        },
+        "service_commsd": {
+          "profiles": [
+            "core"
+          ]
+        },
+        "ports": {
+          "profiles": [
+            "core"
+          ]
+        }
+      }
+    }
+  },
+  "env_sample_keys": [
+    "AIS_MODEL_TASK",
+    "AIS_MODEL_VERSION",
+    "AIS_URL",
+    "AI_CRON_DAILY",
+    "AI_CRON_ENABLE",
+    "AI_CRON_HORIZONS_SECONDS",
+    "AI_CRON_RUN_AT_START",
+    "AI_ENABLE_ACTIONS",
+    "AI_RATE_LIMIT",
+    "AI_RATE_LIMIT_EXPLAIN",
+    "AI_RBAC_POLICIES",
+    "ALERTMANAGER_URL",
+    "ALERTS_HOOK_SECRET",
+    "ALERT_ACTION_TIMEOUT",
+    "ALERT_PROX_MIN",
+    "ALERT_RH_MAX",
+    "ALERT_T_MAX",
+    "ALLOWED_ORIGINS",
+    "ALLOW_ALERT_ACTIONS",
+    "ALLOW_CSV",
+    "API_BASE",
+    "API_GATEWAY_API_KEY",
+    "API_JWT_SECRET",
+    "API_KEY",
+    "API_URL",
+    "ARTIFACT_COMPRESS",
+    "ARTIFACT_COMPRESS_FORMAT",
+    "ARTIFACT_DIR",
+    "ARTIFACT_ENCRYPT_SECRET",
+    "ARTIFACT_PRESIGN_SECRET",
+    "ARTIFACT_PRESIGN_TTL",
+    "ARTIFACT_SIGN_SECRET",
+    "ARTIFACT_STORE",
+    "ARTIFACT_TTL_DAYS",
+    "ASSETS_CHECK_INTERVAL_SEC",
+    "AUTH_USERS_JSON",
+    "AUTOPILOT_URL",
+    "AWS_REGION",
+    "BATTERY_LOCKED",
+    "BME280_ADDR",
+    "BODY_LIMIT_BYTES",
+    "CAN_IFACE",
+    "CODECOV_ACTIVE",
+    "COMMANDS_HMAC_SECRET",
+    "COMMSD_URL",
+    "COMMSD_WS",
+    "CONTROLLER_CMD_FILE",
+    "CONTROLLER_TOKEN",
+    "CRON_SMOKE_INTERVAL_SEC",
+    "DATABASE_URL",
+    "DEP_SKIP_PYPI",
+    "DERIVED_EXPORTER_INTERVAL",
+    "DERIVED_EXPORTER_PORT",
+    "DERIVED_METRICS_ENABLE",
+    "DERIVED_METRICS_INTERVAL_SEC",
+    "DHT_PIN",
+    "ENABLE_HSTS",
+    "ENERGYD_URL",
+    "ENERGY_OK",
+    "ENFORCE_HTTPS_EXTERNAL",
+    "EVENTS_BACKEND",
+    "FORECAST_URL",
+    "FRONTEND_DIST",
+    "GF_AUTH_ANONYMOUS_ENABLED",
+    "GF_SECURITY_ADMIN_PASSWORD",
+    "GF_SECURITY_ADMIN_USER",
+    "GITHUB_REPOSITORY",
+    "GPS_BAUD",
+    "GPS_SERIAL_PORT",
+    "GRAFANA_API_KEY",
+    "GRAFANA_URL",
+    "HATCH_CLOSED",
+    "HDG",
+    "HEALTHD_URL",
+    "HEALTH_OK",
+    "HTTP_TIMEOUT_SEC",
+    "HUMIDITY_PCT",
+    "I2C_BUS",
+    "IDEMPOTENCY_WINDOW_S",
+    "JANITOR_ARTIFACT_TTL_DAYS",
+    "JANITOR_JOBS_TTL_DAYS",
+    "JANITOR_JTI_TTL_HOURS",
+    "JOBS_MAX_CONCURRENT",
+    "JOB_TIMEOUT_SECONDS",
+    "JWT_AUDIENCE",
+    "JWT_ISSUER",
+    "JWT_JTI_TTL_SECONDS",
+    "JWT_JWKS_URL",
+    "JWT_REQUIRED_ROLE",
+    "JWT_ROLES_REQUIRED",
+    "JWT_SECRET",
+    "KAFKA_BOOTSTRAP",
+    "KEYSTORE_BACKEND",
+    "LAT",
+    "LOAD_W_TOTAL",
+    "LOG_LEVEL",
+    "LOG_UVICORN",
+    "LOITER_MIN",
+    "LOKI_URL",
+    "LON",
+    "MAG_QUALITY_URL",
+    "MAX_CONCURRENT_JOBS",
+    "MAX_JOBS",
+    "ML_FEATURES",
+    "ML_ID_COL",
+    "ML_LIMIT",
+    "ML_TABLE",
+    "ML_TS_COL",
+    "ML_WHERE",
+    "MODELS_CANARY_FILE",
+    "MODEL_DIR",
+    "MPPT_BAUD",
+    "MPPT_PORT",
+    "MQTT_URL",
+    "MTLS_CLIENT_CERT_PATH",
+    "MTLS_KEY_ID",
+    "NATS_DURABLE",
+    "NATS_STREAM",
+    "NATS_SUBJECTS",
+    "NATS_URL",
+    "NAVD_URL",
+    "NAVD_WS",
+    "NAVSTACK_URL",
+    "NEREUS_API_HOST",
+    "NEREUS_API_TOKENS",
+    "NEREUS_HMAC_KEY",
+    "OCEAN_BACKEND",
+    "ORCH_ENABLE_BRIDGE",
+    "ORCH_ENABLE_ROS2",
+    "ORCH_ROS2_CMD",
+    "OTA_CANARY",
+    "OTEL_ENABLED",
+    "OTEL_EXPORTER_OTLP_ENDPOINT",
+    "PAYLOAD_WEIGHT_KG",
+    "PKCS11_MODULE",
+    "PLANNER_DRIVER",
+    "PLANNER_MULTI_URL",
+    "PLANNER_QGIS_URL",
+    "PLANNER_URL",
+    "PROM_TIMESERIES_JOB",
+    "PROM_URL",
+    "PROTECT_OPENAPI",
+    "PROX_BACKEND",
+    "PROX_PINS",
+    "PV_COUNT",
+    "PV_W_TOTAL",
+    "QGIS_ENABLE_NATIVE",
+    "QGIS_READY_PATHS",
+    "QUEUE_CONCURRENCY",
+    "QUEUE_MAX_WAITING",
+    "QUEUE_MAX_WAIT_S",
+    "QUOTA_PER_MIN_BY_KEY",
+    "RATE_LIMIT_BURST",
+    "RATE_LIMIT_DEFAULT",
+    "RATE_LIMIT_RPS",
+    "REDIS_SEMA_KEY",
+    "REDIS_URL",
+    "REPORT_SERVICE_PROXY",
+    "REPORT_SERVICE_URL",
+    "REPORT_URL",
+    "RETENTION_DAYS",
+    "ROLLUP_INTERVAL_SEC",
+    "ROS2_URL",
+    "ROS_DOMAIN_ID",
+    "ROUTER_PLANNER_BASE_IMAGE",
+    "ROUTE_URL",
+    "RTB",
+    "S3_ACCESS_KEY",
+    "S3_BUCKET",
+    "S3_ENDPOINT",
+    "S3_PREFIX",
+    "S3_SECRET_KEY",
+    "SEALS_OK",
+    "SENSORSD_TOKEN",
+    "SENSORSD_URL",
+    "SENSORSD_WS_URL",
+    "SENSORS_AUTH_TOKEN",
+    "SENSOR_STALE_AFTER_MS",
+    "SHT31_ADDR",
+    "SIM_ADAPTER",
+    "SIM_ORCH_BRIDGE_ADAPTER",
+    "SIM_ORCH_BRIDGE_PORT",
+    "SIM_ORCH_ROS2_ADAPTER",
+    "SIM_ORCH_ROS2_PORT",
+    "SIM_ROS2_ENABLE",
+    "SOC",
+    "SOC_MIN",
+    "SONAR_ACTIVE",
+    "SONAR_ORG",
+    "SONAR_PROJECT_KEY",
+    "STRICT_GEOFENCE_VALIDATE",
+    "STRICT_READY_QGIS",
+    "SVC_HEALTH_MAP",
+    "TARGET_DEPTH_M",
+    "TEMPO_URL",
+    "TEMP_C",
+    "TH_BACKEND",
+    "TIMESERIES_POOL_SIZE",
+    "TIMESERIES_SSLMODE",
+    "TIMESERIES_URL",
+    "TLS_CA",
+    "TLS_CA_CERT",
+    "TLS_CERT",
+    "TLS_CLIENT_CERT",
+    "TLS_CLIENT_KEY",
+    "TLS_KEY",
+    "TPM_SIM",
+    "TS_BACKEND",
+    "TS_COMPRESSION_AFTER_DAYS",
+    "TS_HEALTH_INTERVAL_SEC",
+    "TS_INDEXES_CONFIG",
+    "TS_METRICS_PORT",
+    "TS_PG_DB",
+    "TS_PG_HOST",
+    "TS_PG_PASSWORD",
+    "TS_PG_PORT",
+    "TS_PG_SSLMODE",
+    "TS_PG_USER",
+    "TS_RETENTION_DAYS",
+    "TS_WRITE_P95_ALERT_S",
+    "TZ",
+    "VCAN_ENABLE",
+    "VIBRATION_G",
+    "WEBHOOK_RETRIES",
+    "WEBHOOK_SECRET",
+    "WEBHOOK_TIMEOUT",
+    "WEBHOOK_URL"
+  ],
+  "env_missing_keys": [],
+  "ratelimit": {
+    "default": "60/min",
+    "overrides": {
+      "/ai/actions/execute": "10/min",
+      "/alerts/*": "30/min",
+      "/ais/predict": "120/min",
+      "/ais/predict_explain": "30/min",
+      "/forecast/energy": "120/min",
+      "/forecast/eta": "120/min"
+    }
+  },
+  "feature_flags": {
+    "AI_ENABLE_ACTIONS": false,
+    "PLANNER_QGIS_PLUGIN": true
+  },
+  "placeholder_hits": [
+    {
+      "file": "tools/validators/depcheck.py",
+      "pat": "\\bTODO\\b"
+    },
+    {
+      "file": "tools/validators/orphan_scan.py",
+      "pat": "\\bTODO\\b"
+    },
+    {
+      "file": "tools/validators/orphan_scan.py",
+      "pat": "\\bPLACEHOLDER\\b"
+    }
+  ]
+}

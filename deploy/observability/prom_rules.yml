@@ -1,0 +1,27 @@
+
+groups:
+- name: nereus-sim-bridge-slos
+  rules:
+  - record: job:bridge_queue_saturation:ratio
+    expr: 1 - (bridge_queue_slots_available / max(bridge_queue_slots_available) )
+  - alert: BridgeQueueSaturated
+    expr: job:bridge_queue_saturation:ratio > 0.8
+    for: 5m
+    labels: { severity: warning }
+    annotations:
+      summary: "Bridge: cola/concurrencia saturada (>80%)"
+      description: "Revisa QUEUE_CONCURRENCY o escala réplicas."
+  - alert: BridgeJobsFailedSpike
+    expr: increase(jobs_canceled_total[10m]) > 10
+    for: 5m
+    labels: { severity: warning }
+    annotations:
+      summary: "Bridge: cancelaciones/fallos elevadas"
+      description: "Investiga backend ROS2 o datos QGIS."
+  - alert: RedisDown
+    expr: redis_up{service="bridge"} == 0
+    for: 2m
+    labels: { severity: critical }
+    annotations:
+      summary: "Redis no disponible"
+      description: "El Bridge reporta redis_up=0. Revisa REDIS_URL o el cluster Redis."

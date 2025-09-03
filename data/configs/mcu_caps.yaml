@@ -1,0 +1,9 @@
+
+enabled: true
+default:
+  sample_hz: 20
+  precision_bits: 12
+overrides:
+  spi:  {sample_hz: 50}
+  adc:  {precision_bits: 12}
+  pwm:  {sample_hz: 100}

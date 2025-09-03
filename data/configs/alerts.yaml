@@ -1,0 +1,8 @@
+
+enabled: true
+key_health:
+  topic: "observability/key_health"
+  throttle_s: 300
+  min_status: "WARN"  # WARN o CRIT
+sink:
+  file_log: "data/alerts/log.jsonl"

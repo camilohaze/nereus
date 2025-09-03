@@ -1,0 +1,6 @@
+
+enabled: true
+warn_age_h: 240       # 10 días
+crit_age_h: 720       # 30 días
+min_keys: 2
+grace_warn_h: 72

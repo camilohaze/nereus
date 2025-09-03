@@ -1,0 +1,7 @@
+{
+  "mode": "HS256",
+  "issuer": "http://localhost:8080/realms/nereus",
+  "audience": "nereus-api",
+  "secret": "devsecret",
+  "jwks_path": "data/security/jwks.json"
+}

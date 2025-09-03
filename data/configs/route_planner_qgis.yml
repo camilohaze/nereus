@@ -1,0 +1,10 @@
+maps:
+  root: "data/maps"   # carpeta con fuentes
+  no_go_file: "no_go_zones.json"     # JSON simple con rectángulos geográficos
+  currents_file: "currents.json"     # JSON simple con velocidad/rumbo por zona (opcional)
+planner:
+  max_alternatives: 5
+  cruise_speed_kn: 4.0                # velocidad de crucero (kn)
+  safety_depth_m: 20
+  waypoint_step_nm: 5                 # paso mínimo entre puntos cuando se curvea
+  buffer_nm: 0.3                      # margen para evitar bordes de zonas prohibidas

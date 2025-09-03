@@ -1,0 +1,9 @@
+
+enabled: true
+jwt:
+  secret_b64url: "c2VjcmV0X2RlbW9fSENNQUMyNTY"  # "secret_demo_HCMAC256" base64url (sin '=')
+  leeway_s: 30
+ratelimit:
+  bucket_per_minute: 60
+  burst: 30
+  key_by: "ip+route"  # ip | route | ip+route

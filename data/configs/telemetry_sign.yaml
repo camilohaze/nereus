@@ -1,0 +1,7 @@
+enabled: true
+exp_seconds: 3600
+active_kid: kid_demo
+keys:
+- kid: kid_demo
+  k: c2VjcmV0X2RlbW9fSFMtMjU2
+  alg: HS256

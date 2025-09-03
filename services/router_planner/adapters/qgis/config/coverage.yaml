@@ -1,0 +1,4 @@
+weights:
+  cell: 2.0
+  sat:  1.0
+  gnss: 1.5

@@ -1,0 +1,3 @@
+# Unificado: use 'mode: bridge|ros2' aquí.
+mode: bridge
+# ...otras claves sin cambio

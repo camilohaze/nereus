@@ -1,0 +1,14 @@
+enabled: true
+similarity_thr: 0.75
+min_features: 200
+window: 200
+persist_path: data/slam/loop_db.json
+per_capsule: true
+path_template: data/slam/{capsule}/loop_db.json
+flush_every: 25
+rotation:
+  max_files_per_capsule: 3
+  max_items_per_file: 50
+compaction:
+  enabled: true
+  keep_ratio: 0.6

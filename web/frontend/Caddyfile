@@ -1,0 +1,27 @@
+# NOTE: runtime Caddy files are deploy/caddy/Caddyfile.dev|prod; this file is for local static serve only.
+# # Global options: enable metrics collection for all servers
+{
+#     servers {
+#         metrics
+    }
+#     # optional: enable admin API on :2019 (has its own /metrics)
+    admin :2019
+  handle_path /ai/* {
+    reverse_proxy service_ia:18060
+  }
+}
+
+# # Site serving the web UI and proxying API; expose metrics at /metrics
+:8080 {
+    encode gzip
+    # Static files if you serve UI from Caddy; adjust to your path
+    root * /srv
+    file_server
+
+    # Prometheus exposition endpoint
+#     metrics /metrics
+
+    # Reverse proxy to API Gateway for /api
+    @api path /api/*
+    reverse_proxy @api http://api-gateway:8000
+}

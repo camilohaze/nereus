@@ -1,0 +1,1188 @@
+{
+  "AIS_MODEL_TASK": {
+    "default": "energy_forecast",
+    "where": [
+      "services/ais/main.py",
+      "services/api_gateway/routes/ais_proxy.py"
+    ]
+  },
+  "AIS_MODEL_VERSION": {
+    "default": null,
+    "where": [
+      "services/ais/main.py"
+    ]
+  },
+  "AIS_URL": {
+    "default": "http://ais:8000",
+    "where": [
+      "defaults",
+      "services/api_gateway/main.py",
+      "services/api_gateway/routes/ais_proxy.py"
+    ]
+  },
+  "AI_ENABLE_ACTIONS": {
+    "default": "false",
+    "where": [
+      "services/ais/main.py",
+      "services/api_gateway/routes/ai_actions_guard.py"
+    ]
+  },
+  "AI_RATE_LIMIT": {
+    "default": "60/min",
+    "where": [
+      "services/ais/main.py"
+    ]
+  },
+  "AI_RATE_LIMIT_EXPLAIN": {
+    "default": "30/min",
+    "where": [
+      "services/ais/main.py"
+    ]
+  },
+  "ALERTMANAGER_URL": {
+    "default": "http://localhost:9093",
+    "where": [
+      "tools/alerts/silence_cli.py"
+    ]
+  },
+  "ALERTS_HOOK_SECRET": {
+    "default": "",
+    "where": [
+      "services/api_gateway/alerts_hook.py"
+    ]
+  },
+  "ALERTS_URL": {
+    "default": "http://alerts:8000",
+    "where": [
+      "defaults",
+      "services/api_gateway/main.py"
+    ]
+  },
+  "ALERT_ACTION_TIMEOUT": {
+    "default": "3.0",
+    "where": [
+      "apps/controller/main.py",
+      "defaults"
+    ]
+  },
+  "ALERT_PROX_MIN": {
+    "default": "0.8",
+    "where": [
+      "services/alerts/main.py"
+    ]
+  },
+  "ALERT_RH_MAX": {
+    "default": "95.0",
+    "where": [
+      "services/alerts/main.py"
+    ]
+  },
+  "ALERT_T_MAX": {
+    "default": "60.0",
+    "where": [
+      "services/alerts/main.py"
+    ]
+  },
+  "ALLOWED_ORIGINS": {
+    "default": "*",
+    "where": [
+      "services/sim_orchestrator/adapters/bridge/settings.py"
+    ]
+  },
+  "ALLOW_ALERT_ACTIONS": {
+    "default": "0",
+    "where": [
+      "apps/controller/main.py",
+      "defaults",
+      "tests/apps/controller/test_alert_action.py",
+      "tests/apps/controller/test_alert_action_auth.py",
+      "tests/integration/test_gateway_proxy.py"
+    ]
+  },
+  "ALLOW_INSECURE_DEV": {
+    "default": "0",
+    "where": [
+      "apps/controller/main.py",
+      "defaults",
+      "libs/security/internal.py"
+    ]
+  },
+  "API_BASE": {
+    "default": "http://api-gateway:8000",
+    "where": [
+      "tools/cli/smoke.py"
+    ]
+  },
+  "API_JWT_SECRET": {
+    "default": "change-me",
+    "where": [
+      "libs/security/middleware.py"
+    ]
+  },
+  "API_KEY": {
+    "default": "",
+    "where": [
+      "libs/security/apikey.py",
+      "libs/security/auth.py",
+      "services/sim_orchestrator/adapters/bridge/security.py",
+      "services/sim_orchestrator/adapters/bridge/settings.py",
+      "services/sim_orchestrator/adapters/ros2/sim_orchestrator_ros2/fastapi_main.py"
+    ]
+  },
+  "API_URL": {
+    "default": "http://api_gateway:8000",
+    "where": [
+      "apps/controller/main.py",
+      "defaults",
+      "services/api_gateway/main.py"
+    ]
+  },
+  "ARTIFACT_COMPRESS": {
+    "default": "true",
+    "where": [
+      "services/sim_orchestrator/adapters/bridge/settings.py"
+    ]
+  },
+  "ARTIFACT_COMPRESS_FORMAT": {
+    "default": "zip",
+    "where": [
+      "services/sim_orchestrator/adapters/bridge/artifacts.py"
+    ]
+  },
+  "ARTIFACT_DIR": {
+    "default": "data/artifacts",
+    "where": [
+      "services/sim_orchestrator/adapters/bridge/settings.py",
+      "services/sim_orchestrator/adapters/ros2/sim_orchestrator_ros2/fastapi_main.py"
+    ]
+  },
+  "ARTIFACT_ENCRYPT_SECRET": {
+    "default": null,
+    "where": [
+      "services/sim_orchestrator/adapters/bridge/artifacts.py"
+    ]
+  },
+  "ARTIFACT_PRESIGN_SECRET": {
+    "default": "presign-default",
+    "where": [
+      "services/sim_orchestrator/adapters/bridge/artifacts.py"
+    ]
+  },
+  "ARTIFACT_PRESIGN_TTL": {
+    "default": "300",
+    "where": [
+      "services/sim_orchestrator/adapters/bridge/artifacts.py"
+    ]
+  },
+  "ARTIFACT_SIGN_SECRET": {
+    "default": null,
+    "where": [
+      "services/sim_orchestrator/adapters/bridge/artifacts.py"
+    ]
+  },
+  "ARTIFACT_STORE": {
+    "default": "fs",
+    "where": [
+      "services/sim_orchestrator/adapters/bridge/settings.py"
+    ]
+  },
+  "ARTIFACT_TTL_DAYS": {
+    "default": "0",
+    "where": [
+      "services/sim_orchestrator/adapters/bridge/settings.py"
+    ]
+  },
+  "ASSETS_CHECK_INTERVAL_SEC": {
+    "default": "21600",
+    "where": [
+      "tools/validators/assets_checkd.py"
+    ]
+  },
+  "AUTH_USERS_JSON": {
+    "default": "{}",
+    "where": [
+      "services/api_gateway/routes/auth.py"
+    ]
+  },
+  "AUTOPILOT_URL": {
+    "default": "",
+    "where": [
+      "apps/controller/http_clients.py",
+      "apps/navstack/docking_fsm.py",
+      "apps/navstack/target_speed_consumer.py",
+      "services/api_gateway/nav_control.py"
+    ]
+  },
+  "AWS_REGION": {
+    "default": null,
+    "where": [
+      "services/sim_orchestrator/adapters/bridge/settings.py"
+    ]
+  },
+  "BATTERY_LOCKED": {
+    "default": "1",
+    "where": [
+      "apps/controller/fsm.py"
+    ]
+  },
+  "BME280_ADDR": {
+    "default": "0x76",
+    "where": [
+      "libs/sensors/th.py"
+    ]
+  },
+  "BODY_LIMIT_BYTES": {
+    "default": "5242880",
+    "where": [
+      "services/sim_orchestrator/adapters/bridge/settings.py"
+    ]
+  },
+  "CACHE_URL": {
+    "default": "",
+    "where": [
+      "libs/health/probes.py"
+    ]
+  },
+  "CODECOV_ACTIVE": {
+    "default": "",
+    "where": [
+      "tools/ci/update_badges.py"
+    ]
+  },
+  "COMMSD_URL": {
+    "default": "http://commsd:8000",
+    "where": [
+      "apps/controller/main.py",
+      "defaults",
+      "services/api_gateway/comms_ws.py",
+      "services/api_gateway/main.py"
+    ]
+  },
+  "COMMSD_WS": {
+    "default": "",
+    "where": [
+      "services/api_gateway/comms_ws.py"
+    ]
+  },
+  "CONTROLLER_CMD_FILE": {
+    "default": "data/runtime/controller_cmd.json",
+    "where": [
+      "apps/controller/cmd_channel.py"
+    ]
+  },
+  "CONTROLLER_TOKEN": {
+    "default": null,
+    "where": [
+      "tests/integration/test_gateway_proxy.py"
+    ]
+  },
+  "CONTROLLER_URL": {
+    "default": "http://controller:8000",
+    "where": [
+      "defaults",
+      "services/api_gateway/main.py"
+    ]
+  },
+  "CRON_SMOKE_INTERVAL_SEC": {
+    "default": "3600",
+    "where": [
+      "tools/validators/cron_smoke.py"
+    ]
+  },
+  "DATABASE_URL": {
+    "default": "sqlite:///./bridge.db",
+    "where": [
+      "services/sim_orchestrator/adapters/bridge/settings.py"
+    ]
+  },
+  "DEP_SKIP_PYPI": {
+    "default": "0",
+    "where": [
+      "tools/validators/depcheck.py"
+    ]
+  },
+  "DERIVED_METRICS_ENABLE": {
+    "default": "true",
+    "where": [
+      "services/timeseriesd/timeseriesd_boot.py"
+    ]
+  },
+  "DERIVED_METRICS_INTERVAL_SEC": {
+    "default": "60",
+    "where": [
+      "services/timeseriesd/derived_metrics.py"
+    ]
+  },
+  "DHT_PIN": {
+    "default": "4",
+    "where": [
+      "libs/sensors/th.py"
+    ]
+  },
+  "DTN_URL": {
+    "default": "http://dtn:8000",
+    "where": [
+      "apps/controller/main.py",
+      "defaults",
+      "services/api_gateway/main.py"
+    ]
+  },
+  "ENERGYD_URL": {
+    "default": "http://energyd:8000",
+    "where": [
+      "apps/controller/http_clients.py",
+      "apps/controller/main.py",
+      "defaults",
+      "services/api_gateway/energy_routes.py",
+      "services/api_gateway/energy_ws.py",
+      "services/api_gateway/main.py"
+    ]
+  },
+  "ENVIRONMENT": {
+    "default": "development",
+    "where": [
+      "defaults",
+      "libs/config/loader.py"
+    ]
+  },
+  "EVENTS_BACKEND": {
+    "default": "none",
+    "where": [
+      "services/sim_orchestrator/adapters/bridge/settings.py"
+    ]
+  },
+  "FORECAST_URL": {
+    "default": "http://forecast:8000",
+    "where": [
+      "defaults",
+      "services/api_gateway/main.py",
+      "services/api_gateway/routes/ais_proxy.py"
+    ]
+  },
+  "FRONTEND_DIST": {
+    "default": "web/frontend/dist",
+    "where": [
+      "services/api_gateway/web_mount.py"
+    ]
+  },
+  "GEOFENCE_URL": {
+    "default": "http://geofence:8000",
+    "where": [
+      "defaults",
+      "services/api_gateway/main.py"
+    ]
+  },
+  "GITHUB_REPOSITORY": {
+    "default": "OWNER/REPO",
+    "where": [
+      "tools/ci/update_badges.py"
+    ]
+  },
+  "GIT_COMMIT": {
+    "default": "",
+    "where": [
+      "libs/health/probes.py"
+    ]
+  },
+  "HATCH_CLOSED": {
+    "default": "1",
+    "where": [
+      "apps/controller/fsm.py"
+    ]
+  },
+  "HDG": {
+    "default": "0.0",
+    "where": [
+      "libs/sensors/client.py"
+    ]
+  },
+  "HEALTHD_URL": {
+    "default": "http://healthd:8000",
+    "where": [
+      "apps/controller/http_clients.py",
+      "defaults",
+      "services/api_gateway/main.py"
+    ]
+  },
+  "HEALTH_OK": {
+    "default": "1",
+    "where": [
+      "apps/controller/deps.py"
+    ]
+  },
+  "HTTP_TIMEOUT_SEC": {
+    "default": "2.0",
+    "where": [
+      "apps/controller/http_clients.py"
+    ]
+  },
+  "HUMIDITY_PCT": {
+    "default": "40.0",
+    "where": [
+      "apps/healthd/main.py"
+    ]
+  },
+  "IA_URL": {
+    "default": "http://ia:8000",
+    "where": [
+      "apps/controller/main.py",
+      "defaults",
+      "services/api_gateway/main.py"
+    ]
+  },
+  "IDEMPOTENCY_WINDOW_S": {
+    "default": "3600",
+    "where": [
+      "services/sim_orchestrator/adapters/bridge/settings.py"
+    ]
+  },
+  "JANITOR_ARTIFACT_TTL_DAYS": {
+    "default": "7",
+    "where": [
+      "services/sim_orchestrator/adapters/bridge/janitor.py"
+    ]
+  },
+  "JANITOR_JOBS_TTL_DAYS": {
+    "default": "30",
+    "where": [
+      "services/sim_orchestrator/adapters/bridge/janitor.py"
+    ]
+  },
+  "JANITOR_JTI_TTL_HOURS": {
+    "default": "48",
+    "where": [
+      "services/sim_orchestrator/adapters/bridge/janitor.py"
+    ]
+  },
+  "JOB_TIMEOUT_SECONDS": {
+    "default": "7200",
+    "where": [
+      "services/sim_orchestrator/adapters/bridge/settings.py"
+    ]
+  },
+  "JWT_AUDIENCE": {
+    "default": null,
+    "where": [
+      "services/sim_orchestrator/adapters/bridge/security.py"
+    ]
+  },
+  "JWT_ISSUER": {
+    "default": null,
+    "where": [
+      "services/sim_orchestrator/adapters/bridge/security.py"
+    ]
+  },
+  "JWT_JTI_TTL_SECONDS": {
+    "default": "3600",
+    "where": [
+      "services/sim_orchestrator/adapters/bridge/security.py"
+    ]
+  },
+  "JWT_JWKS_URL": {
+    "default": null,
+    "where": [
+      "services/sim_orchestrator/adapters/bridge/security.py"
+    ]
+  },
+  "JWT_REQUIRED_ROLE": {
+    "default": "sim:run",
+    "where": [
+      "services/sim_orchestrator/adapters/bridge/security.py"
+    ]
+  },
+  "JWT_ROLES_REQUIRED": {
+    "default": "",
+    "where": [
+      "services/sim_orchestrator/adapters/bridge/settings.py"
+    ]
+  },
+  "JWT_SECRET": {
+    "default": "nereus-dev-secret",
+    "where": [
+      "libs/security/jwt_simple.py",
+      "services/api_gateway/routes/auth.py",
+      "services/sim_orchestrator/adapters/bridge/security.py",
+      "services/sim_orchestrator/adapters/bridge/settings.py"
+    ]
+  },
+  "KAFKA_BOOTSTRAP": {
+    "default": null,
+    "where": [
+      "services/sim_orchestrator/adapters/bridge/settings.py"
+    ]
+  },
+  "KEYSTORE_BACKEND": {
+    "default": "soft",
+    "where": [
+      "libs/safety/keystore.py"
+    ]
+  },
+  "LAT": {
+    "default": "6.24",
+    "where": [
+      "libs/sensors/client.py"
+    ]
+  },
+  "LOAD_W_TOTAL": {
+    "default": "150",
+    "where": [
+      "apps/energyd/main.py"
+    ]
+  },
+  "LOG_LEVEL": {
+    "default": "INFO",
+    "where": [
+      "libs/config/loader.py",
+      "libs/logging/logger.py",
+      "services/sim_orchestrator/adapters/bridge/logging_setup.py",
+      "services/sim_orchestrator/adapters/ros2/sim_orchestrator_ros2/logging_setup.py"
+    ]
+  },
+  "LOG_UVICORN": {
+    "default": "WARNING",
+    "where": [
+      "services/sim_orchestrator/adapters/bridge/logging_setup.py"
+    ]
+  },
+  "LON": {
+    "default": "-75.6",
+    "where": [
+      "libs/sensors/client.py"
+    ]
+  },
+  "MAG_QUALITY_URL": {
+    "default": "http://api_gateway:8000/sensors/mag/calibration/quality_live",
+    "where": [
+      "apps/healthd/mag_monitor.py"
+    ]
+  },
+  "MAX_CONCURRENT_JOBS": {
+    "default": "3",
+    "where": [
+      "services/sim_orchestrator/adapters/bridge/settings.py"
+    ]
+  },
+  "MAX_JOBS": {
+    "default": "3",
+    "where": [
+      "services/sim_orchestrator/adapters/ros2/sim_orchestrator_ros2/fastapi_main.py"
+    ]
+  },
+  "MODELS_CANARY_FILE": {
+    "default": "data/configs/models_canary.json",
+    "where": [
+      "services/api_gateway/routes/ais_proxy.py"
+    ]
+  },
+  "MODEL_REGISTRY_DIR": {
+    "default": "/models",
+    "where": [
+      "tools/nereus.py"
+    ]
+  },
+  "MPPT_BAUD": {
+    "default": "115200",
+    "where": [
+      "libs/energy/mppt_hal.py"
+    ]
+  },
+  "MPPT_PORT": {
+    "default": "/dev/ttyUSB1",
+    "where": [
+      "libs/energy/mppt_hal.py"
+    ]
+  },
+  "MQTT_HOST": {
+    "default": "mqtt",
+    "where": [
+      "libs/health/probes.py",
+      "libs/messaging/mqtt_client.py"
+    ]
+  },
+  "MQTT_PORT": {
+    "default": "1883",
+    "where": [
+      "libs/health/probes.py",
+      "libs/messaging/mqtt_client.py"
+    ]
+  },
+  "MQTT_URL": {
+    "default": "",
+    "where": [
+      "libs/health/probes.py"
+    ]
+  },
+  "MTLS_CLIENT_CERT_PATH": {
+    "default": null,
+    "where": [
+      "libs/safety/keystore.py"
+    ]
+  },
+  "MTLS_KEY_ID": {
+    "default": null,
+    "where": [
+      "libs/safety/keystore.py"
+    ]
+  },
+  "NATS_DURABLE": {
+    "default": "api-gateway-alerts",
+    "where": [
+      "services/api_gateway/alerts_nats.py"
+    ]
+  },
+  "NATS_STREAM": {
+    "default": "ALERTS",
+    "where": [
+      "services/api_gateway/alerts_nats.py"
+    ]
+  },
+  "NATS_SUBJECTS": {
+    "default": "alerts.>",
+    "where": [
+      "services/api_gateway/alerts_nats.py"
+    ]
+  },
+  "NATS_URL": {
+    "default": "nats://service_nats:4222",
+    "where": [
+      "libs/health/probes.py",
+      "libs/messaging/facade.py",
+      "libs/messaging/nats_client.py",
+      "services/api_gateway/alerts_nats.py",
+      "services/sim_orchestrator/adapters/bridge/settings.py"
+    ]
+  },
+  "NAVD_URL": {
+    "default": "http://navstack:8000",
+    "where": [
+      "apps/controller/main.py",
+      "defaults",
+      "services/api_gateway/main.py",
+      "services/api_gateway/nav_ws.py"
+    ]
+  },
+  "NAVD_WS": {
+    "default": "",
+    "where": [
+      "services/api_gateway/nav_ws.py"
+    ]
+  },
+  "NAVSTACK_URL": {
+    "default": null,
+    "where": [
+      "apps/controller/http_clients.py"
+    ]
+  },
+  "NEREUS_API_HOST": {
+    "default": "http://api_gateway:8000",
+    "where": [
+      "tools/validators/cron_smoke.py"
+    ]
+  },
+  "NEREUS_API_TOKENS": {
+    "default": "",
+    "where": [
+      "services/api_gateway/security.py"
+    ]
+  },
+  "NEREUS_CONFIG": {
+    "default": "config.yaml",
+    "where": [
+      "libs/config/loader.py"
+    ]
+  },
+  "NEREUS_ECO": {
+    "default": null,
+    "where": [
+      "libs/utils/cpugov.py"
+    ]
+  },
+  "NEREUS_HMAC_KEY": {
+    "default": "default-secret-not-safe",
+    "where": [
+      "libs/logging/hmac_sig.py"
+    ]
+  },
+  "NEREUS_JWT_AUD": {
+    "default": "internal",
+    "where": [
+      "defaults",
+      "tests/integration/test_gateway_jwt.py"
+    ]
+  },
+  "NEREUS_JWT_ISS": {
+    "default": "nereus",
+    "where": [
+      "defaults",
+      "tests/integration/test_gateway_jwt.py"
+    ]
+  },
+  "NEREUS_JWT_SECRET": {
+    "default": "devsecret_change_in_prod",
+    "where": [
+      "defaults",
+      "services/api_gateway/main.py",
+      "tests/integration/test_gateway_jwt.py"
+    ]
+  },
+  "OBS_URL": {
+    "default": "http://observability:8000",
+    "where": [
+      "defaults",
+      "services/api_gateway/main.py"
+    ]
+  },
+  "OCEAN_BACKEND": {
+    "default": "csv",
+    "where": [
+      "services/sim_orchestrator/adapters/bridge/settings.py"
+    ]
+  },
+  "ORCH_ENABLE_BRIDGE": {
+    "default": "true",
+    "where": [
+      "services/sim_orchestrator/orchestrator_boot.py"
+    ]
+  },
+  "ORCH_ENABLE_ROS2": {
+    "default": "true",
+    "where": [
+      "services/sim_orchestrator/orchestrator_boot.py"
+    ]
+  },
+  "ORCH_ROS2_CMD": {
+    "default": "ros2 daemon start",
+    "where": [
+      "services/sim_orchestrator/orchestrator_boot.py"
+    ]
+  },
+  "OTA_URL": {
+    "default": "http://ota_update:8000",
+    "where": [
+      "defaults",
+      "services/api_gateway/main.py"
+    ]
+  },
+  "OTEL_ENABLED": {
+    "default": "false",
+    "where": [
+      "services/sim_orchestrator/adapters/bridge/settings.py"
+    ]
+  },
+  "OTEL_EXPORTER_OTLP_ENDPOINT": {
+    "default": "http://otel:4318/v1/traces",
+    "where": [
+      "services/observability/otel.py"
+    ]
+  },
+  "PAYLOAD_URL": {
+    "default": "http://payloadd:8000",
+    "where": [
+      "defaults",
+      "services/api_gateway/main.py"
+    ]
+  },
+  "PAYLOAD_WEIGHT_KG": {
+    "default": "0",
+    "where": [
+      "apps/controller/fsm.py"
+    ]
+  },
+  "PKCS11_MODULE": {
+    "default": null,
+    "where": [
+      "libs/security/keystore.py"
+    ]
+  },
+  "PLANNER_MULTI_URL": {
+    "default": "http://service_route-planner-multi:18012",
+    "where": [
+      "services/api_gateway/routers/planner_proxy.py"
+    ]
+  },
+  "PLANNER_QGIS_URL": {
+    "default": "http://service_route-planner-qgis:18012",
+    "where": [
+      "services/api_gateway/routers/planner_proxy.py"
+    ]
+  },
+  "PLANNER_URL": {
+    "default": "http://router_planner:8000",
+    "where": [
+      "apps/controller/main.py",
+      "defaults",
+      "services/api_gateway/main.py"
+    ]
+  },
+  "PROTECT_OPENAPI": {
+    "default": "false",
+    "where": [
+      "services/sim_orchestrator/adapters/bridge/openapi_yaml.py"
+    ]
+  },
+  "PV_W_TOTAL": {
+    "default": "0",
+    "where": [
+      "apps/energyd/main.py"
+    ]
+  },
+  "RATE_LIMIT_BURST": {
+    "default": "30",
+    "where": [
+      "services/sim_orchestrator/adapters/bridge/settings.py"
+    ]
+  },
+  "RATE_LIMIT_DEFAULT": {
+    "default": "60/min",
+    "where": [
+      "libs/security/ratelimiter.py",
+      "libs/security/ratelimiter_redis.py"
+    ]
+  },
+  "RATE_LIMIT_RPS": {
+    "default": "8.0",
+    "where": [
+      "services/sim_orchestrator/adapters/bridge/settings.py"
+    ]
+  },
+  "REDIS_URL": {
+    "default": "redis://service_redis:6379/0",
+    "where": [
+      "apps/controller/cmd_channel.py",
+      "libs/security/ratelimiter_redis.py",
+      "services/sim_orchestrator/adapters/bridge/redis_backend.py"
+    ]
+  },
+  "REPLAY_URL": {
+    "default": "http://replay:8000",
+    "where": [
+      "defaults",
+      "services/api_gateway/main.py"
+    ]
+  },
+  "REPORT_SERVICE_PROXY": {
+    "default": "http://api_gateway:8000/audit/append",
+    "where": [
+      "apps/controller/maintenance_dock.py",
+      "apps/controller/profile_debounce.py",
+      "apps/healthd/mag_monitor.py",
+      "apps/navstack/gain_manager.py",
+      "services/api_gateway/health_policy_api.py",
+      "services/api_gateway/mission_gate.py",
+      "services/api_gateway/nav_ctrl_api.py",
+      "services/api_gateway/sensors_mag_api.py"
+    ]
+  },
+  "REPORT_SERVICE_URL": {
+    "default": "http://report_service:8080",
+    "where": [
+      "services/api_gateway/audit_proxy.py",
+      "services/api_gateway/reports_proxy.py"
+    ]
+  },
+  "REPORT_URL": {
+    "default": "http://report_service:8080/report/upload",
+    "where": [
+      "tools/validators/cron_smoke.py"
+    ]
+  },
+  "RETENTION_DAYS": {
+    "default": "30",
+    "where": [
+      "tools/jobs/retention.py"
+    ]
+  },
+  "ROLLUP_INTERVAL_SEC": {
+    "default": "86400",
+    "where": [
+      "tools/validators/rollup_daemon.py"
+    ]
+  },
+  "ROS2_URL": {
+    "default": "http://sim-orchestrator-ros2:18025",
+    "where": [
+      "services/sim_orchestrator/adapters/bridge/settings.py"
+    ]
+  },
+  "S3_BUCKET": {
+    "default": null,
+    "where": [
+      "services/sim_orchestrator/adapters/bridge/artifacts.py",
+      "services/sim_orchestrator/adapters/bridge/settings.py"
+    ]
+  },
+  "S3_ENDPOINT": {
+    "default": null,
+    "where": [
+      "services/sim_orchestrator/adapters/bridge/settings.py"
+    ]
+  },
+  "S3_PREFIX": {
+    "default": "artifacts/",
+    "where": [
+      "services/sim_orchestrator/adapters/bridge/artifacts.py",
+      "services/sim_orchestrator/adapters/bridge/settings.py"
+    ]
+  },
+  "SEALS_OK": {
+    "default": "1",
+    "where": [
+      "apps/controller/fsm.py"
+    ]
+  },
+  "SENSORSD_URL": {
+    "default": "http://app_sensorsd:18003",
+    "where": [
+      "defaults",
+      "libs/sensors/client.py",
+      "services/api_gateway/main.py",
+      "services/api_gateway/sensors_mag_api.py"
+    ]
+  },
+  "SENSORSD_WS_URL": {
+    "default": "ws://localhost:8078/ws/position",
+    "where": [
+      "libs/sensors/client.py"
+    ]
+  },
+  "SENSOR_STALE_AFTER_MS": {
+    "default": "3000",
+    "where": [
+      "libs/sensors/client.py",
+      "services/autopilot/safety.py"
+    ]
+  },
+  "SHT31_ADDR": {
+    "default": "0x44",
+    "where": [
+      "libs/sensors/th.py"
+    ]
+  },
+  "SIM_URL": {
+    "default": "http://sim_orchestrator:8000",
+    "where": [
+      "defaults",
+      "services/api_gateway/main.py"
+    ]
+  },
+  "SOC": {
+    "default": "50",
+    "where": [
+      "apps/controller/deps.py"
+    ]
+  },
+  "SOC_MIN": {
+    "default": "25",
+    "where": [
+      "apps/controller/deps.py"
+    ]
+  },
+  "SONAR_ACTIVE": {
+    "default": "",
+    "where": [
+      "tools/ci/update_badges.py"
+    ]
+  },
+  "SONAR_ORG": {
+    "default": "",
+    "where": [
+      "tools/ci/update_badges.py"
+    ]
+  },
+  "SONAR_PROJECT_KEY": {
+    "default": "",
+    "where": [
+      "tools/ci/update_badges.py"
+    ]
+  },
+  "STRICT_READY_QGIS": {
+    "default": "true",
+    "where": [
+      "services/sim_orchestrator/adapters/bridge/settings.py"
+    ]
+  },
+  "SVC_HEALTH_MAP": {
+    "default": "",
+    "where": [
+      "services/api_gateway/svc_proxy.py"
+    ]
+  },
+  "TARGET_DEPTH_M": {
+    "default": "0",
+    "where": [
+      "apps/controller/fsm.py"
+    ]
+  },
+  "TELEMETRY_ENABLED": {
+    "default": "true",
+    "where": [
+      "libs/config/loader.py"
+    ]
+  },
+  "TELEM_URL": {
+    "default": "http://telem_ingest:8000",
+    "where": [
+      "defaults",
+      "services/api_gateway/main.py"
+    ]
+  },
+  "TEMP_C": {
+    "default": "25.0",
+    "where": [
+      "apps/healthd/main.py"
+    ]
+  },
+  "TH_BACKEND": {
+    "default": null,
+    "where": [
+      "libs/sensors/th.py"
+    ]
+  },
+  "TIMESERIES_POOL_SIZE": {
+    "default": "10",
+    "where": [
+      "services/timeseriesd/db.py"
+    ]
+  },
+  "TIMESERIES_SSLMODE": {
+    "default": "prefer",
+    "where": [
+      "services/timeseriesd/db.py"
+    ]
+  },
+  "TIMESERIES_URL": {
+    "default": "postgresql://ts:ts@service_timeseriesdb:5432/tsdb",
+    "where": [
+      "libs/health/probes.py",
+      "libs/ml/feature_store.py",
+      "libs/reports/engine.py",
+      "services/timeseriesd/db.py",
+      "services/timeseriesd/derived_metrics.py",
+      "services/timeseriesd/timeseriesd_boot.py",
+      "tools/nereus.py"
+    ]
+  },
+  "TLS_CA": {
+    "default": null,
+    "where": [
+      "libs/security/keystore.py"
+    ]
+  },
+  "TLS_CA_CERT": {
+    "default": null,
+    "where": [
+      "services/sim_orchestrator/adapters/bridge/adapters.py"
+    ]
+  },
+  "TLS_CERT": {
+    "default": null,
+    "where": [
+      "libs/security/keystore.py"
+    ]
+  },
+  "TLS_CLIENT_CERT": {
+    "default": null,
+    "where": [
+      "services/sim_orchestrator/adapters/bridge/adapters.py"
+    ]
+  },
+  "TLS_CLIENT_KEY": {
+    "default": null,
+    "where": [
+      "services/sim_orchestrator/adapters/bridge/adapters.py"
+    ]
+  },
+  "TLS_KEY": {
+    "default": null,
+    "where": [
+      "libs/security/keystore.py"
+    ]
+  },
+  "TPM_SIM": {
+    "default": null,
+    "where": [
+      "libs/security/keystore.py"
+    ]
+  },
+  "TS_HEALTH_INTERVAL_SEC": {
+    "default": "15",
+    "where": [
+      "services/timeseriesd/timeseriesd_boot.py"
+    ]
+  },
+  "TS_INDEXES_CONFIG": {
+    "default": "data/configs/ts_indexes.yml",
+    "where": [
+      "tools/timeseries_migrate.py"
+    ]
+  },
+  "TS_METRICS_PORT": {
+    "default": "9108",
+    "where": [
+      "services/timeseriesd/timeseriesd_boot.py"
+    ]
+  },
+  "TS_TABLE": {
+    "default": "telemetry",
+    "where": [
+      "libs/reports/engine.py",
+      "tools/nereus.py"
+    ]
+  },
+  "TS_URL": {
+    "default": "http://timeseriesd:8000",
+    "where": [
+      "defaults",
+      "services/api_gateway/main.py"
+    ]
+  },
+  "USE_ROS": {
+    "default": "0",
+    "where": [
+      "defaults",
+      "services/ia/ros_handler.py"
+    ]
+  },
+  "USE_SIMULATION": {
+    "default": "false",
+    "where": [
+      "libs/env/runtime.py"
+    ]
+  },
+  "VERSION": {
+    "default": "",
+    "where": [
+      "libs/health/probes.py"
+    ]
+  },
+  "VIBRATION_G": {
+    "default": "0.1",
+    "where": [
+      "apps/healthd/main.py"
+    ]
+  },
+  "WEBHOOK_RETRIES": {
+    "default": "2",
+    "where": [
+      "services/sim_orchestrator/adapters/ros2/sim_orchestrator_ros2/fastapi_main.py"
+    ]
+  },
+  "WEBHOOK_SECRET": {
+    "default": "",
+    "where": [
+      "services/sim_orchestrator/adapters/ros2/sim_orchestrator_ros2/fastapi_main.py"
+    ]
+  },
+  "WEBHOOK_TIMEOUT": {
+    "default": "5",
+    "where": [
+      "services/sim_orchestrator/adapters/ros2/sim_orchestrator_ros2/fastapi_main.py"
+    ]
+  },
+  "WEBHOOK_URL": {
+    "default": null,
+    "where": [
+      "services/sim_orchestrator/adapters/ros2/sim_orchestrator_ros2/fastapi_main.py"
+    ]
+  }
+}

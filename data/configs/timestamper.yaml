@@ -1,0 +1,8 @@
+enabled: true
+secret_b64url: dHNfZGVtby1IUkFORC1ISU1BQzI1Ng
+chain_path: data/integrity/secure_chain.log
+anchor: manifest_signature
+rotation:
+  max_lines: 5000
+  archive_dir: data/integrity/archive
+backup_index: data/integrity/archive/index.json

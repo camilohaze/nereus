@@ -1,0 +1,6 @@
+version: 1
+features:
+  - hour
+  - dow
+  - vbatt_v
+  - soc_pct

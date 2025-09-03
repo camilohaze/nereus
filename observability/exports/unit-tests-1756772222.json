@@ -1,0 +1,23 @@
+{
+  "summary": {
+    "total": 80,
+    "passed": 20,
+    "failed": 56,
+    "skipped": 4
+  },
+  "notes": {
+    "skips": "integration dirs and HTTP-based tests are excluded in unit profile",
+    "added_configs": [
+      "data/configs/routing_costs.yaml",
+      "data/configs/eco_route.yaml",
+      "data/configs/telemetry_sign.yaml"
+    ],
+    "fixes": [
+      "future-import order in main.py",
+      "selfcheck defaults",
+      "eco_route safe weights",
+      "QoS monotonic window",
+      "validators obey profile=unit"
+    ]
+  }
+}

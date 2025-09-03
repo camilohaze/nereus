@@ -1,0 +1,9 @@
+enabled: true
+priorities:
+  control:   {qos: high,   retry: 3, compress: false}
+  health:    {qos: high,   retry: 2, compress: true}
+  telemetry: {qos: normal, retry: 2, compress: true}
+  payload:   {qos: low,    retry: 1, compress: true}
+links_order: [lte,lora,vhf]
+dtn: {enabled: true, bundle_size_kb: 256, max_delay_s: 600, storage: "/data/dtn_store"}
+compression: {algorithm: zstd, level: 6}

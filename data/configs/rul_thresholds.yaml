@@ -1,0 +1,14 @@
+
+enabled: true
+components:
+  battery:
+    warn: 0.75     # SOH
+    crit: 0.60
+  motor:
+    temp_c_warn: 85
+    temp_c_crit: 95
+    vibration_g_warn: 1.5
+    vibration_g_crit: 2.5
+  turbines:
+    rpm_drop_pct_warn: 15
+    rpm_drop_pct_crit: 30

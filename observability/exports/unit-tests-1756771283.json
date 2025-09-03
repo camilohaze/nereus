@@ -1,0 +1,908 @@
+{
+  "summary": {
+    "total": 136,
+    "passed": 18,
+    "failed": 118
+  },
+  "results": [
+    {
+      "file": "tests/test_eamo_policy.py",
+      "test": "test_policy_basic",
+      "ok": false,
+      "time_s": 0.0001,
+      "error": "[Errno 2] No such file or directory: 'data/configs/energy_policies.yaml'"
+    },
+    {
+      "file": "tests/test_comms_policy.py",
+      "test": "test_comms_apply",
+      "ok": false,
+      "time_s": 0.0,
+      "error": "[Errno 2] No such file or directory: 'data/configs/comms_policy.yaml'"
+    },
+    {
+      "file": "tests/test_geofence_v2.py",
+      "test": "test_geo_rules",
+      "ok": false,
+      "time_s": 0.0,
+      "error": "[Errno 2] No such file or directory: 'data/configs/geofence_rules.yaml'"
+    },
+    {
+      "file": "tests/test_rul_alerts.py",
+      "test": "test_rul",
+      "ok": false,
+      "time_s": 0.0,
+      "error": "[Errno 2] No such file or directory: 'data/configs/rul_thresholds.yaml'"
+    },
+    {
+      "file": "tests/test_autocalibration_flow.py",
+      "test": "test_calib",
+      "ok": false,
+      "time_s": 0.0,
+      "error": "[Errno 2] No such file or directory: 'data/configs/sensor_calibration.yaml'"
+    },
+    {
+      "file": "tests/test_offline_tiles_nav.py",
+      "test": "test_tiles",
+      "ok": false,
+      "time_s": 0.0,
+      "error": "data/maps/sample.mbtiles"
+    },
+    {
+      "file": "tests/test_meteo_route_costs.py",
+      "test": "test_cost_fields_basic",
+      "ok": false,
+      "time_s": 0.0,
+      "error": "[Errno 2] No such file or directory: 'data/configs/routing_costs.yaml'"
+    },
+    {
+      "file": "tests/test_replay_determinism.py",
+      "test": "test_delta_encode_decode",
+      "ok": true,
+      "time_s": 0.0001
+    },
+    {
+      "file": "tests/test_sensor_failover_graph.py",
+      "test": "test_graph_failover",
+      "ok": false,
+      "time_s": 0.0,
+      "error": "[Errno 2] No such file or directory: 'data/configs/fusion_graph.yaml'"
+    },
+    {
+      "file": "tests/test_regen_pid_limits.py",
+      "test": "test_pid_and_thermal",
+      "ok": false,
+      "time_s": 0.0,
+      "error": "[Errno 2] No such file or directory: 'data/configs/regen_pid.yaml'"
+    },
+    {
+      "file": "tests/test_mcu_qos_negotiation.py",
+      "test": "test_qos",
+      "ok": false,
+      "time_s": 0.0,
+      "error": "[Errno 2] No such file or directory: 'data/configs/mcu_caps.yaml'"
+    },
+    {
+      "file": "tests/test_model_canary_swap.py",
+      "test": "test_canary_and_rollback",
+      "ok": false,
+      "time_s": 0.0,
+      "error": "[Errno 2] No such file or directory: 'data/configs/model_manager.json'"
+    },
+    {
+      "file": "tests/test_comms_fec.py",
+      "test": "test_fec_xor",
+      "ok": false,
+      "time_s": 0.0,
+      "error": "[Errno 2] No such file or directory: 'data/configs/comms_fec.yaml'"
+    },
+    {
+      "file": "tests/test_multiobjective_planner.py",
+      "test": "test_multiobj_score",
+      "ok": false,
+      "time_s": 0.0,
+      "error": "[Errno 2] No such file or directory: 'data/configs/router_multiobj.yaml'"
+    },
+    {
+      "file": "tests/test_link_adapt.py",
+      "test": "test_snr_profiles",
+      "ok": false,
+      "time_s": 0.0,
+      "error": "[Errno 2] No such file or directory: 'data/configs/link_adapt.yaml'"
+    },
+    {
+      "file": "tests/test_slam_loop_closure.py",
+      "test": "test_loop_closure_similarity",
+      "ok": false,
+      "time_s": 0.0,
+      "error": ""
+    },
+    {
+      "file": "tests/test_gateway_security_policy.py",
+      "test": "test_jwt_and_ratelimit",
+      "ok": false,
+      "time_s": 0.0,
+      "error": "[Errno 2] No such file or directory: 'data/configs/api_security.yaml'"
+    },
+    {
+      "file": "tests/test_slam_loop_persistence.py",
+      "test": "test_loop_persist",
+      "ok": false,
+      "time_s": 0.0005,
+      "error": ""
+    },
+    {
+      "file": "tests/test_retransmit_policy.py",
+      "test": "test_dual_links",
+      "ok": false,
+      "time_s": 0.0,
+      "error": "[Errno 2] No such file or directory: 'data/configs/retransmit_policy.yaml'"
+    },
+    {
+      "file": "tests/test_crypto_audit.py",
+      "test": "test_manifest_sign_verify",
+      "ok": false,
+      "time_s": 0.0,
+      "error": "[Errno 2] No such file or directory: 'data/configs/integrity_hmac.yaml'"
+    },
+    {
+      "file": "tests/test_slam_loop_capsule_persist.py",
+      "test": "test_capsule_persist_paths",
+      "ok": false,
+      "time_s": 0.0,
+      "error": "[Errno 2] No such file or directory: 'data/configs/slam_loop.yaml'"
+    },
+    {
+      "file": "tests/test_telemetry_sign_e2e.py",
+      "test": "test_sign_verify",
+      "ok": false,
+      "time_s": 0.0,
+      "error": "[Errno 2] No such file or directory: 'data/configs/telemetry_sign.yaml'"
+    },
+    {
+      "file": "tests/test_fail_silent_policy.py",
+      "test": "test_fail_silent_nav_ap",
+      "ok": false,
+      "time_s": 0.0,
+      "error": "[Errno 2] No such file or directory: 'data/configs/fail_silent.yaml'"
+    },
+    {
+      "file": "tests/test_slam_rotation_compaction.py",
+      "test": "test_rotation_compaction",
+      "ok": false,
+      "time_s": 0.0,
+      "error": "[Errno 2] No such file or directory: 'data/configs/slam_loop.yaml'"
+    },
+    {
+      "file": "tests/test_telemetry_keys_rotation.py",
+      "test": "test_kid_rotation",
+      "ok": false,
+      "time_s": 0.0,
+      "error": "[Errno 2] No such file or directory: 'data/configs/telemetry_sign.yaml'"
+    },
+    {
+      "file": "tests/test_fail_silent_counters.py",
+      "test": "test_counters",
+      "ok": false,
+      "time_s": 0.0,
+      "error": "[Errno 2] No such file or directory: 'data/configs/fail_silent.yaml'"
+    },
+    {
+      "file": "tests/test_key_rotation_scheduler.py",
+      "test": "test_rotation_cycles",
+      "ok": false,
+      "time_s": 0.0,
+      "error": "[Errno 2] No such file or directory: 'data/configs/telemetry_sign.yaml'"
+    },
+    {
+      "file": "tests/test_crypto_audit_runner.py",
+      "test": "test_runner_executes",
+      "ok": false,
+      "time_s": 0.0,
+      "error": "[Errno 2] No such file or directory: 'data/configs/integrity_hmac.yaml'"
+    },
+    {
+      "file": "tests/test_energy_simulator.py",
+      "test": "test_simulator_basic",
+      "ok": false,
+      "time_s": 0.0,
+      "error": "[Errno 2] No such file or directory: 'data/configs/routing_costs.yaml'"
+    },
+    {
+      "file": "tests/test_energy_multiday_planner.py",
+      "test": "test_multiday_basic",
+      "ok": false,
+      "time_s": 0.0001,
+      "error": "[Errno 2] No such file or directory: 'data/configs/energy_planner.yaml'"
+    },
+    {
+      "file": "tests/test_key_rotation_grace.py",
+      "test": "test_grace_accepts_prev_kid",
+      "ok": false,
+      "time_s": 0.0,
+      "error": "[Errno 2] No such file or directory: 'data/configs/telemetry_sign.yaml'"
+    },
+    {
+      "file": "tests/test_observability_dashboard.py",
+      "test": "test_dashboard_basic",
+      "ok": false,
+      "time_s": 0.0,
+      "error": "[Errno 2] No such file or directory: 'data/configs/integrity_hmac.yaml'"
+    },
+    {
+      "file": "tests/test_eco_route_planner.py",
+      "test": "test_eco_pick",
+      "ok": false,
+      "time_s": 0.0,
+      "error": "[Errno 2] No such file or directory: 'data/configs/eco_route.yaml'"
+    },
+    {
+      "file": "tests/test_key_health_alarms.py",
+      "test": "test_health_schema",
+      "ok": false,
+      "time_s": 0.0,
+      "error": "[Errno 2] No such file or directory: 'data/configs/key_health.yaml'"
+    },
+    {
+      "file": "tests/test_gateway_internal_obs.py",
+      "test": "test_internal_endpoint_signature",
+      "ok": false,
+      "time_s": 0.0,
+      "error": "[Errno 2] No such file or directory: 'data/configs/api_security.yaml'"
+    },
+    {
+      "file": "tests/test_energy_simulator_segmented.py",
+      "test": "test_segmented_env",
+      "ok": false,
+      "time_s": 0.0,
+      "error": "[Errno 2] No such file or directory: 'data/configs/routing_costs.yaml'"
+    },
+    {
+      "file": "tests/test_eco_route_segmented.py",
+      "test": "test_eco_segmented_pick",
+      "ok": false,
+      "time_s": 0.0422,
+      "error": "[Errno 2] No such file or directory: 'data/configs/eco_route.yaml'"
+    },
+    {
+      "file": "tests/test_key_health_alerts.py",
+      "test": "__import__",
+      "ok": false,
+      "error": "cannot import name 'publish_alert_envelope' from 'services.telem_ingest.main' (/mnt/data/nereus_1963_test/services/telem_ingest/main.py)"
+    },
+    {
+      "file": "tests/test_gateway_selfcheck.py",
+      "test": "test_selfcheck_signature",
+      "ok": false,
+      "time_s": 0.0,
+      "error": "[Errno 2] No such file or directory: 'data/configs/api_security.yaml'"
+    },
+    {
+      "file": "tests/test_energy_feedback_ecoroute.py",
+      "test": "test_feedback_factor_affects_weight",
+      "ok": false,
+      "time_s": 0.0001,
+      "error": "[Errno 2] No such file or directory: 'data/configs/energy_feedback.yaml'"
+    },
+    {
+      "file": "tests/test_observability_correlation.py",
+      "test": "test_corr_runs",
+      "ok": true,
+      "time_s": 0.0
+    },
+    {
+      "file": "tests/test_timestamper_chain.py",
+      "test": "test_stamp_chain",
+      "ok": false,
+      "time_s": 0.0,
+      "error": "[Errno 2] No such file or directory: 'data/configs/timestamper.yaml'"
+    },
+    {
+      "file": "tests/test_energy_calibration_profiles.py",
+      "test": "test_calibrator_applies_overrides",
+      "ok": false,
+      "time_s": 0.0,
+      "error": "[Errno 2] No such file or directory: 'data/configs/energy_profiles.yaml'"
+    },
+    {
+      "file": "tests/test_ecoroute_online_realtime.py",
+      "test": "test_online_realtime_path",
+      "ok": false,
+      "time_s": 0.0001,
+      "error": "[Errno 2] No such file or directory: 'data/configs/eco_route.yaml'"
+    },
+    {
+      "file": "tests/test_gateway_secops.py",
+      "test": "test_secops_signature",
+      "ok": true,
+      "time_s": 0.0001
+    },
+    {
+      "file": "tests/test_timestamper_rotate_backup.py",
+      "test": "test_rotate_creates_archive",
+      "ok": false,
+      "time_s": 0.0,
+      "error": "[Errno 2] No such file or directory: 'data/configs/timestamper.yaml'"
+    },
+    {
+      "file": "tests/test_secops_export.py",
+      "test": "test_export_exists",
+      "ok": false,
+      "time_s": 0.0001,
+      "error": "[Errno 2] No such file or directory: 'data/configs/timestamper.yaml'"
+    },
+    {
+      "file": "tests/test_nogo_adapter_passthrough.py",
+      "test": "test_nogo_adapter_passthrough",
+      "ok": false,
+      "time_s": 0.0,
+      "error": "[Errno 2] No such file or directory: 'data/configs/nogo_adapter.yaml'"
+    },
+    {
+      "file": "tests/test_route_explain.py",
+      "test": "test_explain_basic",
+      "ok": false,
+      "time_s": 0.0,
+      "error": "[Errno 2] No such file or directory: 'data/configs/eco_route.yaml'"
+    },
+    {
+      "file": "tests/test_config_ledger.py",
+      "test": "test_ledger_cycle",
+      "ok": false,
+      "time_s": 0.0,
+      "error": "[Errno 2] No such file or directory: 'data/configs/config_ledger.yaml'"
+    },
+    {
+      "file": "tests/test_sentinel.py",
+      "test": "test_sentinel_flags_soc",
+      "ok": false,
+      "time_s": 0.0,
+      "error": "[Errno 2] No such file or directory: 'data/configs/sentinel.yaml'"
+    },
+    {
+      "file": "tests/test_qos_policy.py",
+      "test": "test_qos_limits_and_ds",
+      "ok": false,
+      "time_s": 0.0,
+      "error": "[Errno 2] No such file or directory: 'data/configs/telemetry_qos.yaml'"
+    },
+    {
+      "file": "tests/test_ota_manager.py",
+      "test": "test_ota_stage_activate_validate",
+      "ok": false,
+      "time_s": 0.0003,
+      "error": "[Errno 2] No such file or directory: 'data/configs/ota.yaml'"
+    },
+    {
+      "file": "tests/apps/controller/test_alert_action.py",
+      "test": "test_alert_action_ok",
+      "ok": false,
+      "time_s": 0.0,
+      "error": "test_alert_action_ok() missing 1 required positional argument: 'monkeypatch'"
+    },
+    {
+      "file": "tests/apps/controller/test_alert_action_auth.py",
+      "test": "test_alert_action_auth_and_flag",
+      "ok": false,
+      "time_s": 0.0,
+      "error": "test_alert_action_auth_and_flag() missing 1 required positional argument: 'monkeypatch'"
+    },
+    {
+      "file": "tests/contract/test_routes_unique.py",
+      "test": "test_routes_unique",
+      "ok": true,
+      "time_s": 0.0018
+    },
+    {
+      "file": "tests/integration/test_ais_http.py",
+      "test": "__import__",
+      "ok": false,
+      "error": "cannot import name 'load_model' from 'libs.ml.registry' (/mnt/data/nereus_1963_test/libs/ml/registry.py)"
+    },
+    {
+      "file": "tests/integration/test_alerts_http.py",
+      "test": "__import__",
+      "ok": false,
+      "error": "name 'app' is not defined"
+    },
+    {
+      "file": "tests/integration/test_api_gateway_abac_negative.py",
+      "test": "__import__",
+      "ok": false,
+      "error": "from __future__ imports must occur at the beginning of the file (main.py, line 2)"
+    },
+    {
+      "file": "tests/integration/test_api_gateway_alerts_hook_policy.py",
+      "test": "__import__",
+      "ok": false,
+      "error": "from __future__ imports must occur at the beginning of the file (main.py, line 2)"
+    },
+    {
+      "file": "tests/integration/test_api_gateway_dashboard_alerts.py",
+      "test": "__import__",
+      "ok": false,
+      "error": "from __future__ imports must occur at the beginning of the file (main.py, line 2)"
+    },
+    {
+      "file": "tests/integration/test_api_gateway_energy.py",
+      "test": "__import__",
+      "ok": false,
+      "error": "from __future__ imports must occur at the beginning of the file (main.py, line 2)"
+    },
+    {
+      "file": "tests/integration/test_api_gateway_energy_routes.py",
+      "test": "__import__",
+      "ok": false,
+      "error": "from __future__ imports must occur at the beginning of the file (main.py, line 2)"
+    },
+    {
+      "file": "tests/integration/test_api_gateway_energy_status.py",
+      "test": "__import__",
+      "ok": false,
+      "error": "from __future__ imports must occur at the beginning of the file (main.py, line 2)"
+    },
+    {
+      "file": "tests/integration/test_api_gateway_energy_ws.py",
+      "test": "__import__",
+      "ok": false,
+      "error": "from __future__ imports must occur at the beginning of the file (main.py, line 2)"
+    },
+    {
+      "file": "tests/integration/test_api_gateway_nats_optional.py",
+      "test": "__import__",
+      "ok": false,
+      "error": "from __future__ imports must occur at the beginning of the file (main.py, line 2)"
+    },
+    {
+      "file": "tests/integration/test_api_gateway_preflight.py",
+      "test": "__import__",
+      "ok": false,
+      "error": "from __future__ imports must occur at the beginning of the file (main.py, line 2)"
+    },
+    {
+      "file": "tests/integration/test_api_gateway_routes_policy.py",
+      "test": "__import__",
+      "ok": false,
+      "error": "from __future__ imports must occur at the beginning of the file (main.py, line 2)"
+    },
+    {
+      "file": "tests/integration/test_api_gateway_routes_policy_presets.py",
+      "test": "__import__",
+      "ok": false,
+      "error": "from __future__ imports must occur at the beginning of the file (main.py, line 2)"
+    },
+    {
+      "file": "tests/integration/test_api_gateway_routes_unified.py",
+      "test": "__import__",
+      "ok": false,
+      "error": "from __future__ imports must occur at the beginning of the file (main.py, line 2)"
+    },
+    {
+      "file": "tests/integration/test_api_gateway_routes_unified_weights.py",
+      "test": "__import__",
+      "ok": false,
+      "error": "from __future__ imports must occur at the beginning of the file (main.py, line 2)"
+    },
+    {
+      "file": "tests/integration/test_api_gateway_svc_proxy.py",
+      "test": "__import__",
+      "ok": false,
+      "error": "from __future__ imports must occur at the beginning of the file (main.py, line 2)"
+    },
+    {
+      "file": "tests/integration/test_controller_http.py",
+      "test": "test_controller_health",
+      "ok": false,
+      "time_s": 0.0044,
+      "error": ""
+    },
+    {
+      "file": "tests/integration/test_controller_preflight_http.py",
+      "test": "test_controller_preflight_ok",
+      "ok": false,
+      "time_s": 0.0393,
+      "error": ""
+    },
+    {
+      "file": "tests/integration/test_derived_metrics_exporter_http.py",
+      "test": "__import__",
+      "ok": false,
+      "error": "No module named 'services.derived_metrics_exporter'"
+    },
+    {
+      "file": "tests/integration/test_dtn_http.py",
+      "test": "test_dtn_health",
+      "ok": false,
+      "time_s": 0.0028,
+      "error": "401: gateway auth required"
+    },
+    {
+      "file": "tests/integration/test_forecast_http.py",
+      "test": "test_forecast_health",
+      "ok": false,
+      "time_s": 0.0024,
+      "error": "401: gateway auth required"
+    },
+    {
+      "file": "tests/integration/test_geofence_edit_http.py",
+      "test": "__import__",
+      "ok": false,
+      "error": "No module named 'services.geofence_edit'"
+    },
+    {
+      "file": "tests/integration/test_geofence_http.py",
+      "test": "test_geofence_health",
+      "ok": false,
+      "time_s": 0.0022,
+      "error": "401: gateway auth required"
+    },
+    {
+      "file": "tests/integration/test_hil_http.py",
+      "test": "test_hil_health",
+      "ok": false,
+      "time_s": 0.0024,
+      "error": "401: gateway auth required"
+    },
+    {
+      "file": "tests/integration/test_metrics_endpoints.py",
+      "test": "test_metrics_controller",
+      "ok": false,
+      "time_s": 0.0033,
+      "error": ""
+    },
+    {
+      "file": "tests/integration/test_metrics_endpoints.py",
+      "test": "test_metrics_forecast",
+      "ok": false,
+      "time_s": 0.0032,
+      "error": "401: gateway auth required"
+    },
+    {
+      "file": "tests/integration/test_metrics_endpoints.py",
+      "test": "test_metrics_geofence",
+      "ok": false,
+      "time_s": 0.0021,
+      "error": "401: gateway auth required"
+    },
+    {
+      "file": "tests/integration/test_metrics_endpoints.py",
+      "test": "test_metrics_geofence_edit",
+      "ok": false,
+      "time_s": 0.0002,
+      "error": "No module named 'services.geofence_edit'"
+    },
+    {
+      "file": "tests/integration/test_metrics_endpoints.py",
+      "test": "test_metrics_ml_inference",
+      "ok": false,
+      "time_s": 0.0001,
+      "error": "No module named 'services.ml_inference'"
+    },
+    {
+      "file": "tests/integration/test_metrics_endpoints.py",
+      "test": "test_metrics_payloadd",
+      "ok": false,
+      "time_s": 0.0006,
+      "error": "name 'app' is not defined"
+    },
+    {
+      "file": "tests/integration/test_metrics_endpoints.py",
+      "test": "test_metrics_route_planner_multi",
+      "ok": false,
+      "time_s": 0.0001,
+      "error": "No module named 'services.route_planner_multi'"
+    },
+    {
+      "file": "tests/integration/test_metrics_endpoints.py",
+      "test": "test_metrics_route_planner_qgis",
+      "ok": false,
+      "time_s": 0.0001,
+      "error": "No module named 'services.route_planner_qgis'"
+    },
+    {
+      "file": "tests/integration/test_metrics_endpoints.py",
+      "test": "test_metrics_vision_markersd",
+      "ok": false,
+      "time_s": 0.0024,
+      "error": "401: gateway auth required"
+    },
+    {
+      "file": "tests/integration/test_ml_inference_http.py",
+      "test": "__import__",
+      "ok": false,
+      "error": "No module named 'services.ml_inference'"
+    },
+    {
+      "file": "tests/integration/test_observability_http.py",
+      "test": "test_observability_health",
+      "ok": false,
+      "time_s": 0.0027,
+      "error": "401: gateway auth required"
+    },
+    {
+      "file": "tests/integration/test_payloadd_http.py",
+      "test": "__import__",
+      "ok": false,
+      "error": "name 'app' is not defined"
+    },
+    {
+      "file": "tests/integration/test_replay_http.py",
+      "test": "test_replay_health",
+      "ok": false,
+      "time_s": 0.0026,
+      "error": "401: gateway auth required"
+    },
+    {
+      "file": "tests/integration/test_route_planner_multi_http.py",
+      "test": "__import__",
+      "ok": false,
+      "error": "No module named 'services.route_planner_multi'"
+    },
+    {
+      "file": "tests/integration/test_route_planner_qgis_http.py",
+      "test": "__import__",
+      "ok": false,
+      "error": "No module named 'services.route_planner_qgis'"
+    },
+    {
+      "file": "tests/integration/test_sensorsd_http.py",
+      "test": "__import__",
+      "ok": false,
+      "error": "from __future__ imports must occur at the beginning of the file (main.py, line 3)"
+    },
+    {
+      "file": "tests/integration/test_sim_orchestrator_bridge_http.py",
+      "test": "__import__",
+      "ok": false,
+      "error": "No module named 'services.sim_orchestrator_bridge'"
+    },
+    {
+      "file": "tests/integration/test_sim_orchestrator_ros2_http.py",
+      "test": "__import__",
+      "ok": false,
+      "error": "No module named 'services.sim_orchestrator_ros2'"
+    },
+    {
+      "file": "tests/integration/test_timeseriesd_http.py",
+      "test": "test_timeseriesd_health",
+      "ok": false,
+      "time_s": 0.0507,
+      "error": "401: gateway auth required"
+    },
+    {
+      "file": "tests/integration/test_vision_markersd_http.py",
+      "test": "test_vision_markersd_health",
+      "ok": false,
+      "time_s": 0.0031,
+      "error": "401: gateway auth required"
+    },
+    {
+      "file": "tests/integration/test_energyd_ready.py",
+      "test": "__import__",
+      "ok": false,
+      "error": "name 'app' is not defined"
+    },
+    {
+      "file": "tests/integration/test_healthd_ready.py",
+      "test": "__import__",
+      "ok": false,
+      "error": "name 'app' is not defined"
+    },
+    {
+      "file": "tests/integration/test_e2e_nav_autopilot_ia.py",
+      "test": "test_e2e_nav_autopilot_ia",
+      "ok": false,
+      "time_s": 0.0,
+      "error": "test_e2e_nav_autopilot_ia() missing 1 required positional argument: 'monkeypatch'"
+    },
+    {
+      "file": "tests/integration/test_ros_optional_imports.py",
+      "test": "test_ros_handler_optional_import",
+      "ok": true,
+      "time_s": 0.0
+    },
+    {
+      "file": "tests/integration/test_gateway_proxy.py",
+      "test": "test_gateway_prefix_proxy_forwards",
+      "ok": false,
+      "time_s": 0.0,
+      "error": "test_gateway_prefix_proxy_forwards() missing 1 required positional argument: 'monkeypatch'"
+    },
+    {
+      "file": "tests/integration/test_gateway_throttle.py",
+      "test": "__import__",
+      "ok": false,
+      "error": "from __future__ imports must occur at the beginning of the file (main.py, line 2)"
+    },
+    {
+      "file": "tests/integration/test_gateway_unknown_prefix.py",
+      "test": "__import__",
+      "ok": false,
+      "error": "from __future__ imports must occur at the beginning of the file (main.py, line 2)"
+    },
+    {
+      "file": "tests/integration/test_gateway_jwt.py",
+      "test": "__import__",
+      "ok": false,
+      "error": "from __future__ imports must occur at the beginning of the file (main.py, line 2)"
+    },
+    {
+      "file": "tests/integration/test_services_internal_guard.py",
+      "test": "test_app_requires_internal_header_navstack",
+      "ok": false,
+      "time_s": 0.0035,
+      "error": "401: gateway auth required"
+    },
+    {
+      "file": "tests/integration/test_services_internal_guard.py",
+      "test": "test_service_requires_internal_header_ia",
+      "ok": false,
+      "time_s": 0.0,
+      "error": "test_service_requires_internal_header_ia() missing 1 required positional argument: 'monkeypatch'"
+    },
+    {
+      "file": "tests/integration/test_gateway_planner_prefix.py",
+      "test": "__import__",
+      "ok": false,
+      "error": "from __future__ imports must occur at the beginning of the file (main.py, line 2)"
+    },
+    {
+      "file": "tests/integration/test_planner_router_qgis_multi.py",
+      "test": "test_qgis_route_fallback_to_multi",
+      "ok": false,
+      "time_s": 0.0,
+      "error": "test_qgis_route_fallback_to_multi() missing 1 required positional argument: 'monkeypatch'"
+    },
+    {
+      "file": "tests/smoke/test_internal_urls.py",
+      "test": "test_internal_hosts_reachable",
+      "ok": false,
+      "time_s": 0.0022,
+      "error": "Unreachable internal services: {'PYTHON_GET_PIP_URL': \"https://github.com/pypa/get-pip/raw/dbf0c85f76fb6e1ab42aa672ffca6f0a675d9ee4/public/get-pip.py :: HTTPSConnectionPool(host='github.com', port=443): Max retries exceeded with url: /pypa/get-pip/raw/dbf0c85f76fb6e1ab42aa672ffca6f0a675d9ee4/public/get-pip.py (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7ed1a747a6e0>: Failed to establish a new connection: [Errno -3] Temporary failure in name resolution'))\"}"
+    },
+    {
+      "file": "tests/smoke/test_gateway_prefixes.py",
+      "test": "test_gateway_prefixes_reachable",
+      "ok": false,
+      "time_s": 0.0027,
+      "error": "Unreachable gateway prefixes: {'github.com': \"HTTPConnectionPool(host='api_gateway', port=8000): Max retries exceeded with url: /github.com/ (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7ed1a747a860>: Failed to establish a new connection: [Errno -3] Temporary failure in name resolution'))\", 'router_planner': \"HTTPConnectionPool(host='api_gateway', port=8000): Max retries exceeded with url: /router_planner/ (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7ed1a6d058e0>: Failed to establish a new connection: [Errno -3] Temporary failure in name resolution'))\"}"
+    },
+    {
+      "file": "tests/system/test_imports_and_entrypoints.py",
+      "test": "test_apps_have_main_and_importable",
+      "ok": true,
+      "time_s": 0.0004
+    },
+    {
+      "file": "tests/system/test_imports_and_entrypoints.py",
+      "test": "test_services_have_main_and_importable",
+      "ok": true,
+      "time_s": 0.0007
+    },
+    {
+      "file": "tests/system/test_env_sample.py",
+      "test": "test_env_sample_covers_all_vars",
+      "ok": false,
+      "time_s": 0.5855,
+      "error": "El validador falló: ver salida arriba"
+    },
+    {
+      "file": "tests/system/test_no_deprecated_env_vars.py",
+      "test": "test_no_deprecated_env_vars",
+      "ok": true,
+      "time_s": 0.5871
+    },
+    {
+      "file": "tests/system/test_env_url_whitelist.py",
+      "test": "test_canonical_url_whitelist",
+      "ok": true,
+      "time_s": 0.3886
+    },
+    {
+      "file": "tests/system/test_sync_env_whitelist.py",
+      "test": "test_sync_env_whitelist",
+      "ok": false,
+      "time_s": 0.0599,
+      "error": ""
+    },
+    {
+      "file": "tests/system/test_env_orphans.py",
+      "test": "test_env_orphans",
+      "ok": false,
+      "time_s": 0.9596,
+      "error": ""
+    },
+    {
+      "file": "tests/unit/test_alerts_logic_decide.py",
+      "test": "test_decide_policy_basic",
+      "ok": true,
+      "time_s": 0.0
+    },
+    {
+      "file": "tests/unit/test_alerts_metrics_exist.py",
+      "test": "test_alerts_metrics_symbols",
+      "ok": true,
+      "time_s": 0.0
+    },
+    {
+      "file": "tests/unit/test_energy_forecast_bridge.py",
+      "test": "test_plan_with_forecast_nominal",
+      "ok": true,
+      "time_s": 0.0001
+    },
+    {
+      "file": "tests/unit/test_energy_forecast_grib_csv.py",
+      "test": "test_forecast_from_csv",
+      "ok": false,
+      "time_s": 0.0,
+      "error": "test_forecast_from_csv() missing 2 required positional arguments: 'tmp_path' and 'monkeypatch'"
+    },
+    {
+      "file": "tests/unit/test_safety_rules.py",
+      "test": "test_enforce_depth_violation",
+      "ok": true,
+      "time_s": 0.0001
+    },
+    {
+      "file": "tests/unit/test_safety_rules.py",
+      "test": "test_enforce_enclavamiento_violation",
+      "ok": true,
+      "time_s": 0.0
+    },
+    {
+      "file": "tests/unit/test_safety_rules.py",
+      "test": "test_enforce_ok",
+      "ok": true,
+      "time_s": 0.0
+    },
+    {
+      "file": "tests/unit/test_safety_rules.py",
+      "test": "test_enforce_payload_violation",
+      "ok": true,
+      "time_s": 0.0
+    },
+    {
+      "file": "tests/unit/libs_adoption/test_libs_adoption_imports.py",
+      "test": "test_libs_adoption_imports",
+      "ok": true,
+      "time_s": 0.0
+    },
+    {
+      "file": "tests/unit/ml/test_drift.py",
+      "test": "test_drift_levels",
+      "ok": true,
+      "time_s": 0.0002
+    },
+    {
+      "file": "tests/unit/ml/test_experiments_train.py",
+      "test": "test_ml_experiments_train",
+      "ok": false,
+      "time_s": 0.0,
+      "error": "test_ml_experiments_train() missing 2 required positional arguments: 'tmp_path' and 'monkeypatch'"
+    },
+    {
+      "file": "tests/unit/ml/test_feature_store_versioning.py",
+      "test": "__import__",
+      "ok": false,
+      "error": "No module named 'psycopg2'"
+    },
+    {
+      "file": "tests/unit/ml/test_registry.py",
+      "test": "__import__",
+      "ok": false,
+      "error": "cannot import name 'register_model' from 'libs.ml.registry' (/mnt/data/nereus_1963_test/libs/ml/registry.py)"
+    },
+    {
+      "file": "tests/unit/ml/test_registry_canary.py",
+      "test": "__import__",
+      "ok": false,
+      "error": "cannot import name 'register_model' from 'libs.ml.registry' (/mnt/data/nereus_1963_test/libs/ml/registry.py)"
+    },
+    {
+      "file": "tests/unit/ml/test_edge_infer_integration.py",
+      "test": "test_run_inference_shapes",
+      "ok": false,
+      "time_s": 0.001,
+      "error": "Model not found: /mnt/data/nereus_1963_test/models/nav_policy.pkl"
+    }
+  ]
+}

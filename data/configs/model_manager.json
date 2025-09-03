@@ -1,0 +1,8 @@
+{
+  "enabled": true,
+  "slots": [
+    "nav_ai",
+    "vision"
+  ],
+  "atomic_symlink": false
+}

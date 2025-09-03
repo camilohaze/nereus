@@ -1,0 +1,2 @@
+- [ ] Alerta generada en WARN/CRIT
+- [ ] Registro en `data/alerts/log.jsonl`

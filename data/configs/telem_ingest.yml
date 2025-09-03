@@ -1,0 +1,9 @@
+http:
+  host: "0.0.0.0"
+  port: 8083
+storage:
+  path: "data/runtime/telem_store"
+mqtt:
+  enabled: false
+  url: ""
+  topic: "nereus/telem/#"

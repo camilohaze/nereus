@@ -1,0 +1,14 @@
+# Payload daemon policy/config
+safety:
+  max_payload_kg: 50
+  max_depth_m: 20
+sensor:
+  source: "file:data/runtime/payload_weight_kg"   # "file:<path>", "serial:/dev/ttyUSB0", "tcp:host:port", "i2c"
+  tare_kg: 0.0
+  scale: 1.0    # multiply raw value by scale after subtracting tare
+enclavamientos:
+  require_hatch_closed: true
+  require_seals_ok: true
+  require_battery_locked: true
+report:
+  interval_sec: 1

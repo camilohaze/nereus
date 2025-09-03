@@ -1,0 +1,11 @@
+http:
+  host: "0.0.0.0"
+  port: 8087
+storage:
+  root: "data/ota"
+policy:
+  require_idle: true        # requiere controller en estado IDLE
+  verify_sha256: true
+sources:
+  manifest_url: ""          # URL opcional a manifest externo (JSON con {version, url, sha256})
+  download_timeout_s: 120

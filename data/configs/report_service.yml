@@ -1,0 +1,12 @@
+http:
+  host: "0.0.0.0"
+  port: 8086
+storage:
+  root: "data/reports"         # destino de reportes
+sources:
+  runtime_dir: "data/runtime"  # donde viven los journals/estados
+  telemetry_dir: "data/runtime/telem_store"
+formats:
+  enable_csv: true
+  enable_geojson: true
+  enable_json: true

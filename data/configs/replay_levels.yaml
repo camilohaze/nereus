@@ -1,0 +1,3 @@
+
+level: OPER  # FULL/OPER/CRIT
+delta_encoding: true

@@ -1,0 +1,26 @@
+
+weights:
+  visual_day:        0.25
+  visual_night:      0.15
+  radar:             0.25
+  thermal:           0.10
+  acoustic:          0.10
+  rf:                0.15
+params:
+  # Visual
+  paint_low_vis: true          # casco mate reduce score día 10%
+  nav_lights_on: true          # luces ON elevan noche 15% (visibles pero seguras)
+  # Radar
+  radar_reflector_on: true     # activa reflector → baja score radar 40%
+  sea_state_swh_m: null        # si null, lee /env/sea_state
+  # Thermal
+  cam_hotspots: false
+  # Acoustic
+  cavitation_risk: false
+  # RF
+  ais_tx: false                # si true, score RF alto
+  lte_duty: 0.2                # 0..1 (fracción del tiempo transmitiendo)
+  iridium_duty: 0.05
+  # Entorno
+  ais_density: 0.4            # 0..1 (tráfico en zona)
+  time_of_day: auto           # day|night|auto

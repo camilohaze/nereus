@@ -1,0 +1,12 @@
+
+enabled: true
+dup_on:
+  high_priority: true
+  snr_below_db: 8
+links: [lte, lora]
+max_copies: 2
+priority_map:
+  control: high
+  health:  high
+  telemetry: normal
+  payload: low

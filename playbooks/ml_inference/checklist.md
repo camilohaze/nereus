@@ -1,0 +1,3 @@
+- [ ] Config válida
+- [ ] /health 200
+- [ ] /metrics 200

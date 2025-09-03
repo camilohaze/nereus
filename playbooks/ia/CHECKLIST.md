@@ -1,0 +1,3 @@
+- [ ] Checksums OK
+- [ ] Canary cambia activo
+- [ ] Rollback restaura

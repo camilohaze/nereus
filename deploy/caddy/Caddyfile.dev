@@ -1,0 +1,21 @@
+# Caddy DEV: sin plugins, sin TLS automático
+:8080 {
+    encode gzip
+    # API
+    handle_path /api/* {
+        reverse_proxy api-gateway:8000
+    }
+    handle_path /ws/* {
+        reverse_proxy api-gateway:8000
+    }
+    # UI estática servida desde /srv (monta build del frontend)
+    handle {
+        root * /srv
+        try_files {path} /index.html
+        file_server
+    }
+    # Salud de Caddy
+    route /caddy/health {
+        respond "ok" 200
+    }
+}

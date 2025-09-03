@@ -1,0 +1,97 @@
+{
+  "components": [
+    {
+      "component": "apps/controller",
+      "type": "python"
+    },
+    {
+      "component": "apps/energyd",
+      "type": "python"
+    },
+    {
+      "component": "apps/healthd",
+      "type": "python"
+    },
+    {
+      "component": "apps/navstack",
+      "type": "python"
+    },
+    {
+      "component": "apps/payloadd",
+      "type": "python"
+    },
+    {
+      "component": "apps/sensorsd",
+      "type": "python"
+    },
+    {
+      "component": "apps/vision_markersd",
+      "type": "python"
+    },
+    {
+      "component": "services/ais",
+      "type": "python"
+    },
+    {
+      "component": "services/alerts",
+      "type": "python"
+    },
+    {
+      "component": "services/api_gateway",
+      "type": "python"
+    },
+    {
+      "component": "services/autopilot",
+      "type": "python"
+    },
+    {
+      "component": "services/commsd",
+      "type": "python"
+    },
+    {
+      "component": "services/dtn",
+      "type": "python"
+    },
+    {
+      "component": "services/geofence",
+      "type": "python"
+    },
+    {
+      "component": "services/hil",
+      "type": "python"
+    },
+    {
+      "component": "services/observability",
+      "type": "python"
+    },
+    {
+      "component": "services/ota_update",
+      "type": "python"
+    },
+    {
+      "component": "services/replay",
+      "type": "python"
+    },
+    {
+      "component": "services/report_service",
+      "type": "python"
+    },
+    {
+      "component": "services/router_planner",
+      "type": "python"
+    },
+    {
+      "component": "services/sim_orchestrator",
+      "type": "python"
+    },
+    {
+      "component": "services/telem_ingest",
+      "type": "python"
+    },
+    {
+      "component": "services/timeseriesd",
+      "type": "python"
+    }
+  ],
+  "count": 23
+}

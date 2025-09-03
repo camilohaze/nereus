@@ -1,0 +1,26 @@
+route:
+  receiver: default
+  group_by: ['alertname','service','severity']
+  group_wait: 10s
+  group_interval: 2m
+  repeat_interval: 2h
+  routes:
+    - receiver: critical
+      matchers:
+        - severity = "critical"
+    - receiver: warning
+      matchers:
+        - severity = "warning"
+    - receiver: info
+      matchers:
+        - severity = "info"
+
+receivers:
+  - name: default
+    email_configs: []
+  - name: critical
+    email_configs: []
+  - name: warning
+    email_configs: []
+  - name: info
+    email_configs: []

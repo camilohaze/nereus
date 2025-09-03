@@ -1,0 +1,7 @@
+
+enabled: true
+sensors:
+  imu_accel_x: {offset: 0.0, scale: 1.0, max_abs: 4.0}
+  imu_gyro_z:  {offset: 0.0, scale: 1.0, max_abs: 500.0}
+  temp_main:   {offset: 0.0, scale: 1.0, max_abs: 120.0}
+  pressure:    {offset: 0.0, scale: 1.0, max_abs: 2.0}

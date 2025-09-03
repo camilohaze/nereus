@@ -1,0 +1,202 @@
+{
+  "first": {
+    "total": 80,
+    "passed": 20,
+    "failed": 56,
+    "skipped": 4
+  },
+  "second": {
+    "total": 80,
+    "passed": 20,
+    "failed": 56,
+    "skipped": 4
+  },
+  "sample_cases": [
+    {
+      "file": "tests/test_autocalibration_flow.py",
+      "test": "test_calib",
+      "ok": false,
+      "time_s": 0.0,
+      "error": "[Errno 2] No such file or directory: 'data/configs/sensor_calibration.yaml'",
+      "head": "[Errno 2] No such file or directory: 'data/configs/sensor_calibration.yaml'",
+      "traceback": "Traceback (most recent call last):\n  File \"/tmp/ipykernel_11/786508705.py\", line 56, in run_unit\n    fn()\n  File \"/mnt/data/nereus_1973_build/tests/test_autocalibration_flow.py\", line 5, in test_calib\n    cfg = yaml.safe_load(open(\"data/configs/sensor_calibration.yaml\",\"r\",encoding=\"utf-8\"))\n                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: 'data/configs/sensor_calibration.yaml'\n"
+    },
+    {
+      "file": "tests/test_comms_fec.py",
+      "test": "test_fec_xor",
+      "ok": false,
+      "time_s": 0.0,
+      "error": "[Errno 2] No such file or directory: 'data/configs/comms_fec.yaml'",
+      "head": "[Errno 2] No such file or directory: 'data/configs/comms_fec.yaml'",
+      "traceback": "Traceback (most recent call last):\n  File \"/tmp/ipykernel_11/786508705.py\", line 56, in run_unit\n    fn()\n  File \"/mnt/data/nereus_1973_build/tests/test_comms_fec.py\", line 4, in test_fec_xor\n    fec = XORFEC(\"data/configs/comms_fec.yaml\")\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/mnt/data/nereus_1963_test/services/commsd/fec.py\", line 12, in __init__\n    self.cfg = yaml.safe_load(open(cfg_path,\"r\",encoding=\"utf-8\"))\n                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: 'data/configs/comms_fec.yaml'\n"
+    },
+    {
+      "file": "tests/test_comms_policy.py",
+      "test": "test_comms_apply",
+      "ok": false,
+      "time_s": 0.0,
+      "error": "[Errno 2] No such file or directory: 'data/configs/comms_policy.yaml'",
+      "head": "[Errno 2] No such file or directory: 'data/configs/comms_policy.yaml'",
+      "traceback": "Traceback (most recent call last):\n  File \"/tmp/ipykernel_11/786508705.py\", line 56, in run_unit\n    fn()\n  File \"/mnt/data/nereus_1973_build/tests/test_comms_policy.py\", line 4, in test_comms_apply\n    c = CommsPolicy('data/configs/comms_policy.yaml')\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/mnt/data/nereus_1963_test/services/commsd/policy.py\", line 5, in __init__\n    self.cfg_path = cfg_path; self.cfg = {}; self.load()\n                                             ^^^^^^^^^^^\n  File \"/mnt/data/nereus_1963_test/services/commsd/policy.py\", line 7, in load\n    with open(self.cfg_path, \"r\", encoding=\"utf-8\") as f:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: 'data/configs/comms_policy.yaml'\n"
+    },
+    {
+      "file": "tests/test_config_ledger.py",
+      "test": "test_ledger_cycle",
+      "ok": false,
+      "time_s": 0.0,
+      "error": "[Errno 2] No such file or directory: 'data/configs/config_ledger.yaml'",
+      "head": "[Errno 2] No such file or directory: 'data/configs/config_ledger.yaml'",
+      "traceback": "Traceback (most recent call last):\n  File \"/tmp/ipykernel_11/786508705.py\", line 56, in run_unit\n    fn()\n  File \"/mnt/data/nereus_1973_build/tests/test_config_ledger.py\", line 5, in test_ledger_cycle\n    r1 = scan_and_record()\n         ^^^^^^^^^^^^^^^^^\n  File \"/mnt/data/nereus_1963_test/services/observability/config_ledger.py\", line 44, in scan_and_record\n    cfg = yaml.safe_load(open(CFG,\"r\",encoding=\"utf-8\"))\n                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: 'data/configs/config_ledger.yaml'\n"
+    },
+    {
+      "file": "tests/test_crypto_audit.py",
+      "test": "test_manifest_sign_verify",
+      "ok": false,
+      "time_s": 0.0,
+      "error": "[Errno 2] No such file or directory: 'data/configs/integrity_hmac.yaml'",
+      "head": "[Errno 2] No such file or directory: 'data/configs/integrity_hmac.yaml'",
+      "traceback": "Traceback (most recent call last):\n  File \"/tmp/ipykernel_11/786508705.py\", line 56, in run_unit\n    fn()\n  File \"/mnt/data/nereus_1973_build/tests/test_crypto_audit.py\", line 7, in test_manifest_sign_verify\n    cfg = yaml.safe_load(open(\"data/configs/integrity_hmac.yaml\",\"r\",encoding=\"utf-8\"))\n                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: 'data/configs/integrity_hmac.yaml'\n"
+    },
+    {
+      "file": "tests/test_crypto_audit_runner.py",
+      "test": "test_runner_executes",
+      "ok": false,
+      "time_s": 0.0,
+      "error": "[Errno 2] No such file or directory: 'data/configs/integrity_hmac.yaml'",
+      "head": "[Errno 2] No such file or directory: 'data/configs/integrity_hmac.yaml'",
+      "traceback": "Traceback (most recent call last):\n  File \"/tmp/ipykernel_11/786508705.py\", line 56, in run_unit\n    fn()\n  File \"/mnt/data/nereus_1973_build/tests/test_crypto_audit_runner.py\", line 4, in test_runner_executes\n    res = run_once(\".\")\n          ^^^^^^^^^^^^^\n  File \"/mnt/data/nereus_1963_test/services/observability/crypto_audit_runner.py\", line 8, in run_once\n    cfg = yaml.safe_load(open(CFG,\"r\",encoding=\"utf-8\"))\n                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: 'data/configs/integrity_hmac.yaml'\n"
+    },
+    {
+      "file": "tests/test_eamo_policy.py",
+      "test": "test_policy_basic",
+      "ok": false,
+      "time_s": 0.0,
+      "error": "[Errno 2] No such file or directory: 'data/configs/energy_policies.yaml'",
+      "head": "[Errno 2] No such file or directory: 'data/configs/energy_policies.yaml'",
+      "traceback": "Traceback (most recent call last):\n  File \"/tmp/ipykernel_11/786508705.py\", line 56, in run_unit\n    fn()\n  File \"/mnt/data/nereus_1973_build/tests/test_eamo_policy.py\", line 4, in test_policy_basic\n    e = EnergyPolicyManager('data/configs/energy_policies.yaml')\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/mnt/data/nereus_1963_test/apps/energyd/energy_policy.py\", line 18, in __init__\n    self.load()\n  File \"/mnt/data/nereus_1963_test/apps/energyd/energy_policy.py\", line 21, in load\n    with open(self.cfg_path, \"r\", encoding=\"utf-8\") as f:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: 'data/configs/energy_policies.yaml'\n"
+    },
+    {
+      "file": "tests/test_eco_route_planner.py",
+      "test": "test_eco_pick",
+      "ok": false,
+      "time_s": 0.0,
+      "error": "[Errno 2] No such file or directory: 'data/configs/eco_route.yaml'",
+      "head": "[Errno 2] No such file or directory: 'data/configs/eco_route.yaml'",
+      "traceback": "Traceback (most recent call last):\n  File \"/tmp/ipykernel_11/786508705.py\", line 56, in run_unit\n    fn()\n  File \"/mnt/data/nereus_1973_build/tests/test_eco_route_planner.py\", line 4, in test_eco_pick\n    eco = EcoRoutePlanner()\n          ^^^^^^^^^^^^^^^^^\n  File \"/mnt/data/nereus_1963_test/services/router_planner/eco_route.py\", line 10, in __init__\n    self.cfg = yaml.safe_load(open(eco_cfg,\"r\",encoding=\"utf-8\")) or {}\n                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: 'data/configs/eco_route.yaml'\n"
+    },
+    {
+      "file": "tests/test_eco_route_segmented.py",
+      "test": "test_eco_segmented_pick",
+      "ok": false,
+      "time_s": 0.0001,
+      "error": "[Errno 2] No such file or directory: 'data/configs/eco_route.yaml'",
+      "head": "[Errno 2] No such file or directory: 'data/configs/eco_route.yaml'",
+      "traceback": "Traceback (most recent call last):\n  File \"/tmp/ipykernel_11/786508705.py\", line 56, in run_unit\n    fn()\n  File \"/mnt/data/nereus_1973_build/tests/test_eco_route_segmented.py\", line 4, in test_eco_segmented_pick\n    eco = EcoRoutePlanner()\n          ^^^^^^^^^^^^^^^^^\n  File \"/mnt/data/nereus_1963_test/services/router_planner/eco_route.py\", line 10, in __init__\n    self.cfg = yaml.safe_load(open(eco_cfg,\"r\",encoding=\"utf-8\")) or {}\n                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: 'data/configs/eco_route.yaml'\n"
+    },
+    {
+      "file": "tests/test_ecoroute_online_realtime.py",
+      "test": "test_online_realtime_path",
+      "ok": false,
+      "time_s": 0.0,
+      "error": "[Errno 2] No such file or directory: 'data/configs/eco_route.yaml'",
+      "head": "[Errno 2] No such file or directory: 'data/configs/eco_route.yaml'",
+      "traceback": "Traceback (most recent call last):\n  File \"/tmp/ipykernel_11/786508705.py\", line 56, in run_unit\n    fn()\n  File \"/mnt/data/nereus_1973_build/tests/test_ecoroute_online_realtime.py\", line 4, in test_online_realtime_path\n    eco = EcoRoutePlanner()\n          ^^^^^^^^^^^^^^^^^\n  File \"/mnt/data/nereus_1963_test/services/router_planner/eco_route.py\", line 10, in __init__\n    self.cfg = yaml.safe_load(open(eco_cfg,\"r\",encoding=\"utf-8\")) or {}\n                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: 'data/configs/eco_route.yaml'\n"
+    },
+    {
+      "file": "tests/test_energy_calibration_profiles.py",
+      "test": "test_calibrator_applies_overrides",
+      "ok": false,
+      "time_s": 0.0,
+      "error": "[Errno 2] No such file or directory: 'data/configs/energy_profiles.yaml'",
+      "head": "[Errno 2] No such file or directory: 'data/configs/energy_profiles.yaml'",
+      "traceback": "Traceback (most recent call last):\n  File \"/tmp/ipykernel_11/786508705.py\", line 56, in run_unit\n    fn()\n  File \"/mnt/data/nereus_1973_build/tests/test_energy_calibration_profiles.py\", line 6, in test_calibrator_applies_overrides\n    pc = ProfileCalibrator(\"data/configs/energy_profiles.yaml\")\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/mnt/data/nereus_1963_test/services/energyd/calibrate.py\", line 8, in __init__\n    self.cfg = yaml.safe_load(open(cfg_path,\"r\",encoding=\"utf-8\"))\n                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: 'data/configs/energy_profiles.yaml'\n"
+    },
+    {
+      "file": "tests/test_energy_feedback_ecoroute.py",
+      "test": "test_feedback_factor_affects_weight",
+      "ok": false,
+      "time_s": 0.0,
+      "error": "[Errno 2] No such file or directory: 'data/configs/energy_feedback.yaml'",
+      "head": "[Errno 2] No such file or directory: 'data/configs/energy_feedback.yaml'",
+      "traceback": "Traceback (most recent call last):\n  File \"/tmp/ipykernel_11/786508705.py\", line 56, in run_unit\n    fn()\n  File \"/mnt/data/nereus_1973_build/tests/test_energy_feedback_ecoroute.py\", line 6, in test_feedback_factor_affects_weight\n    ef = EnergyFeedback(\"data/configs/energy_feedback.yaml\")\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/mnt/data/nereus_1963_test/services/energyd/feedback.py\", line 8, in __init__\n    self.cfg = yaml.safe_load(open(cfg_path,\"r\",encoding=\"utf-8\"))\n                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: 'data/configs/energy_feedback.yaml'\n"
+    },
+    {
+      "file": "tests/test_energy_multiday_planner.py",
+      "test": "test_multiday_basic",
+      "ok": false,
+      "time_s": 0.0,
+      "error": "[Errno 2] No such file or directory: 'data/configs/energy_planner.yaml'",
+      "head": "[Errno 2] No such file or directory: 'data/configs/energy_planner.yaml'",
+      "traceback": "Traceback (most recent call last):\n  File \"/tmp/ipykernel_11/786508705.py\", line 56, in run_unit\n    fn()\n  File \"/mnt/data/nereus_1973_build/tests/test_energy_multiday_planner.py\", line 4, in test_multiday_basic\n    p = EnergyPlanner(\"data/configs/energy_planner.yaml\")\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/mnt/data/nereus_1963_test/services/energyd/planner.py\", line 8, in __init__\n    self.cfg = yaml.safe_load(open(cfg_path,\"r\",encoding=\"utf-8\")) or {}\n                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: 'data/configs/energy_planner.yaml'\n"
+    },
+    {
+      "file": "tests/test_energy_simulator.py",
+      "test": "test_simulator_basic",
+      "ok": false,
+      "time_s": 0.0,
+      "error": "[Errno 2] No such file or directory: 'data/configs/routing_costs.yaml'",
+      "head": "[Errno 2] No such file or directory: 'data/configs/routing_costs.yaml'",
+      "traceback": "Traceback (most recent call last):\n  File \"/tmp/ipykernel_11/786508705.py\", line 56, in run_unit\n    fn()\n  File \"/mnt/data/nereus_1973_build/tests/test_energy_simulator.py\", line 4, in test_simulator_basic\n    sim = RouteSimulator(\"data/configs/routing_costs.yaml\")\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/mnt/data/nereus_1963_test/services/router_planner/simulator.py\", line 6, in __init__\n    self.mc = MeteoCost(cfg_path)\n              ^^^^^^^^^^^^^^^^^^^\n  File \"/mnt/data/nereus_1963_test/services/router_planner/cost_fields.py\", line 21, in __init__\n    self.load()\n  File \"/mnt/data/nereus_1963_test/services/router_planner/cost_fields.py\", line 24, in load\n    with open(self.cfg_path,\"r\",encoding=\"utf-8\") as f:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: 'data/configs/routing_costs.yaml'\n"
+    },
+    {
+      "file": "tests/test_energy_simulator_segmented.py",
+      "test": "test_segmented_env",
+      "ok": false,
+      "time_s": 0.0,
+      "error": "[Errno 2] No such file or directory: 'data/configs/routing_costs.yaml'",
+      "head": "[Errno 2] No such file or directory: 'data/configs/routing_costs.yaml'",
+      "traceback": "Traceback (most recent call last):\n  File \"/tmp/ipykernel_11/786508705.py\", line 56, in run_unit\n    fn()\n  File \"/mnt/data/nereus_1973_build/tests/test_energy_simulator_segmented.py\", line 4, in test_segmented_env\n    sim = RouteSimulator(\"data/configs/routing_costs.yaml\")\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/mnt/data/nereus_1963_test/services/router_planner/simulator.py\", line 6, in __init__\n    self.mc = MeteoCost(cfg_path)\n              ^^^^^^^^^^^^^^^^^^^\n  File \"/mnt/data/nereus_1963_test/services/router_planner/cost_fields.py\", line 21, in __init__\n    self.load()\n  File \"/mnt/data/nereus_1963_test/services/router_planner/cost_fields.py\", line 24, in load\n    with open(self.cfg_path,\"r\",encoding=\"utf-8\") as f:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: 'data/configs/routing_costs.yaml'\n"
+    },
+    {
+      "file": "tests/test_fail_silent_counters.py",
+      "test": "test_counters",
+      "ok": false,
+      "time_s": 0.0,
+      "error": "[Errno 2] No such file or directory: 'data/configs/fail_silent.yaml'",
+      "head": "[Errno 2] No such file or directory: 'data/configs/fail_silent.yaml'",
+      "traceback": "Traceback (most recent call last):\n  File \"/tmp/ipykernel_11/786508705.py\", line 56, in run_unit\n    fn()\n  File \"/mnt/data/nereus_1973_build/tests/test_fail_silent_counters.py\", line 5, in test_counters\n    nav = FailSilentGuard(\"data/configs/fail_silent.yaml\")\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/mnt/data/nereus_1963_test/apps/navstack/fail_silent.py\", line 6, in __init__\n    self.cfg = yaml.safe_load(open(cfg_path,\"r\",encoding=\"utf-8\"))\n                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: 'data/configs/fail_silent.yaml'\n"
+    },
+    {
+      "file": "tests/test_fail_silent_policy.py",
+      "test": "test_fail_silent_nav_ap",
+      "ok": false,
+      "time_s": 0.0,
+      "error": "[Errno 2] No such file or directory: 'data/configs/fail_silent.yaml'",
+      "head": "[Errno 2] No such file or directory: 'data/configs/fail_silent.yaml'",
+      "traceback": "Traceback (most recent call last):\n  File \"/tmp/ipykernel_11/786508705.py\", line 56, in run_unit\n    fn()\n  File \"/mnt/data/nereus_1973_build/tests/test_fail_silent_policy.py\", line 5, in test_fail_silent_nav_ap\n    nav = FailSilentGuard(\"data/configs/fail_silent.yaml\")\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/mnt/data/nereus_1963_test/apps/navstack/fail_silent.py\", line 6, in __init__\n    self.cfg = yaml.safe_load(open(cfg_path,\"r\",encoding=\"utf-8\"))\n                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: 'data/configs/fail_silent.yaml'\n"
+    },
+    {
+      "file": "tests/test_gateway_internal_obs.py",
+      "test": "test_internal_endpoint_signature",
+      "ok": false,
+      "time_s": 0.0001,
+      "error": "[Errno 2] No such file or directory: 'data/configs/api_security.yaml'",
+      "head": "[Errno 2] No such file or directory: 'data/configs/api_security.yaml'",
+      "traceback": "Traceback (most recent call last):\n  File \"/tmp/ipykernel_11/786508705.py\", line 56, in run_unit\n    fn()\n  File \"/mnt/data/nereus_1973_build/tests/test_gateway_internal_obs.py\", line 5, in test_internal_endpoint_signature\n    code, body = get_observability_snapshot(\"127.0.0.1\", \"/_internal/obs\", \"\")\n                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/mnt/data/nereus_1963_test/services/api_gateway/internal.py\", line 9, in get_observability_snapshot\n    jwt, rl = load_security()\n              ^^^^^^^^^^^^^^^\n  File \"/mnt/data/nereus_1963_test/services/api_gateway/security.py\", line 59, in load_security\n    cfg = yaml.safe_load(open(CFG,\"r\",encoding=\"utf-8\"))\n                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: 'data/configs/api_security.yaml'\n"
+    },
+    {
+      "file": "tests/test_gateway_security_policy.py",
+      "test": "test_jwt_and_ratelimit",
+      "ok": false,
+      "time_s": 0.0,
+      "error": "[Errno 2] No such file or directory: 'data/configs/api_security.yaml'",
+      "head": "[Errno 2] No such file or directory: 'data/configs/api_security.yaml'",
+      "traceback": "Traceback (most recent call last):\n  File \"/tmp/ipykernel_11/786508705.py\", line 56, in run_unit\n    fn()\n  File \"/mnt/data/nereus_1973_build/tests/test_gateway_security_policy.py\", line 18, in test_jwt_and_ratelimit\n    jwt, rl = load_security()\n              ^^^^^^^^^^^^^^^\n  File \"/mnt/data/nereus_1963_test/services/api_gateway/security.py\", line 59, in load_security\n    cfg = yaml.safe_load(open(CFG,\"r\",encoding=\"utf-8\"))\n                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: 'data/configs/api_security.yaml'\n"
+    },
+    {
+      "file": "tests/test_gateway_selfcheck.py",
+      "test": "test_selfcheck_signature",
+      "ok": false,
+      "time_s": 0.0,
+      "error": "[Errno 2] No such file or directory: 'data/configs/api_security.yaml'",
+      "head": "[Errno 2] No such file or directory: 'data/configs/api_security.yaml'",
+      "traceback": "Traceback (most recent call last):\n  File \"/tmp/ipykernel_11/786508705.py\", line 56, in run_unit\n    fn()\n  File \"/mnt/data/nereus_1973_build/tests/test_gateway_selfcheck.py\", line 4, in test_selfcheck_signature\n    code, body = get_selfcheck_snapshot(\"127.0.0.1\", \"/_internal/selfcheck\", \"\")\n                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/mnt/data/nereus_1963_test/services/api_gateway/internal.py\", line 24, in get_selfcheck_snapshot\n    jwt, rl = load_security()\n              ^^^^^^^^^^^^^^^\n  File \"/mnt/data/nereus_1963_test/services/api_gateway/security.py\", line 59, in load_security\n    cfg = yaml.safe_load(open(CFG,\"r\",encoding=\"utf-8\"))\n                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: 'data/configs/api_security.yaml'\n"
+    }
+  ],
+  "changes": {
+    "router_breakdown_order": true,
+    "selfcheck_status_code": true,
+    "telemetry_source_default": true,
+    "api_err_message": true
+  }
+}

@@ -1,0 +1,5 @@
+observability:
+  enable_internal_obs: true
+  enable_selfcheck: true
+  enable_secops: true
+  enable_ota: true

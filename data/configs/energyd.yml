@@ -1,0 +1,12 @@
+battery:
+  capacity_wh: 5000           # capacidad total del pack (Wh)
+  soc_reserve_pct: 20         # reserva mínima para misión (%)
+mppt:
+  count: 6
+  per_panel_w_max: 50
+report:
+  interval_sec: 1
+http:
+  enabled: true
+  host: "0.0.0.0"
+  port: 8081                  # puerto interno; no requiere mapear al host

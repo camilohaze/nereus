@@ -1,0 +1,9 @@
+{
+  "Servicio": [
+    "Perfiles"
+  ],
+  "build": [
+    "aux",
+    "hw"
+  ]
+}

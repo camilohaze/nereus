@@ -1,0 +1,41 @@
+version,feature,type,paths
+v19.3.45,Router meteo-aware,Nuevo,services/router_planner/cost_fields.py;data/configs/routing_costs.yaml
+v19.3.45,Replay delta-encoding,Nuevo,services/replay/encoder.py;data/configs/replay_levels.yaml
+v19.3.45,Fusión auto-sanable (navstack),Nuevo,apps/navstack/fusion_graph.py;data/configs/fusion_graph.yaml
+v19.3.45,Regeneración BLDC PID + guardas térmicas,Nuevo,ros2/nodes/motor/regen_pid.py;apps/energyd/thermal_guard.py;data/configs/regen_pid.yaml
+v19.3.45,Hook PID regeneración,Modificación mínima,ros2/nodes/motor/ros2_node_motor_regeneration.py
+v19.3.45,Handshake MCU/QoS,Nuevo,apps/sensorsd/mcu_handshake.py;data/configs/mcu_caps.yaml
+v19.3.45,Hook sensorsd (handshake),Modificación mínima,apps/sensorsd/main.py
+v19.3.46,OMM (canary/rollback),Nuevo,services/ia/model_manager.py;data/models/*;data/configs/model_manager.json
+v19.3.46,FEC XOR,Nuevo,services/commsd/fec.py;data/configs/comms_fec.yaml
+v19.3.46,Planner multi-objetivo + SLAM (score),Nuevo,services/router_planner/multi_objective.py;apps/navstack/visual_slam.py;data/configs/router_multiobj.yaml
+v19.3.47,Adaptación por SNR (LinkAdapt),Nuevo,services/commsd/link_adapt.py;data/configs/link_adapt.yaml
+v19.3.47,Hook commsd (LinkAdapt),Modificación mínima,services/commsd/main.py
+v19.3.47,Loop-closure básico,Nuevo,apps/navstack/loop_closure.py;data/configs/slam_loop.yaml
+v19.3.47,Hook navstack (loop-closure),Modificación mínima,apps/navstack/main.py
+v19.3.47,Hardening API Gateway (JWT+RateLimit),Nuevo,services/api_gateway/security.py;data/configs/api_security.yaml
+v19.3.47,Hook gateway (security),Modificación mínima,services/api_gateway/main.py
+v19.3.48,Persistencia loop-closure,Nuevo,apps/navstack/loop_store.py
+v19.3.48,Retransmisión multi-enlace,Nuevo,services/commsd/retransmit.py;data/configs/retransmit_policy.yaml
+v19.3.48,Hook commsd (retransmit),Modificación mínima,services/commsd/main.py
+v19.3.48,Auditoría criptográfica (manifest+HMAC),Nuevo,services/observability/crypto_audit.py;data/configs/integrity_hmac.yaml
+v19.3.49,Persistencia por cápsula,Nuevo,apps/navstack/loop_store_capsule.py
+v19.3.49,Telemetría firmada end-to-end,Nuevo,services/observability/telemetry_sign.py;data/configs/telemetry_sign.yaml
+v19.3.49,Hooks firmado/verificación telemetría,Modificación mínima,services/commsd/main.py;services/telem_ingest/main.py
+v19.3.49,Fail-Silent (navstack/autopilot),Nuevo,apps/navstack/fail_silent.py;services/autopilot/fail_silent.py;data/configs/fail_silent.yaml
+v19.3.49,Hooks Fail-Silent,Modificación mínima,apps/navstack/main.py;services/autopilot/main.py
+v19.3.50,Rotación/compactación loop por cápsula,Nuevo,apps/navstack/loop_rotate.py;data/configs/slam_loop.yaml
+v19.3.50,Telemetría con KID (claves rotativas),Modificación mínima,services/observability/telemetry_sign.py;data/configs/telemetry_sign.yaml
+v19.3.50,Contadores Fail-Silent + reporte,Modificación mínima,apps/navstack/fail_silent.py;services/autopilot/fail_silent.py;data/configs/fail_silent.yaml
+v19.3.50,Dashboard integridad/seguridad,Nuevo,services/observability/dashboard.py
+v19.3.51,Scheduler rotación de claves,Nuevo,services/observability/key_rotation.py;data/security/key_rotation_state.json
+v19.3.51,Auditoría continua (runner),Nuevo,services/observability/crypto_audit_runner.py;data/configs/integrity_hmac.yaml
+v19.3.51,Simulador rutas (energía/ETA),Nuevo,services/router_planner/simulator.py
+v19.3.52,Planeación energética multi-día,Nuevo,services/energyd/planner.py;data/configs/energy_planner.yaml
+v19.3.52,Verify con ventana de gracia (KID),Modificación mínima,services/observability/telemetry_sign.py;services/observability/key_rotation.py
+v19.3.53,EcoRoute (energía+ETA),Nuevo,services/router_planner/eco_route.py;data/configs/eco_route.yaml
+v19.3.53,Key Health & Alarms (estado),Nuevo,services/observability/key_health.py;data/configs/key_health.yaml
+v19.3.53,Endpoint interno observabilidad (gateway),Nuevo,services/api_gateway/internal.py;services/api_gateway/main.py
+v19.3.54,Simulator/EcoRoute segmentado por ruta,Modificación mínima,services/router_planner/simulator.py;services/router_planner/eco_route.py
+v19.3.54,Alertas de Key Health → ingest (firmadas),Nuevo,services/observability/alerts.py;data/configs/alerts.yaml;services/telem_ingest/main.py
+v19.3.54,Self-check por servicio + agregado (gateway),Nuevo,services/observability/selfcheck.py;services/api_gateway/internal.py;services/*/main.py

@@ -1,0 +1,5 @@
+scrape_configs:
+  - job_name: "simulators"
+    metrics_path: /metrics
+    static_configs:
+      - targets: ["sim-orchestrator-bridge:18024","sim-orchestrator-ros2:18025"]

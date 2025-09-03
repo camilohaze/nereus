@@ -1,0 +1,32 @@
+name: Guardrails
+on: [push, pull_request]
+jobs:
+  guardrails:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install minimal deps
+        run: python -m pip install --upgrade pip
+      - name: Guardrails (prefixes + libs pure)
+        run: bash tools/ci/guardrails.sh
+
+- name: Guardrails (env sample covers all env vars)
+  run: python tools/validators/check_env_sample.py
+
+- name: Guardrails (no deprecated env vars in code)
+  run: python tools/validators/check_env_deprecated.py
+
+- name: Guardrails (canonical *_URL whitelist)
+  run: python tools/validators/check_env_url_whitelist.py
+
+      - name: Guardrails (sync gateway _MAP vs whitelist vs .env.sample)
+        run: python tools/validators/sync_env_whitelist.py
+
+      - name: Guardrails (no orphan env vars)
+        run: python tools/validators/check_env_orphans.py
+
+- name: Guardrails (no empty defaults in .env/.env.sample)
+  run: python tools/validators/check_env_no_empty.py

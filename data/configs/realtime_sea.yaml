@@ -1,0 +1,9 @@
+
+enabled: true
+speed_cap:
+  calm: 11.0
+  moderate: 9.0
+  rough: 7.0
+weights_adjust:
+  rough_energy_mul: 1.15   # subir peso energía en mar duro
+  rough_eta_mul:    1.00

@@ -1,0 +1,60 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "MissionPlan",
+  "type": "object",
+  "required": [
+    "id",
+    "start_time",
+    "waypoints"
+  ],
+  "properties": {
+    "id": {
+      "type": "string"
+    },
+    "start_time": {
+      "type": "string"
+    },
+    "constraints": {
+      "type": "object",
+      "properties": {
+        "max_depth_m": {
+          "type": "number",
+          "maximum": 20.0
+        },
+        "max_payload_kg": {
+          "type": "number",
+          "maximum": 50.0
+        }
+      }
+    },
+    "waypoints": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "lat",
+          "lon"
+        ],
+        "properties": {
+          "lat": {
+            "type": "number",
+            "minimum": -90,
+            "maximum": 90
+          },
+          "lon": {
+            "type": "number",
+            "minimum": -180,
+            "maximum": 180
+          },
+          "eta": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        }
+      },
+      "minItems": 2
+    }
+  }
+}

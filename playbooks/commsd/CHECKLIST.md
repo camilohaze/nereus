@@ -1,0 +1,2 @@
+- [ ] Duplicación en control/health
+- [ ] Duplicación cuando SNR < umbral

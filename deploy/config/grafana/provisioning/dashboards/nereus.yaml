@@ -1,0 +1,17 @@
+{
+  "apiVersion": 1,
+  "providers": [
+    {
+      "name": "Nereus",
+      "orgId": 1,
+      "folder": "Nereus",
+      "type": "file",
+      "disableDeletion": false,
+      "editable": true,
+      "updateIntervalSeconds": 30,
+      "options": {
+        "path": "/etc/grafana/provisioning/dashboards/nereus"
+      }
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "default": "60/min",
+  "overrides": {
+    "/ai/actions/execute": "10/min",
+    "/alerts/*": "30/min",
+    "/ais/predict": "120/min",
+    "/ais/predict_explain": "30/min",
+    "/forecast/energy": "120/min",
+    "/forecast/eta": "120/min"
+  }
+}

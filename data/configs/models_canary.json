@@ -1,0 +1,16 @@
+{
+  "tasks": {
+    "energy_forecast": {
+      "default": "LATEST",
+      "weights": {
+        "LATEST": 100
+      }
+    },
+    "eta_forecast": {
+      "default": "LATEST",
+      "weights": {
+        "LATEST": 100
+      }
+    }
+  }
+}

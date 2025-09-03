@@ -1,0 +1,24 @@
+groups:
+- name: nereus-recording-extended
+  interval: 60s
+  rules:
+  # --- Energía neta día (PV + Hidro - Carga)
+  # Requiere contadores Wh: energyd_pv_wh_total, energyd_hydro_wh_total, energyd_load_wh_total
+  - record: energy_net_wh_window
+    expr: (sum(increase(energyd_pv_wh_total[${NET_WINDOW:-24h}])) + sum(increase(energyd_hydro_wh_total[${NET_WINDOW:-24h}]))) - sum(increase(energyd_load_wh_total[${NET_WINDOW:-24h}]))
+  - record: energy_net_kwh_window
+    expr: energy_net_wh_window / 1000
+
+  # Desglose por panel/turbina si se requiere visualización detallada
+  - record: energy_pv_wh_window_by_panel
+    expr: increase(energyd_pv_wh_total[${NET_WINDOW:-24h}])
+  - record: energy_hydro_wh_window_by_turbine
+    expr: increase(energyd_hydro_wh_total[${NET_WINDOW:-24h}])
+
+  # --- SLA de comunicaciones (porcentaje de tiempo con >=1 enlace arriba)
+  - record: comms_sla_percent_window
+    expr: avg_over_time( (comms_links_up_total > 0)[${SLA_WINDOW:-6h}] ) * 100
+
+  # SLA por enlace (opcional, si se desea por tipo)
+  - record: comms_link_sla_percent_window
+    expr: avg_over_time( clamp_max(comms_link_up,1)[${SLA_WINDOW:-6h}] ) * 100

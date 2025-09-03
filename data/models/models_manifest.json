@@ -1,0 +1,26 @@
+{
+  "slots": {
+    "nav_ai": {
+      "active": "A",
+      "A": {
+        "path": "data/models/nav_ai/A.bin",
+        "sha256": "0c431d0f4140eff92fd4afdc20372fc6b7dab1b9e27971216ee72d0e3c62035c"
+      },
+      "B": {
+        "path": "data/models/nav_ai/B.bin",
+        "sha256": "83891019a7d5e641d0308acf040c587d64bc5273d7b9145d19dd3a802ed3775a"
+      }
+    },
+    "vision": {
+      "active": "A",
+      "A": {
+        "path": "data/models/vision/A.bin",
+        "sha256": "a238c0d8ad36a8284973bd65b483f28adfd5174a3a147d6778fd93b254faf9b0"
+      },
+      "B": {
+        "path": "data/models/vision/B.bin",
+        "sha256": "0553ccdfd0f86a4f557608414bd2b2a4da538a35f25b4c6ae476bcb5c5e668ea"
+      }
+    }
+  }
+}

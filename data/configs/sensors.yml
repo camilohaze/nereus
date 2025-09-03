@@ -1,0 +1,13 @@
+sensors:
+  - id: imu_1
+    type: imu
+    role: primary
+    bus: i2c1
+  - id: imu_2
+    type: imu
+    role: backup
+    bus: i2c2
+  - id: th_1
+    type: temp_humidity
+    role: primary
+    bus: i2c1

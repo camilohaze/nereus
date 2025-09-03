@@ -1,0 +1,27 @@
+
+{
+  "route": {
+    "waypoints": [
+      {"x_nm": -74.1000, "y_nm": 10.9000},
+      {"x_nm": -74.0000, "y_nm": 11.0000},
+      {"x_nm": -73.8000, "y_nm": 11.1500}
+    ]
+  },
+  "sea_state": 2,
+  "energy": { "panels": 6, "mppt": 6, "bus_limit_w": 300.0, "cruise_knots": 1.5 },
+  "safety": {
+    "max_payload_kg": 50.0,
+    "max_depth_m": 20.0,
+    "geofence_file": "/app/data/maps/geofences/operation_bbox.geojson"
+  },
+  "ocean": {
+    "source": "qgis",
+    "layers": {
+      "bathymetry": "/app/data/maps/bathymetry/global_bathy_250m.tif",
+      "currents": "/app/data/maps/currents/hycom_2025_week01.nc",
+      "coasts": "/app/data/maps/coasts/coastline.geojson",
+      "restricted": "/app/data/maps/restricted/military_areas.geojson"
+    }
+  },
+  "sim": { "time_dilation": 1.0, "fault_loss_gnss_pct": 0.0, "seed": 42 }
+}

@@ -1,0 +1,38 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "kind": "restricted"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              1.9,
+              0.2
+            ],
+            [
+              2.1,
+              0.2
+            ],
+            [
+              2.1,
+              0.4
+            ],
+            [
+              1.9,
+              0.4
+            ],
+            [
+              1.9,
+              0.2
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

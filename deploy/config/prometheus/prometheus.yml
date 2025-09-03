@@ -1,0 +1,20 @@
+global:
+  scrape_interval: 15s
+scrape_configs:
+- job_name: service_ais
+  scrape_interval: 15s
+  metrics_path: /metrics
+  static_configs:
+  - targets:
+    - service_ais:8080
+- job_name: service_forecast
+  scrape_interval: 15s
+  metrics_path: /metrics
+  static_configs:
+  - targets:
+    - service_forecast:8080
+- job_name: service_ia
+  scrape_interval: 10s
+  static_configs:
+  - targets:
+    - service_ia:18060

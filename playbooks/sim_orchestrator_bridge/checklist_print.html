@@ -1,0 +1,26 @@
+
+<!doctype html><html><head>
+<meta charset="utf-8"/><title>Checklist — Sim Orchestrator</title>
+<style>
+body{font-family:Arial,Helvetica,sans-serif;margin:24px;line-height:1.5}
+h1{font-size:22px;margin-bottom:8px} ul{list-style:none;padding:0}
+li{margin:6px 0} input[type=checkbox]{transform:scale(1.2);margin-right:8px}
+@media print{button{display:none}}
+</style></head><body>
+<h1>Checklist — Sim Orchestrator (Bridge + ROS2)</h1>
+<ul>
+<li><input type="checkbox"> /health 200 (público)</li>
+<li><input type="checkbox"> /ready 200 con STRICT_READY_QGIS=true y rutas existentes</li>
+<li><input type="checkbox"> PROTECT_OPENAPI=true en prod → /openapi.yaml pide auth</li>
+<li><input type="checkbox"> redis_up{service="bridge"} == 1 (si REDIS_URL definido)</li>
+<li><input type="checkbox"> bridge_queue_tokens_available presente y varía con jobs</li>
+<li><input type="checkbox"> Creación de job devuelve job_id e Idempotency-Key</li>
+<li><input type="checkbox"> Cancelación pasa a estado canceled</li>
+<li><input type="checkbox"> Geocercas STRICT → 400 si cruza área deny</li>
+<li><input type="checkbox"> Cuotas → 429 al exceder límite por minuto</li>
+<li><input type="checkbox"> Artifacts descargables (local o S3 redirect)</li>
+<li><input type="checkbox"> Métricas y dashboard/alertas cargadas</li>
+<li><input type="checkbox"> No-root + read_only + volúmenes RW artifacts/state</li>
+</ul>
+<button onclick="window.print()">Imprimir</button>
+</body></html>

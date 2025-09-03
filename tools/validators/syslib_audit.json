@@ -1,0 +1,16 @@
+{
+  "apps/vision_markersd": {
+    "mods": [
+      "cv2"
+    ],
+    "dockerfile": "OK",
+    "path": "/mnt/data/_audit_17_0_3/apps/vision_markersd/Dockerfile"
+  },
+  "services/api_gateway": {
+    "mods": [
+      "cv2"
+    ],
+    "dockerfile": "OK",
+    "path": "/mnt/data/_audit_17_0_3/services/api_gateway/Dockerfile"
+  }
+}

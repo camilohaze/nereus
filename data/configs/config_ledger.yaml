@@ -1,0 +1,6 @@
+
+enabled: true
+root_dir: "data/configs"
+snapshot_path: "data/configs/.ledger/snapshot.json"
+ledger_path: "data/configs/.ledger/ledger.jsonl"
+secret_b64url: "dHNfZGVtby1DT05GSUctTEVER0VSLUhNQUMyNTY"  # ts_demo-CONFIG-LEDGER-HMAC256

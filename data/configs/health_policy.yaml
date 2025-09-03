@@ -1,0 +1,5 @@
+
+# Política de gate de salud previa al inicio de misión
+require_assets: true     # exige MBTiles, geofences, coverage y comms.yaml
+ok_rate_min: 85.0        # mínimo OK-rate semanal para permitir misión
+allow_override: false    # si true, /mission/override_start permite forzar con motivo

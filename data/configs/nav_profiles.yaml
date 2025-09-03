@@ -1,0 +1,54 @@
+
+# Perfiles de control de rumbo/timón
+profiles:
+  storm_safe:
+    yaw_kp: 0.50
+    yaw_ki: 0.03
+    yaw_kd: 0.12
+    cog_weight: 0.65
+    gyro_weight: 0.45
+    yaw_rate_limit_dps: 5.0
+    heading_step_limit_deg: 2.0
+
+  high_precision:
+    yaw_kp: 1.20
+    yaw_ki: 0.12
+    yaw_kd: 0.06
+    cog_weight: 0.25
+    gyro_weight: 0.15
+    yaw_rate_limit_dps: 15.0
+    heading_step_limit_deg: 6.0
+  normal:
+    yaw_kp: 1.00
+    yaw_ki: 0.10
+    yaw_kd: 0.05
+    cog_weight: 0.3   # peso relativo de COG vs heading cuando ambos están disponibles
+    gyro_weight: 0.2
+    yaw_rate_limit_dps: 15.0
+    heading_step_limit_deg: 6.0
+  mag_degraded:
+    yaw_kp: 0.70
+    yaw_ki: 0.05
+    yaw_kd: 0.10
+    cog_weight: 0.6
+    gyro_weight: 0.4
+    yaw_rate_limit_dps: 15.0
+    heading_step_limit_deg: 6.0
+  energy_saver:
+    yaw_kp: 0.60
+    yaw_ki: 0.05
+    yaw_kd: 0.05
+    cog_weight: 0.5
+    gyro_weight: 0.3
+    yaw_rate_limit_dps: 15.0
+    heading_step_limit_deg: 6.0
+active: auto   # 'auto' o nombre de perfil
+
+debounce:
+  max_changes_10min: 4
+  lock_minutes: 15
+
+auto_swh:
+  enabled: true
+  swh_up: 2.2     # m  (activar storm_safe por arriba)
+  swh_down: 1.8   # m  (salir de storm_safe por debajo)

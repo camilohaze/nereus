@@ -1,0 +1,2 @@
+- [ ] Snapshot agrega servicios
+- [ ] Protegido por JWT + rate‑limit

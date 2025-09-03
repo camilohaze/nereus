@@ -1,0 +1,13 @@
+enabled: true
+profiles:
+  eco:    {speed_kn: 7.0, sensors_allow: [imu,gps,env],          comms_priority: [control,health],        regen_target: true}
+  cruise: {speed_kn: 9.5, sensors_allow: [imu,gps,env,vision],   comms_priority: [control,health,telemetry], regen_target: auto}
+  stealth:{speed_kn: 3.0, sensors_allow: [imu,gps],              comms_priority: [control],               regen_target: true}
+  night:  {speed_kn: 5.0, sensors_allow: [imu,gps,env],          comms_priority: [control,health],        regen_target: true}
+switch_policy:
+  battery_pct:
+    - {lte: 25, profile: stealth}
+    - {lte: 40, profile: eco}
+    - {gt: 40,  profile: cruise}
+  solar_forecast:
+    - {low: true, profile: eco}

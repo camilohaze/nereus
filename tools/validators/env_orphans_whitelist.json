@@ -1,0 +1,7 @@
+{
+  "allowed": [
+    "API_INTERNAL_CFG",
+    "INTEGRITY_HMAC_CFG",
+    "JWT_CFG"
+  ]
+}

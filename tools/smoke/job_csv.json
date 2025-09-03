@@ -1,0 +1,25 @@
+
+{
+  "route": {
+    "waypoints": [
+      {"x_nm": -74.1000, "y_nm": 10.9000},
+      {"x_nm": -74.0000, "y_nm": 11.0000},
+      {"x_nm": -73.8000, "y_nm": 11.1500}
+    ]
+  },
+  "sea_state": 2,
+  "energy": { "panels": 6, "mppt": 6, "bus_limit_w": 300.0, "cruise_knots": 1.5 },
+  "safety": {
+    "max_payload_kg": 50.0,
+    "max_depth_m": 20.0
+  },
+  "ocean": {
+    "source": "csv",
+    "layers": {
+      "bathymetry_csv": "/app/data/csv/bathymetry.csv",
+      "currents_csv": "/app/data/csv/currents.csv",
+      "coastline_geojson": "/app/data/csv/coastline.geojson"
+    }
+  },
+  "sim": { "time_dilation": 1.0, "fault_loss_gnss_pct": 0.0, "seed": 7 }
+}

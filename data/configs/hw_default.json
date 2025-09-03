@@ -1,0 +1,95 @@
+{
+  "components": [
+    {
+      "module": "panel_pv",
+      "id": "PV-1",
+      "qty": 1,
+      "meta": {
+        "watts": 45
+      }
+    },
+    {
+      "module": "panel_pv",
+      "id": "PV-2",
+      "qty": 1,
+      "meta": {
+        "watts": 45
+      }
+    },
+    {
+      "module": "panel_pv",
+      "id": "PV-3",
+      "qty": 1,
+      "meta": {
+        "watts": 45
+      }
+    },
+    {
+      "module": "panel_pv",
+      "id": "PV-4",
+      "qty": 1,
+      "meta": {
+        "watts": 45
+      }
+    },
+    {
+      "module": "panel_pv",
+      "id": "PV-5",
+      "qty": 1,
+      "meta": {
+        "watts": 45
+      }
+    },
+    {
+      "module": "panel_pv",
+      "id": "PV-6",
+      "qty": 1,
+      "meta": {
+        "watts": 45
+      }
+    },
+    {
+      "module": "mppt",
+      "id": "MPPT-1",
+      "qty": 1
+    },
+    {
+      "module": "mppt",
+      "id": "MPPT-2",
+      "qty": 1
+    },
+    {
+      "module": "mppt",
+      "id": "MPPT-3",
+      "qty": 1
+    },
+    {
+      "module": "mppt",
+      "id": "MPPT-4",
+      "qty": 1
+    },
+    {
+      "module": "mppt",
+      "id": "MPPT-5",
+      "qty": 1
+    },
+    {
+      "module": "mppt",
+      "id": "MPPT-6",
+      "qty": 1
+    },
+    {
+      "module": "battery_pack",
+      "id": "BAT-1",
+      "qty": 1,
+      "meta": {
+        "wh": 15000
+      }
+    },
+    {
+      "module": "bms",
+      "id": "BMS-1",
+      "qty": 1
+    }
+  ]
+}

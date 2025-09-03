@@ -1,0 +1,15 @@
+global:
+  scrape_interval: 15s
+scrape_configs:
+- job_name: nereus-services
+  metrics_path: /metrics
+  static_configs:
+  - targets:
+    - api_gateway:8080
+    - telem_ingest:8081
+    - route_planner_qgis:8082
+- job_name: service_ia
+  scrape_interval: 10s
+  static_configs:
+  - targets:
+    - service_ia:18060

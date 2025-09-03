@@ -1,0 +1,2 @@
+- [ ] Reconstrucción determinista
+- [ ] Tamaño reducido con delta

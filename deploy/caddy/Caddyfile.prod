@@ -1,0 +1,19 @@
+# Caddy PROD: dominio y TLS automáticos con email de ACME
+{$DOMAIN} {
+    encode gzip
+    tls {$CERT_EMAIL}
+    handle_path /api/* {
+        reverse_proxy api-gateway:8000
+    }
+    handle_path /ws/* {
+        reverse_proxy api-gateway:8000
+    }
+    handle {
+        root * /srv
+        try_files {path} /index.html
+        file_server
+    }
+    route /caddy/health {
+        respond "ok" 200
+    }
+}

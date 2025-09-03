@@ -1,0 +1,18 @@
+enabled: true
+checks:
+  soc_min_pct: 15.0
+  max_speed_over_cap_kn: 0.5
+  max_link_rtt_ms: 2000
+  key_kid_max_age_h: 168
+actions:
+  on_soc_breach: slow_and_reroute
+  on_sea_cap_breach: reduce_speed
+  on_link_rtt_breach: qos_harden
+  on_key_age_breach: rotate_keys
+thresholds:
+  battery_min_pct: 15.0
+  link_rtt_ms_max: 2000.0
+status_map:
+  ok: 0
+  degraded: 1
+  crit: 2

@@ -1,0 +1,6 @@
+
+model: data/models/vision/coral/model.tflite
+labels: data/models/vision/coral/labels.txt
+score_threshold: 0.3
+max_detections: 50
+backend: auto   # auto|cpu|coral

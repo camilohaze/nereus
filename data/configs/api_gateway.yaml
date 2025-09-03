@@ -1,0 +1,8 @@
+
+telem_ingest:
+  url: "http://telem_ingest:8081"
+  token: "operator_token_example"   # RBAC para /query
+alerts:
+  enabled: true
+  url: "http://alerts:8090"
+  token: ""                         # no requiere auth por defecto

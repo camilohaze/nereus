@@ -1,0 +1,34 @@
+{
+  "title": "Nereus ML Overview",
+  "panels": [
+    {
+      "type": "graph",
+      "title": "AIS latency (ms)",
+      "targets": [
+        {
+          "expr": "histogram_quantile(0.95, sum(rate(ais_latency_ms_bucket[5m])) by (le))"
+        }
+      ]
+    },
+    {
+      "type": "graph",
+      "title": "Forecast MAE by version",
+      "targets": [
+        {
+          "expr": "avg_over_time(forecast_mae{version!=\"\"}[15m])"
+        }
+      ]
+    },
+    {
+      "type": "graph",
+      "title": "Model drift (PSI)",
+      "targets": [
+        {
+          "expr": "avg_over_time(model_psi[15m])"
+        }
+      ]
+    }
+  ],
+  "schemaVersion": 36,
+  "version": 1
+}

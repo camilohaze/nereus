@@ -1,0 +1,10 @@
+report:
+  interval_sec: 1
+limits:
+  temp_c_max: 60
+  humidity_pct_max: 90
+  vibration_g_max: 2.5
+http:
+  enabled: true
+  host: "0.0.0.0"
+  port: 8082

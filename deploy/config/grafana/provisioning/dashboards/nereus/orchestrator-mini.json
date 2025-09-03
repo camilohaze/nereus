@@ -1,0 +1,253 @@
+{
+  "uid": "nereus-orchestrator-mini",
+  "title": "Nereus \u2022 Orchestrator (mini)",
+  "tags": [
+    "nereus",
+    "sim_orchestrator"
+  ],
+  "timezone": "browser",
+  "schemaVersion": 39,
+  "refresh": "10s",
+  "time": {
+    "from": "now-15m",
+    "to": "now"
+  },
+  "panels": [
+    {
+      "type": "gauge",
+      "title": "ROS2 adapter",
+      "gridPos": {
+        "x": 0,
+        "y": 0,
+        "w": 8,
+        "h": 8
+      },
+      "fieldConfig": {
+        "defaults": {
+          "min": 0,
+          "max": 1,
+          "thresholds": {
+            "mode": "absolute",
+            "steps": [
+              {
+                "color": "red",
+                "value": 0
+              },
+              {
+                "color": "green",
+                "value": 1
+              }
+            ]
+          },
+          "mappings": [
+            {
+              "type": "value",
+              "options": {
+                "0": {
+                  "index": 0,
+                  "text": "DOWN"
+                },
+                "1": {
+                  "index": 1,
+                  "text": "UP"
+                }
+              }
+            }
+          ]
+        },
+        "overrides": []
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "datasource": {
+            "type": "prometheus",
+            "uid": "prom"
+          },
+          "expr": "last_over_time(sim_orchestrator_adapter_up{adapter=\"ros2\"}[5m])"
+        }
+      ]
+    },
+    {
+      "type": "gauge",
+      "title": "Bridge adapter",
+      "gridPos": {
+        "x": 8,
+        "y": 0,
+        "w": 8,
+        "h": 8
+      },
+      "fieldConfig": {
+        "defaults": {
+          "min": 0,
+          "max": 1,
+          "thresholds": {
+            "mode": "absolute",
+            "steps": [
+              {
+                "color": "red",
+                "value": 0
+              },
+              {
+                "color": "green",
+                "value": 1
+              }
+            ]
+          },
+          "mappings": [
+            {
+              "type": "value",
+              "options": {
+                "0": {
+                  "index": 0,
+                  "text": "DOWN"
+                },
+                "1": {
+                  "index": 1,
+                  "text": "UP"
+                }
+              }
+            }
+          ]
+        },
+        "overrides": []
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "datasource": {
+            "type": "prometheus",
+            "uid": "prom"
+          },
+          "expr": "last_over_time(sim_orchestrator_adapter_up{adapter=\"bridge\"}[5m])"
+        }
+      ]
+    },
+    {
+      "type": "stat",
+      "title": "Scrape health (Prom up)",
+      "gridPos": {
+        "x": 16,
+        "y": 0,
+        "w": 8,
+        "h": 8
+      },
+      "fieldConfig": {
+        "defaults": {
+          "thresholds": {
+            "mode": "absolute",
+            "steps": [
+              {
+                "color": "red",
+                "value": 0
+              },
+              {
+                "color": "green",
+                "value": 1
+              }
+            ]
+          },
+          "mappings": [
+            {
+              "type": "value",
+              "options": {
+                "0": {
+                  "index": 0,
+                  "text": "DOWN"
+                },
+                "1": {
+                  "index": 1,
+                  "text": "UP"
+                }
+              }
+            }
+          ]
+        },
+        "overrides": []
+      },
+      "options": {
+        "reduceOptions": {
+          "calcs": [
+            "last"
+          ],
+          "values": false
+        },
+        "orientation": "auto",
+        "colorMode": "value",
+        "graphMode": "none"
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "datasource": {
+            "type": "prometheus",
+            "uid": "prom"
+          },
+          "expr": "min_over_time(up{job=\"service_sim_orchestrator\"}[5m])"
+        }
+      ]
+    },
+    {
+      "type": "timeseries",
+      "title": "Adapters up (15m)",
+      "gridPos": {
+        "x": 0,
+        "y": 8,
+        "w": 24,
+        "h": 8
+      },
+      "fieldConfig": {
+        "defaults": {},
+        "overrides": []
+      },
+      "options": {
+        "legend": {
+          "displayMode": "list",
+          "placement": "right"
+        },
+        "tooltip": {
+          "mode": "multi"
+        }
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "datasource": {
+            "type": "prometheus",
+            "uid": "prom"
+          },
+          "expr": "sim_orchestrator_adapter_up{adapter=~\"ros2|bridge\"}"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Accesos r\u00e1pidos",
+      "gridPos": {
+        "x": 0,
+        "y": 16,
+        "w": 24,
+        "h": 4
+      },
+      "options": {
+        "mode": "markdown",
+        "content": "[\ud83d\udd0e Logs en Loki (Explore)](/explore?orgId=1&left=%7B%22datasource%22%3A%20%7B%22type%22%3A%20%22loki%22%2C%20%22uid%22%3A%20%22loki%22%7D%2C%20%22queries%22%3A%20%5B%7B%22refId%22%3A%20%22A%22%2C%20%22expr%22%3A%20%22%7Bcompose_service%3D%5C%22service_sim_orchestrator%5C%22%7D%22%2C%20%22queryType%22%3A%20%22range%22%2C%20%22editorMode%22%3A%20%22code%22%7D%5D%2C%20%22range%22%3A%20%7B%22from%22%3A%20%22now-30m%22%2C%20%22to%22%3A%20%22now%22%7D%7D){target=_blank}  \n[\ud83d\udea8 Regla de alerta: orch-adapter-down](/alerting/list?search=orch-adapter-down){target=_blank}"
+      },
+      "links": []
+    }
+  ],
+  "links": [
+    {
+      "type": "link",
+      "title": "Ver logs en Loki (Explore)",
+      "url": "/explore?orgId=1&left=%7B%22datasource%22%3A%20%7B%22type%22%3A%20%22loki%22%2C%20%22uid%22%3A%20%22loki%22%7D%2C%20%22queries%22%3A%20%5B%7B%22refId%22%3A%20%22A%22%2C%20%22expr%22%3A%20%22%7Bcompose_service%3D%5C%22service_sim_orchestrator%5C%22%7D%22%2C%20%22queryType%22%3A%20%22range%22%2C%20%22editorMode%22%3A%20%22code%22%7D%5D%2C%20%22range%22%3A%20%7B%22from%22%3A%20%22now-30m%22%2C%20%22to%22%3A%20%22now%22%7D%7D",
+      "targetBlank": true
+    },
+    {
+      "type": "link",
+      "title": "Ver regla de alerta (orch-adapter-down)",
+      "url": "/alerting/list?search=orch-adapter-down",
+      "targetBlank": true
+    }
+  ]
+}

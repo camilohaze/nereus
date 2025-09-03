@@ -1,0 +1,28 @@
+{
+  "removed_equal_Dockerfile.dev_for": [
+    "apps/controller",
+    "apps/navstack",
+    "apps/payloadd",
+    "apps/sensorsd",
+    "apps/vision_markersd",
+    "services/commsd",
+    "services/geofence",
+    "services/observability"
+  ],
+  "components_with_only_Dockerfile_dev": [],
+  "components_with_both_different": [
+    "apps/energyd",
+    "apps/healthd",
+    "services/ais",
+    "services/alerts",
+    "services/api_gateway",
+    "services/autopilot",
+    "services/dtn",
+    "services/hil",
+    "services/ota_update",
+    "services/replay",
+    "services/report_service",
+    "services/telem_ingest",
+    "services/timeseriesd"
+  ]
+}

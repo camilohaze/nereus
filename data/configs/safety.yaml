@@ -1,0 +1,4 @@
+payload_max: 50
+depth_hard: 15
+depth_abort: 20
+soc_floor: 0.2

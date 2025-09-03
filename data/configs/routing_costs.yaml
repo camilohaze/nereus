@@ -1,0 +1,11 @@
+enabled: true
+precision: 2
+components:
+  weather:
+    weight: 0.2
+  nogo:
+    weight: 0.5
+base_costs:
+  eta: 1.0
+  energy: 1.0
+  risk: 0.1

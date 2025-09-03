@@ -1,0 +1,9 @@
+
+enabled: true
+nodes: [imu, gps, vision, wheel_odometry]
+edges:
+  - [imu, gps]
+  - [imu, vision]
+fallback:
+  gps_missing: {use: [imu, vision]}
+  vision_missing: {use: [imu, gps]}

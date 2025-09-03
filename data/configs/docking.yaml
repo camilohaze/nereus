@@ -1,0 +1,26 @@
+
+device_id: "nereus-001"
+camera_frame_aligned: true   # si la cámara está alineada con proa (pitch/roll ~0)
+target:
+  family: "apriltag"         # apriltag | aruco
+  id: 0
+  size_m: 0.20
+thresholds:
+  max_range_m: 8.0
+  capture_range_m: 1.2
+  align_yaw_deg: 5.0
+  align_lat_m: 0.20
+  loss_timeout_s: 1.0
+  abort_timeout_s: 120.0
+speeds:
+  search_kn: 0.8
+  approach_kn: 0.6
+  final_kn: 0.3
+gains:
+  yaw_kp: 25.0          # deg per rad (aprox) → ajusta
+  lat_kp: 0.3           # kn per m (para corregir lateral con speed bias)
+loiter:
+  enabled: true
+  seconds: 60
+  speed_kn: 0.2
+  circle_yaw_rate_dps: 5.0

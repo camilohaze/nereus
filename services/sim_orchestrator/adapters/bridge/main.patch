@@ -1,0 +1,10 @@
+
+*** add / openapi.yaml mount ***
+*** file: services/sim_orchestrator_bridge/main.py ***
+@@
+-from .exporters import export_gpx, export_kml, report_pdf
++from .exporters import export_gpx, export_kml, report_pdf
++from .openapi_yaml import router as openapi_yaml_router
+@@
+-instrument(app); app.include_router(metrics_router); add_problem_handlers(app)
++instrument(app); app.include_router(metrics_router); app.include_router(openapi_yaml_router); add_problem_handlers(app)

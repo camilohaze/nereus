@@ -1,0 +1,18 @@
+{
+  "config_changes": {
+    "eco_route.yaml.precision": {
+      "from": 3,
+      "to": 2
+    },
+    "routing_costs.yaml.precision": {
+      "from": 3,
+      "to": 2
+    }
+  },
+  "unit_summary": {
+    "total": 80,
+    "passed": 20,
+    "failed": 56,
+    "skipped": 4
+  }
+}

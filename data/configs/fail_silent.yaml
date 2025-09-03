@@ -1,0 +1,11 @@
+enabled: true
+autopilot:
+  on_sensor_fault: true
+  on_geofence_violation: true
+navstack:
+  on_sensor_fault: true
+  on_geofence_violation: false
+report:
+  enabled: true
+  topic: observability/failsilent
+  flush_every: 10

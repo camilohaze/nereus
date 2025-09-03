@@ -1,0 +1,84 @@
+{
+  "controller_alert_action": {
+    "status": 200,
+    "body": {
+      "ok": true,
+      "echo": {
+        "method": "POST",
+        "url": "http://controller:8000/alert_action"
+      }
+    }
+  },
+  "ia_predict": {
+    "status": 200,
+    "body": {
+      "ok": true,
+      "echo": {
+        "method": "POST",
+        "url": "http://ia:8000/predict"
+      }
+    }
+  },
+  "nav_resume": {
+    "status": 200,
+    "body": {
+      "ok": true,
+      "echo": {
+        "method": "POST",
+        "url": "http://navstack:8000/resume"
+      }
+    }
+  },
+  "planner_cost_boost": {
+    "status": 200,
+    "body": {
+      "ok": true,
+      "echo": {
+        "method": "POST",
+        "url": "http://router_planner:8000/cost_boost"
+      }
+    }
+  },
+  "forwarded_calls": [
+    {
+      "method": "POST",
+      "url": "http://controller:8000/alert_action",
+      "kwargs": [
+        "params",
+        "data",
+        "headers",
+        "timeout"
+      ]
+    },
+    {
+      "method": "POST",
+      "url": "http://ia:8000/predict",
+      "kwargs": [
+        "params",
+        "data",
+        "headers",
+        "timeout"
+      ]
+    },
+    {
+      "method": "POST",
+      "url": "http://navstack:8000/resume",
+      "kwargs": [
+        "params",
+        "data",
+        "headers",
+        "timeout"
+      ]
+    },
+    {
+      "method": "POST",
+      "url": "http://router_planner:8000/cost_boost",
+      "kwargs": [
+        "params",
+        "data",
+        "headers",
+        "timeout"
+      ]
+    }
+  ]
+}

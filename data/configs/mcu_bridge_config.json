@@ -1,0 +1,16 @@
+{
+  "mcu_bridge_enabled": true,
+  "supported_interfaces": [
+    "SPI",
+    "ADC",
+    "PWM"
+  ],
+  "auto_replace_logic": true,
+  "firmware_protocol": "uart_json_v1",
+  "trigger_word_start": "<START>",
+  "trigger_word_end": "<END>",
+  "requires_capsule_match": true,
+  "requires_role_match": true,
+  "requires_type_match": true,
+  "fallback_state": "inactive_unless_approved"
+}

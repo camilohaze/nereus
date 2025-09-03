@@ -1,0 +1,10 @@
+.git
+__pycache__
+*.pyc
+node_modules
+build
+dist
+.venv
+tests
+.pytest_cache
+.DS_Store

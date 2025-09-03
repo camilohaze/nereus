@@ -1,0 +1,2 @@
+- [ ] Rotación cambia `active_kid`
+- [ ] `state_path` actualizado con `last_ts` y `active_kid`

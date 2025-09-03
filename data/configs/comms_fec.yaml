@@ -1,0 +1,5 @@
+
+enabled: true
+k: 4   # data chunks
+r: 1   # parity chunks (XOR de los k)
+max_loss: 1

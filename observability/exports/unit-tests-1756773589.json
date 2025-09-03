@@ -1,0 +1,41 @@
+{
+  "first": {
+    "total": 80,
+    "passed": 20,
+    "failed": 56,
+    "skipped": 4
+  },
+  "second(top20)": {
+    "total": 24,
+    "passed": 0,
+    "failed": 24,
+    "skipped": 0
+  },
+  "top20": [
+    "tests/test_eamo_policy.py::test_policy_basic",
+    "tests/test_comms_policy.py::test_comms_apply",
+    "tests/test_geofence_v2.py::test_geo_rules",
+    "tests/test_rul_alerts.py::test_rul",
+    "tests/test_autocalibration_flow.py::test_calib",
+    "tests/test_offline_tiles_nav.py::test_tiles",
+    "tests/test_meteo_route_costs.py::test_cost_fields_basic",
+    "tests/test_sensor_failover_graph.py::test_graph_failover",
+    "tests/test_regen_pid_limits.py::test_pid_and_thermal",
+    "tests/test_mcu_qos_negotiation.py::test_qos",
+    "tests/test_model_canary_swap.py::test_canary_and_rollback",
+    "tests/test_comms_fec.py::test_fec_xor",
+    "tests/test_multiobjective_planner.py::test_multiobj_score",
+    "tests/test_link_adapt.py::test_snr_profiles",
+    "tests/test_slam_loop_closure.py::test_loop_closure_similarity",
+    "tests/test_gateway_security_policy.py::test_jwt_and_ratelimit",
+    "tests/test_slam_loop_persistence.py::test_loop_persist",
+    "tests/test_retransmit_policy.py::test_dual_links",
+    "tests/test_crypto_audit.py::test_manifest_sign_verify",
+    "tests/test_slam_loop_capsule_persist.py::test_capsule_persist_paths"
+  ],
+  "notes": {
+    "routing_precision": "eco_route.yaml/routing_costs.yaml",
+    "selfcheck_thresholds": "data/configs/sentinel.yaml",
+    "telemetry_alias_extra": true
+  }
+}

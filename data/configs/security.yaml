@@ -1,0 +1,30 @@
+
+transport:
+  tls_proxy: true           # Exponer servicios detrás de Nginx TLS
+  mtls_required: true       # Exigir certificado de cliente en /ingest
+  proxy_host: "localhost"   # Cambia por tu dominio/IP
+  proxy_email: "admin@example.com"  # si usas Let's Encrypt (no incluido por defecto)
+
+e2e:
+  enabled: true
+  rotate_days: 90
+  method: "nacl-sealed"     # nacl-sealed | disabled
+  key_id: "k1"
+  ingestor_pubkey_b64: ""   # PON AQUÍ la clave pública del ingestor (base64)
+
+at_rest:
+  sqlite_cipher: false      # hooks opcionales para SQLCipher (no activado por defecto)
+  ndjson_sign_hmac: false   # firmar lotes NDJSON (HMAC) (no activado por defecto)
+
+
+tls_client:
+  enabled: true
+  ca_cert: "deploy/docker/nginx/certs/ca.crt"
+  client_cert: "deploy/docker/nginx/certs/client.crt"
+  client_key: "deploy/docker/nginx/certs/client.key"
+  # Si usas el proxy TLS local:
+  use_proxy_for_ingest: true
+  proxy_host: "localhost"   # o dominio/IP del proxy TLS
+
+admin:
+  token: "CHANGE_ME_ADMIN_TOKEN"
